@@ -21,16 +21,23 @@ My journey to learn and build a CNC from scratch, with no prior knowledge
 - [x] 7m [Shielded Wire 1mm](https://oceantech-automation.com.br/produtos/cabo-blindado-4-vias-1mm-preco-por-metro/) -> R$ 112
 - [x] 4x [Ballscrew Nut Support SBF16](https://oceantech-automation.com.br/produtos/suporte-da-castanha/?variant=349312459) -> R$ 156
 - [x] 1x [Spindle Support 80mm](https://oceantech-automation.com.br/produtos/suportes-para-spindles/?variant=368832043) -> R$ 149
-- [x] 2x [Linear Bearing HGH20](https://produto.mercadolivre.com.br/MLB-3966873481-patins-com-abas-para-guia-linear-hcw-20mm-_JM?matt_tool=18956390&utm_source=google_shopping&utm_medium=organic) -> R$ 160
-- [x] 2x [25cm Linear Rail 20mm](https://oceantech-automation.com.br/produtos/guia-linear-hgr20-valor-por-centimetro/?variant=385346549) -> R$ 90
-- [x] 3m [Shielded Wire 2.5mm](https://oceantech-automation.com.br/produtos/cabo-blindado-4-vias-25mm-preco-por-metro/?variant=386066255) -> R$ 77
+- [x] 2x [Linear Bearing HGH20](https://produto.mercadolivre.com.br) -> R$ 160
+- [x] 2x [25cm Linear Rail 20mm](https://oceantech-automation.com.br) -> R$ 90
+- [x] 3m [Shielded Wire 2.5mm](https://oceantech-automation.com.br) -> R$ 77
 - [x] 20m [Pneumatic Hose 10mm](https://mercadolivre.com.br) -> R$ 75
 - [x] 4x [Hall effect endstop sensor](https://mercadolivre.com.br) -> R$ 106
-- [x] 1x [Selector switch](https://oceantech-automation.com.br) -> R$ 28
 - [x] 1x [Electrical box](https://oceantech-automation.com.br) -> R$ 220
-- [x] 1x [SMT32 bluepill](https://mercadolivre.com.br) -> $20
-- [] 2x [Earth bus]() # barramento terra
-- [] 5x [GX16 4 pins connector]()
+- [x] 1x [SMT32 bluepill](https://mercadolivre.com.br) -> R$ 20
+- [x] 2x [Earth bus](https://mercadolivre.com.br) -> R$ 34,69
+- [x] 1x [GX20 4 pin male panel connector](https://www.ryndackcomponentes.com.br) -> R$ 8,71
+- [x] 4x [GX16 4 pin female cable connector](https://www.ryndackcomponentes.com.br) -> R$ 19,08
+- [x] 4x [GX16 4 pin male panel connector](https://www.ryndackcomponentes.com.br) -> R$ 18,60
+- [x] 1x [GX20 4 pin female cable connector](https://www.ryndackcomponentes.com.br) -> R$ 8,97
+- [x] 2x [DB9 male 180° wire connector](https://www.ryndackcomponentes.com.br) -> R$ 2,38
+- [x] 2x [DB9 female 180° wire connector](https://www.ryndackcomponentes.com.br) -> R$ 2,56
+- [x] 2x [DB9 180° gray cap with short screws](https://www.ryndackcomponentes.com.br) -> R$ 2,08
+- [x] 1x [PBS-33B NA momentary button IP55](https://www.ryndackcomponentes.com.br) -> R$ 4,60
+- [x] 1x [8-pin breaker bar](https://mercadolivre.com.br) -> R$ 35,99
 - [ ] 2x conector fêmea para mangueira 10mm
 - [ ] 1x [mini bomba 12v](https://mercadolivre.com.br) -> R$ 41
 - [ ] 1x sensor fluxo água
@@ -62,15 +69,12 @@ My journey to learn and build a CNC from scratch, with no prior knowledge
 
 * [screws](https://www.lutecparafusoferramenta.com.br) -> R$ 330
 
-Disjuntor Geral	20–25A Bipolar Curva C
-Disjuntor VDF
-Disjuntor Eletrônica
-DR 30mA	220V Bipolar 30mA
-Interruptor Geral	25A Bipolar fasceta	1
-E-Stop (Emergência)	Botão 220V reset 20A
-Filtro de Linha	220V 10A
-Relé Térmico	10–16A
+Disjuntor Geral	20A Bipolar Curva C
+Disjuntor VDF 16A curva C
+Disjuntor Steppers 6A curva C
+DR 30mA Bipolar 20A
+chave seletora 20A
+E-Stop 20A
 trilho disjuntor
 conectores para sensores na cnc
-chave seletora 20A
-https://www.extra.com.br/c/casa-e-construcao/eletrica-para-casa/disjuntores
+fonte atx 450W

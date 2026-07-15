@@ -14,7 +14,7 @@ My journey to learn and build a CNC from scratch, with no prior knowledge
 - [x] 1x [Spindle Support 80mm](https://oceantech-automation.com.br) -> R$ 149,00
 - [x] 20m [Pneumatic Hose 10mm](https://mercadolivre.com.br) -> R$ 75,00
 - [ ] 2x conector fêmea para mangueira 10mm
-- [ ] 1x [mini bomba 12v](https://mercadolivre.com.br) -> R$ 41,00
+- [x] 1x [mini bomba 12v](https://mercadolivre.com.br) -> R$ 37,00
 - [ ] 1x sensor fluxo água
 - [ ] 1x sensor temperatura água
 - [ ] 1x sensor nível água
@@ -38,9 +38,13 @@ My journey to learn and build a CNC from scratch, with no prior knowledge
 - [x] 1x [Aluminium Stock 1/2" 15cm x 30cm](https://aluminioalure.com.br) -> R$ 135,00
 - [x] 1x [Aluminium Stock 1/2" 10cm x 15cm](https://aluminioalure.com.br) -> R$ 47,00
 - [x] 1x [Aluminium Stock 1/2" 5cm x 50cm](https://mercadolivre.com.br) -> R$ 77,00
-- [x] 70x [T-Nut M5](https://oceantech-automation.com.br) -> R$ 100,00
 - [x] 1x [Carbon Steel Sheet 45cm x 45cm x 2mm](https://mercadolivre.com.br) -> R$ 77,00
 - [x] 1x [Aluminium Sheet 50cm x 50cm x 1.2mm](https://mercadolivre.com.br) -> R$ 70,00
+- [x] 4x [Aluminium Stock 3/8" (9.52mm) 10cm x 30cm](https://mercadolivre.com.br) -> R$ 316,00
+- [x] 2x [Aluminium Extrusion 30x60 2.0mm Channel 8 - 1m](https://oceantech-automation.com.br)  -> R$ 218,00
+- [x] 3x [Aluminium Extrusion 30x60 2.0mm Channel 8 - 1.13m](https://oceantech-automation.com.br)  -> R$ 369,51
+- [x] 8x [Aluminium Corner Bracket for 30 Profile 90°](https://oceantech-automation.com.br) -> R$ 23,12
+- [x] 4x [Aluminium Corner Bracket for 60 Profile 90°](https://oceantech-automation.com.br) -> R$ 40,00
 
 ## Electronics
 - [x] 1x [STM32 bluepill](https://mercadolivre.com.br) -> R$ 20,00
@@ -48,7 +52,10 @@ My journey to learn and build a CNC from scratch, with no prior knowledge
 - [x] 2x [Power Supply 42V 500W](https://oceantech-automation.com.br) -> R$ 368,00
 - [x] 2x [Wire Track](https://oceantech-automation.com.br) -> R$ 64,00
 - [x] 7m [Shielded Wire 1mm](https://oceantech-automation.com.br) -> R$ 112,00
-- [x] 3m [Shielded Wire 2.5mm](https://oceantech-automation.com.br) -> R$ 77,00
+- [x] 1m [Shielded Cable 8x22 AWG copper braid](https://loja.ccabos.com.br) -> R$ 9,34
+- [x] 6m [Shielded Cable 3x22 AWG copper braid](https://loja.ccabos.com.br/produtos/cabo-manga-3-vias-3x22-awg-blindado-em-malha-de-cobre/?variant=1161810722&pf=mc) -> R$ 26,10
+- [x] 6m 1mm² wire -> R$ 20,00
+- [x] 6m 1.5mm² wire -> R$ 20,00
 
 ## Electrical panel
 - [x] 1x [Electrical box](https://oceantech-automation.com.br) -> R$ 220,00
@@ -65,6 +72,9 @@ My journey to learn and build a CNC from scratch, with no prior knowledge
 - [x] 2x [DB9 male 180° wire connector](https://ryndackcomponentes.com.br) -> R$ 2,38
 - [x] 2x [DB9 female 180° wire connector](https://ryndackcomponentes.com.br) -> R$ 2,56
 - [x] 2x [DB9 180° gray cap with short screws](https://ryndackcomponentes.com.br) -> R$ 2,08
+- [x] 1x WEG MSW020F-3P00-3R Topo 20A 3-pole isolator switch -> R$ 149,00
+- [x] 1x Digital ammeter/voltmeter AD22 60–500V 0–100A green -> R$ 70,00
+- [x] 1x Perforated DIN rail 30cm -> R$ 12,00
 
 ## Fasteners
 - [x] 40x [M5 button head 20mm steel](https://lutecparafusoferramenta.com.br) -> R$ 12,44
@@ -83,14 +93,14 @@ My journey to learn and build a CNC from scratch, with no prior knowledge
 - [x] 50x [M5 lock nut stainless](https://lutecparafusoferramenta.com.br) -> R$ 13,90
 - [x] 20x [M8 socket head 25mm steel](https://lutecparafusoferramenta.com.br) -> R$ 17,00
 - [x] 50x [M5 flat washer stainless](https://lutecparafusoferramenta.com.br) -> R$ 4,60
+- [x] 50x [Hammer T-Nut M6 Series 30 for 3030](https://mercadolivre.com.br) -> R$ 55,50
+- [x] 20x [M6 button head 20mm stainless](https://mercadolivre.com.br) -> R$ 26,60
+- [x] 20x [M6 socket head 25mm stainless](https://mercadolivre.com.br) -> R$ 22,90
+- [x] 100x [M6 flat washer stainless](https://mercadolivre.com.br) -> R$ 19,00
+- [x] 8x [M8 socket head 40mm carbon steel](https://mercadolivre.com.br) -> R$ 13,76
+- [x] 70x [T-Nut M5](https://oceantech-automation.com.br) -> R$ 100,00
 
 ## Still needed
-- chave seletora 20A
 - E-Stop 20A
-- trilho disjuntor
 - fonte atx 450W
-- fios para sensores hall
-- fios elétricos
 - 140mm fans
-
-https://loja.ccabos.com.br/produtos/cabo-manga-3-vias-3x22-awg-blindado-em-malha-de-cobre/?variant=1161810722&pf=mc

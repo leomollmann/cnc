@@ -72,9 +72,9 @@ My journey to learn and build a CNC from scratch, with no prior knowledge
 - [x] 2x [DB9 male 180° wire connector](https://ryndackcomponentes.com.br) -> R$ 2,38
 - [x] 2x [DB9 female 180° wire connector](https://ryndackcomponentes.com.br) -> R$ 2,56
 - [x] 2x [DB9 180° gray cap with short screws](https://ryndackcomponentes.com.br) -> R$ 2,08
-- [x] 1x WEG MSW020F-3P00-3R Topo 20A 3-pole isolator switch -> R$ 149,00
-- [x] 1x Digital ammeter/voltmeter AD22 60–500V 0–100A green -> R$ 70,00
-- [x] 1x Perforated DIN rail 30cm -> R$ 12,00
+- [x] 1x [20A 3-pole isolator switch](https://mercadolivre.com.br) -> R$ 149,00
+- [x] 1x [Digital ammeter/voltmeter](https://mercadolivre.com.br) -> R$ 70,00
+- [x] 1x [Breaker rail 30cm](https://mercadolivre.com.br) -> R$ 12,00
 
 ## Fasteners
 - [x] 40x [M5 button head 20mm steel](https://lutecparafusoferramenta.com.br) -> R$ 12,44

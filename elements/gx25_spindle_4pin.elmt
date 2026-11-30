@@ -1,0 +1,29 @@
+<?xml version='1.0' encoding='utf-8'?>
+<definition version="0.100.0" type="element" link_type="simple" width="100" height="60" hotspot_x="20" hotspot_y="20">
+    <uuid uuid="{5494ff84-958d-4a39-b543-01558cd29ddb}" />
+    <names>
+        <name lang="en">GX25 spindle connector 4-pin (1 U, 2 V, 3 W, 4 PE)</name>
+        <name lang="fr">Connecteur broche GX25 4 broches (U, V, W, PE)</name>
+    </names>
+    <informations />
+    <description>
+        <rect uuid="{c3f1f80b-7533-45a7-8702-a442eed0e013}" x="-10" y="0" width="80" height="20" antialias="true" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <line uuid="{8ef26497-c42f-44f9-908c-01c0334363d6}" x1="0" y1="-10" x2="0" y2="30" antialias="true" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <line uuid="{c36356c7-3bc1-4055-8c27-fb357f80364f}" x1="20" y1="-10" x2="20" y2="30" antialias="true" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <line uuid="{341f73fb-f0e0-4dd0-bd6e-7bab4c881fd2}" x1="40" y1="-10" x2="40" y2="30" antialias="true" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <line uuid="{7cbb014e-1ebd-45cd-95d3-47501a3a6588}" x1="60" y1="-10" x2="60" y2="30" antialias="true" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <text uuid="{2e7b2a40-3314-448b-adfb-ed7f42bcfa3a}" x="2" y="14" text="1" rotation="0" font="Sans Serif,6,-1,5,50,0,0,0,0,0" color="#000000" />
+        <text uuid="{23e7a31a-49d2-4fff-be99-06e320cfe4e5}" x="22" y="14" text="2" rotation="0" font="Sans Serif,6,-1,5,50,0,0,0,0,0" color="#000000" />
+        <text uuid="{6fa83c24-f72f-47c3-b357-9b3668b523c6}" x="42" y="14" text="3" rotation="0" font="Sans Serif,6,-1,5,50,0,0,0,0,0" color="#000000" />
+        <text uuid="{3e85a69d-93bc-4a55-ab9c-df245b4b3c07}" x="62" y="14" text="4" rotation="0" font="Sans Serif,6,-1,5,50,0,0,0,0,0" color="#000000" />
+        <text uuid="{6786f6ae-cf64-4d7d-b58e-090dbf7b8d5c}" x="72" y="14" text="GX25" rotation="0" font="Sans Serif,6,-1,5,50,0,0,0,0,0" color="#000000" />
+        <terminal x="0" y="-10" orientation="n" type="Generic" uuid="{0964852a-4403-45c9-9878-2f03e6440a39}" name="1 U panel" />
+        <terminal x="20" y="-10" orientation="n" type="Generic" uuid="{ff6f290e-157a-4a40-8a6c-bfc11b74a253}" name="2 V panel" />
+        <terminal x="40" y="-10" orientation="n" type="Generic" uuid="{b465b3f3-7a1f-4cdc-846d-6edf45037979}" name="3 W panel" />
+        <terminal x="60" y="-10" orientation="n" type="Generic" uuid="{f5406dd1-971c-461f-8760-f0c60636826a}" name="4 PE panel" />
+        <terminal x="0" y="30" orientation="s" type="Generic" uuid="{73c23c86-7277-4d7e-8442-50dd135698cc}" name="1 U field" />
+        <terminal x="20" y="30" orientation="s" type="Generic" uuid="{ede7cc38-79fd-4bb2-95bb-66234eca4a77}" name="2 V field" />
+        <terminal x="40" y="30" orientation="s" type="Generic" uuid="{f3d7427d-bc76-4318-ad38-200269507b3c}" name="3 W field" />
+        <terminal x="60" y="30" orientation="s" type="Generic" uuid="{b4ccbe17-5f41-4663-8f75-5789c90a1fb0}" name="4 PE field" />
+    </description>
+</definition>

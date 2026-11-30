@@ -1,0 +1,22 @@
+<?xml version='1.0' encoding='utf-8'?>
+<definition version="0.100.0" type="element" link_type="simple" width="60" height="80" hotspot_x="30" hotspot_y="20">
+    <uuid uuid="{a50fd9b6-b5d8-428a-bf38-3ee1a08bbc2f}" />
+    <names>
+        <name lang="en">Fan 12 VDC</name>
+        <name lang="fr">Ventilateur 12 VDC</name>
+    </names>
+    <informations />
+    <description>
+        <line uuid="{70e679f0-48ed-4308-a377-13cd68339772}" x1="0" y1="-10" x2="0" y2="0" antialias="true" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <circle uuid="{0c73179f-b7b2-42f2-9117-118a14143645}" x="-20" y="0" diameter="40" antialias="true" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <polygon uuid="{41b136d0-e0ba-4c3a-a6f0-ed3296e2b812}" x1="0" y1="20" x2="-12" y2="8" x3="-4" y3="6" closed="true" antialias="true" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <polygon uuid="{59ad3d47-e247-4a0e-b08d-a18796a8d972}" x1="0" y1="20" x2="12" y2="32" x3="4" y3="34" closed="true" antialias="true" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <polygon uuid="{2395936d-787b-4a52-9fd9-f2b97cbcca94}" x1="0" y1="20" x2="-12" y2="30" x3="-14" y3="22" closed="true" antialias="true" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <polygon uuid="{7681ac8f-9532-4e0b-893e-6da429985d94}" x1="0" y1="20" x2="12" y2="10" x3="14" y3="18" closed="true" antialias="true" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <line uuid="{a81ec139-69cb-4be0-95ff-75fb6604d3b0}" x1="0" y1="40" x2="0" y2="50" antialias="true" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <text uuid="{2c08c95e-014b-45f7-b358-f7a3cdafd165}" x="3" y="-2" text="+" rotation="0" font="Sans Serif,7,-1,5,50,0,0,0,0,0" color="#000000" />
+        <text uuid="{0b43e240-34ac-4377-ba53-91f1e1c3aa56}" x="3" y="49" text="-" rotation="0" font="Sans Serif,7,-1,5,50,0,0,0,0,0" color="#000000" />
+        <terminal x="0" y="-10" orientation="n" type="Generic" uuid="{0fc71625-975a-455d-87ac-4202dd54acc5}" name="+" />
+        <terminal x="0" y="50" orientation="s" type="Generic" uuid="{1ca6eb6f-8de6-47b6-9913-b5293d374eab}" name="-" />
+    </description>
+</definition>

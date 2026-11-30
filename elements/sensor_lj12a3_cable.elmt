@@ -1,0 +1,23 @@
+<?xml version='1.0' encoding='utf-8'?>
+<definition version="0.100.0" type="element" link_type="simple" width="80" height="90" hotspot_x="10" hotspot_y="10">
+    <uuid uuid="{bb2b3b2e-64a3-411e-b333-c7c7fdd9391f}" />
+    <names>
+        <name lang="en">Inductive sensor LJ12A3-4-Z/BX (NPN NO, 6-36 VDC), 3-wire cable</name>
+        <name lang="fr">Détecteur inductif LJ12A3-4-Z/BX (NPN NO), câble 3 fils</name>
+    </names>
+    <informations />
+    <description>
+        <rect uuid="{b14c2685-dad7-4f7d-95b3-6c15f20172f4}" x="0" y="0" width="60" height="60" antialias="true" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <polygon uuid="{a3bfc388-95e9-4e19-9570-9bba77a43dca}" x1="30" y1="10" x2="42" y2="22" x3="30" y3="34" x4="18" y4="22" closed="true" antialias="true" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <line uuid="{e9797f28-8aba-4368-8da8-2a8a2466debf}" x1="10" y1="60" x2="10" y2="70" antialias="true" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <line uuid="{2960cb20-4f39-4a19-a6bf-909041c73815}" x1="30" y1="60" x2="30" y2="70" antialias="true" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <line uuid="{0ea429ac-3aaa-4a0c-b0c7-b950285b0397}" x1="50" y1="60" x2="50" y2="70" antialias="true" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <text uuid="{5ddafe60-a63d-44e1-a314-3adb8b4b3e65}" x="4" y="56" text="BN" rotation="0" font="Sans Serif,6,-1,5,50,0,0,0,0,0" color="#000000" />
+        <text uuid="{561f3378-28c7-445c-a176-4a1f0165aff4}" x="24" y="56" text="BK" rotation="0" font="Sans Serif,6,-1,5,50,0,0,0,0,0" color="#000000" />
+        <text uuid="{0543c0e7-a0b0-4ffd-97b5-71abe66d7961}" x="44" y="56" text="BU" rotation="0" font="Sans Serif,6,-1,5,50,0,0,0,0,0" color="#000000" />
+        <text uuid="{b3a8a3fa-06c0-47c0-becf-1c28c38215a3}" x="13" y="44" text="NPN NO" rotation="0" font="Sans Serif,5,-1,5,50,0,0,0,0,0" color="#000000" />
+        <terminal x="10" y="70" orientation="s" type="Generic" uuid="{2d86c7ee-5812-4014-914f-3b6453fb7ac2}" name="BN +V" />
+        <terminal x="30" y="70" orientation="s" type="Generic" uuid="{dc06cf92-4149-46a2-9a6d-3676b526d680}" name="BK OUT" />
+        <terminal x="50" y="70" orientation="s" type="Generic" uuid="{98f7a9ed-c315-42e0-bc9e-9fbe20db7dc6}" name="BU 0V" />
+    </description>
+</definition>

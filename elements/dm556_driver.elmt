@@ -1,0 +1,51 @@
+<?xml version='1.0' encoding='utf-8'?>
+<definition version="0.100.0" type="element" link_type="simple" width="130" height="160" hotspot_x="10" hotspot_y="20">
+    <uuid uuid="{5ff67277-3d5d-4ff4-bd13-e497ed7f51b3}" />
+    <names>
+        <name lang="en">Stepper driver DM556</name>
+        <name lang="fr">Driver pas à pas DM556</name>
+        <name lang="pt">Driver de motor de passo DM556</name>
+    </names>
+    <informations />
+    <description>
+        <rect uuid="{a3f1ff3d-bc83-4a3a-92b4-89939e995dd9}" x="0" y="0" width="100" height="120" antialias="true" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <line uuid="{1f2a59ea-cd03-403f-80b1-3f47256c4876}" x1="10" y1="0" x2="10" y2="-10" antialias="true" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <line uuid="{e67e0295-8315-4240-aa94-f3bcd078ea87}" x1="30" y1="0" x2="30" y2="-10" antialias="true" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <line uuid="{ee52a7dc-9f74-409c-a889-dd49c0ff4471}" x1="10" y1="120" x2="10" y2="130" antialias="true" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <line uuid="{43a11236-4e4a-405d-b124-a579eece20f4}" x1="30" y1="120" x2="30" y2="130" antialias="true" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <line uuid="{8aa14542-18d4-49ca-8cde-43cf91983211}" x1="50" y1="120" x2="50" y2="130" antialias="true" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <line uuid="{aa085279-75ec-4d32-a2dd-b272937feb7e}" x1="70" y1="120" x2="70" y2="130" antialias="true" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <line uuid="{1d57c209-72bf-41e2-b056-78c4025aaafc}" x1="100" y1="10" x2="110" y2="10" antialias="true" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <line uuid="{55c48739-75b0-46e0-b6cb-dbfe5379408d}" x1="100" y1="30" x2="110" y2="30" antialias="true" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <line uuid="{7cf1c68b-eba6-446e-8abb-b2650dab3331}" x1="100" y1="50" x2="110" y2="50" antialias="true" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <line uuid="{03fff478-561f-4bcb-ba7a-2099e7478d1a}" x1="100" y1="70" x2="110" y2="70" antialias="true" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <line uuid="{e185e344-1ef8-47f1-b116-8650dfc57302}" x1="100" y1="90" x2="110" y2="90" antialias="true" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <line uuid="{ba343fd4-69f2-4724-a35d-199eea745ab8}" x1="100" y1="110" x2="110" y2="110" antialias="true" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <text uuid="{aeb7d2bd-7f63-4da7-82e5-6a5462a3de8d}" x="4" y="12" text="+V" rotation="0" font="Sans Serif,6,-1,5,50,0,0,0,0,0" color="#000000" />
+        <text uuid="{e8427cbf-960c-4a2c-954a-80647b5d78be}" x="23" y="12" text="GND" rotation="0" font="Sans Serif,6,-1,5,50,0,0,0,0,0" color="#000000" />
+        <text uuid="{6e01bc29-d7b9-47f6-ad49-da273e77334d}" x="4" y="115" text="A+" rotation="0" font="Sans Serif,6,-1,5,50,0,0,0,0,0" color="#000000" />
+        <text uuid="{2dc2e24f-0032-42cb-b237-7679698557c6}" x="24" y="115" text="A-" rotation="0" font="Sans Serif,6,-1,5,50,0,0,0,0,0" color="#000000" />
+        <text uuid="{e8fd46ba-503d-4ed5-95b8-195af051fe72}" x="44" y="115" text="B+" rotation="0" font="Sans Serif,6,-1,5,50,0,0,0,0,0" color="#000000" />
+        <text uuid="{fa17cca9-a6a5-45a5-aadb-5a1e4d357955}" x="64" y="115" text="B-" rotation="0" font="Sans Serif,6,-1,5,50,0,0,0,0,0" color="#000000" />
+        <text uuid="{ad271d02-e604-4716-b870-74ef7ee2bc41}" x="76" y="13" text="PUL+" rotation="0" font="Sans Serif,6,-1,5,50,0,0,0,0,0" color="#000000" />
+        <text uuid="{d60d998a-8fb1-4921-b5d4-53256989e9a1}" x="76" y="33" text="PUL-" rotation="0" font="Sans Serif,6,-1,5,50,0,0,0,0,0" color="#000000" />
+        <text uuid="{71e1a5b3-4590-4534-b756-0e8ad6d3122f}" x="76" y="53" text="DIR+" rotation="0" font="Sans Serif,6,-1,5,50,0,0,0,0,0" color="#000000" />
+        <text uuid="{c074d47f-16d8-49b1-9809-e95241743874}" x="76" y="73" text="DIR-" rotation="0" font="Sans Serif,6,-1,5,50,0,0,0,0,0" color="#000000" />
+        <text uuid="{25056a41-1b48-4a9f-8b84-29c1f0be2ef9}" x="75" y="93" text="ENA+" rotation="0" font="Sans Serif,6,-1,5,50,0,0,0,0,0" color="#000000" />
+        <text uuid="{0340fa25-89ab-4ec8-88b6-a7556ea1a10a}" x="75" y="113" text="ENA-" rotation="0" font="Sans Serif,6,-1,5,50,0,0,0,0,0" color="#000000" />
+        <text uuid="{3d3e26aa-d29f-48dd-be4b-92fa04a8a1e8}" x="12" y="55" text="DM556" rotation="0" font="Sans Serif,10,-1,5,50,0,0,0,0,0" color="#000000" />
+        <text uuid="{8493d400-3940-4bb8-93be-ec2837ab4f80}" x="12" y="70" text="20-50 VDC" rotation="0" font="Sans Serif,6,-1,5,50,0,0,0,0,0" color="#000000" />
+        <terminal x="10" y="-10" orientation="n" type="Generic" uuid="{6823af12-2dbd-4e90-8ed9-c1e008dbb740}" name="+V" />
+        <terminal x="30" y="-10" orientation="n" type="Generic" uuid="{cd167c20-ab37-4d33-96dc-69f28607bc69}" name="GND" />
+        <terminal x="10" y="130" orientation="s" type="Generic" uuid="{52c818ef-1343-4a12-a738-4b46c6ff5cdd}" name="A+" />
+        <terminal x="30" y="130" orientation="s" type="Generic" uuid="{31543dac-e7f9-417c-ad83-0af0ab377bef}" name="A-" />
+        <terminal x="50" y="130" orientation="s" type="Generic" uuid="{48d89e7d-6ab7-4f1b-924a-f4f01af0d1b6}" name="B+" />
+        <terminal x="70" y="130" orientation="s" type="Generic" uuid="{f16b5fe1-71ab-4478-89a4-b49d796b8fa7}" name="B-" />
+        <terminal x="110" y="10" orientation="e" type="Generic" uuid="{cd979259-df9e-4da6-8a87-1911c68a4ae4}" name="PUL+" />
+        <terminal x="110" y="30" orientation="e" type="Generic" uuid="{6c188912-34ed-4eb0-8e5b-d14ba0c8a6ec}" name="PUL-" />
+        <terminal x="110" y="50" orientation="e" type="Generic" uuid="{f6cea481-07c6-4bca-8449-36f5471d2c27}" name="DIR+" />
+        <terminal x="110" y="70" orientation="e" type="Generic" uuid="{c65d9151-4b2c-49db-b44f-c2a219a2bfed}" name="DIR-" />
+        <terminal x="110" y="90" orientation="e" type="Generic" uuid="{e28691e0-240e-48ca-8090-d7f754a7d195}" name="ENA+" />
+        <terminal x="110" y="110" orientation="e" type="Generic" uuid="{b3bca293-3710-4640-bcab-93adb828f55a}" name="ENA-" />
+    </description>
+</definition>

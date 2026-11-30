@@ -1,0 +1,103 @@
+<?xml version='1.0' encoding='utf-8'?>
+<definition version="0.100.0" type="element" link_type="simple" width="240" height="380" hotspot_x="20" hotspot_y="20">
+    <uuid uuid="{0696c2f4-5257-472d-afc2-ec66fd06f45c}" />
+    <names>
+        <name lang="en">VFD Nflixin 9600 series 2.2 kW 220 V</name>
+        <name lang="fr">Variateur Nflixin série 9600 2,2 kW 220 V</name>
+        <name lang="pt">Inversor Nflixin série 9600 2,2 kW 220 V</name>
+    </names>
+    <informations />
+    <description>
+        <rect uuid="{41e12cab-8eda-4a9e-b1cd-563eae6b9653}" x="0" y="0" width="200" height="340" antialias="true" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <line uuid="{b32d6213-64b5-46a2-81c3-b2ef5241a6d5}" x1="10" y1="0" x2="10" y2="-10" antialias="true" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <line uuid="{586d998a-49c8-454c-a3c6-bd4a3a8e2b9e}" x1="30" y1="0" x2="30" y2="-10" antialias="true" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <line uuid="{ac9482e8-c35b-41bf-8e7b-ed813248db1e}" x1="50" y1="0" x2="50" y2="-10" antialias="true" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <line uuid="{2a8d6052-e9e5-4c5a-9a0d-669c6ce507f1}" x1="70" y1="0" x2="70" y2="-10" antialias="true" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <text uuid="{8a9e6c41-c20f-4d19-8835-762b3f56d280}" x="7" y="12" text="R" rotation="0" font="Sans Serif,7,-1,5,50,0,0,0,0,0" color="#000000" />
+        <text uuid="{d2e019df-6d9e-4862-8cf5-3bdce54ecb45}" x="27" y="12" text="S" rotation="0" font="Sans Serif,7,-1,5,50,0,0,0,0,0" color="#000000" />
+        <text uuid="{306de0cb-6953-4b1f-9398-80072559e0d3}" x="47" y="12" text="T" rotation="0" font="Sans Serif,7,-1,5,50,0,0,0,0,0" color="#000000" />
+        <text uuid="{d293c399-694e-4f0d-b8a3-d568c2944fda}" x="67" y="12" text="E" rotation="0" font="Sans Serif,7,-1,5,50,0,0,0,0,0" color="#000000" />
+        <line uuid="{813e9622-f85a-488d-b33f-5836743d1a72}" x1="0" y1="10" x2="-10" y2="10" antialias="true" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <line uuid="{6ce337cb-20b4-4411-b2ee-7642785cbac4}" x1="0" y1="30" x2="-10" y2="30" antialias="true" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <line uuid="{c78f68e0-a3a5-46a2-aa45-0a8ccf8d8974}" x1="0" y1="50" x2="-10" y2="50" antialias="true" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <line uuid="{b9964997-9b95-4d9b-87b7-ea1bd3b6eb51}" x1="0" y1="70" x2="-10" y2="70" antialias="true" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <line uuid="{e95f5c01-d984-402c-a832-7236e9dcf20d}" x1="0" y1="90" x2="-10" y2="90" antialias="true" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <text uuid="{2c8dfd01-9f89-4d97-a66c-d3186282dac7}" x="4" y="25" text="U" rotation="0" font="Sans Serif,7,-1,5,50,0,0,0,0,0" color="#000000" />
+        <text uuid="{6336e78e-b987-44a0-a8f4-48edaa6d764d}" x="4" y="45" text="V" rotation="0" font="Sans Serif,7,-1,5,50,0,0,0,0,0" color="#000000" />
+        <text uuid="{7636bf3e-f0c8-4e5e-8441-0b3377be3fb5}" x="4" y="60" text="W" rotation="0" font="Sans Serif,7,-1,5,50,0,0,0,0,0" color="#000000" />
+        <text uuid="{e2437b56-fac9-499e-9e46-947f0c9170bc}" x="4" y="80" text="P" rotation="0" font="Sans Serif,7,-1,5,50,0,0,0,0,0" color="#000000" />
+        <text uuid="{e5eb1179-d64d-48c2-a7a1-9212a4310d72}" x="4" y="100" text="B" rotation="0" font="Sans Serif,7,-1,5,50,0,0,0,0,0" color="#000000" />
+        <line uuid="{4a678e00-5321-4acf-8eca-f44d5ae53e3d}" x1="200" y1="10" x2="210" y2="10" antialias="true" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <line uuid="{14c7baed-c3d8-4973-93e3-54fd5697711e}" x1="200" y1="30" x2="210" y2="30" antialias="true" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <line uuid="{4ded75cf-014d-4077-a381-f77caaf460f5}" x1="200" y1="50" x2="210" y2="50" antialias="true" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <line uuid="{f1283af4-9692-488e-977b-5c80c3b32b81}" x1="200" y1="70" x2="210" y2="70" antialias="true" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <line uuid="{d24f1224-dd63-498e-bab2-5e88d956b4b8}" x1="200" y1="90" x2="210" y2="90" antialias="true" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <line uuid="{73b76d83-9e60-45f3-8ca5-ac91b7e882f2}" x1="200" y1="110" x2="210" y2="110" antialias="true" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <line uuid="{debf5084-d8a1-4df2-a13f-5f9cf2f86583}" x1="200" y1="130" x2="210" y2="130" antialias="true" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <line uuid="{a29ed20b-d23f-47bb-9755-32acdec265d7}" x1="200" y1="150" x2="210" y2="150" antialias="true" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <line uuid="{a961ee99-9ee3-410e-8de1-5e79acdf46ac}" x1="200" y1="170" x2="210" y2="170" antialias="true" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <line uuid="{1e91320c-6608-4375-8ea1-9c199788afd5}" x1="200" y1="190" x2="210" y2="190" antialias="true" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <line uuid="{1684a39f-9529-4b5c-bbb8-025cf21e3d05}" x1="200" y1="210" x2="210" y2="210" antialias="true" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <line uuid="{4f822570-b347-4a92-b03f-379b69bc4124}" x1="200" y1="230" x2="210" y2="230" antialias="true" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <line uuid="{9238c7be-6d0c-4ab1-b889-74406b3b0823}" x1="200" y1="250" x2="210" y2="250" antialias="true" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <line uuid="{f0269dfe-4854-424b-94e0-37aeeee7699f}" x1="200" y1="270" x2="210" y2="270" antialias="true" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <line uuid="{818a972b-0ff2-407b-a529-f6a1cc0a8942}" x1="200" y1="290" x2="210" y2="290" antialias="true" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <line uuid="{19941f19-ac14-4565-9ffe-f111dbe45b65}" x1="200" y1="310" x2="210" y2="310" antialias="true" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <line uuid="{eee3a663-fcdd-42f6-8e48-aeec64229db7}" x1="200" y1="330" x2="210" y2="330" antialias="true" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <text uuid="{4fca74db-adee-4766-a5ac-254e5cac6c25}" x="178" y="13" text="10V" rotation="0" font="Sans Serif,7,-1,5,50,0,0,0,0,0" color="#000000" />
+        <text uuid="{aa2e12c9-2acc-4214-82b7-e46e4fa76847}" x="178" y="33" text="24V" rotation="0" font="Sans Serif,7,-1,5,50,0,0,0,0,0" color="#000000" />
+        <text uuid="{676579aa-6440-4687-9618-c64128caf751}" x="178" y="53" text="AM" rotation="0" font="Sans Serif,7,-1,5,50,0,0,0,0,0" color="#000000" />
+        <text uuid="{0565e315-030b-4e48-8f05-4895debc0629}" x="178" y="73" text="AI1" rotation="0" font="Sans Serif,7,-1,5,50,0,0,0,0,0" color="#000000" />
+        <text uuid="{cf7a5af9-1f04-4fe0-894c-b5179dd45fa0}" x="178" y="93" text="AI2" rotation="0" font="Sans Serif,7,-1,5,50,0,0,0,0,0" color="#000000" />
+        <text uuid="{e5c3b007-6d68-4e3a-b00c-d02ce37ff636}" x="170" y="113" text="ACOM" rotation="0" font="Sans Serif,7,-1,5,50,0,0,0,0,0" color="#000000" />
+        <text uuid="{5f60f9ce-e88a-4398-ac8f-41a1963c0ba3}" x="185" y="133" text="A" rotation="0" font="Sans Serif,7,-1,5,50,0,0,0,0,0" color="#000000" />
+        <text uuid="{b489112a-d63d-4151-a424-8916a6c3ccca}" x="185" y="153" text="B" rotation="0" font="Sans Serif,7,-1,5,50,0,0,0,0,0" color="#000000" />
+        <text uuid="{f7b830b5-5e35-40bb-85db-3dc9a818a5d1}" x="180" y="173" text="X1" rotation="0" font="Sans Serif,7,-1,5,50,0,0,0,0,0" color="#000000" />
+        <text uuid="{72e35c84-9669-46a2-b0d6-f05f8cb70cc7}" x="180" y="193" text="X2" rotation="0" font="Sans Serif,7,-1,5,50,0,0,0,0,0" color="#000000" />
+        <text uuid="{ec2c4272-84a4-41b4-8561-fc3adbb0dc55}" x="180" y="213" text="X3" rotation="0" font="Sans Serif,7,-1,5,50,0,0,0,0,0" color="#000000" />
+        <text uuid="{f7ca5df7-9bef-4f5c-8ac5-a55e780df61c}" x="180" y="233" text="X4" rotation="0" font="Sans Serif,7,-1,5,50,0,0,0,0,0" color="#000000" />
+        <text uuid="{519a711e-a0ac-4599-b9f6-75a7260e29b4}" x="154" y="253" text="FWD_X5" rotation="0" font="Sans Serif,7,-1,5,50,0,0,0,0,0" color="#000000" />
+        <text uuid="{e1634fe7-61d7-4f8d-8645-774e33fa7648}" x="154" y="273" text="REV_X6" rotation="0" font="Sans Serif,7,-1,5,50,0,0,0,0,0" color="#000000" />
+        <text uuid="{407266a8-34bd-4ff4-95db-e50811405a02}" x="175" y="293" text="DO1" rotation="0" font="Sans Serif,7,-1,5,50,0,0,0,0,0" color="#000000" />
+        <text uuid="{e0b51d44-1afd-4558-921d-205cc8ce9982}" x="175" y="313" text="DO2" rotation="0" font="Sans Serif,7,-1,5,50,0,0,0,0,0" color="#000000" />
+        <text uuid="{b0ebf1ad-ae24-44c1-932f-45878891f489}" x="167" y="333" text="DCOM" rotation="0" font="Sans Serif,7,-1,5,50,0,0,0,0,0" color="#000000" />
+        <line uuid="{c626ce42-0250-4d1b-a49a-fd72b6c743cd}" x1="130" y1="340" x2="130" y2="350" antialias="true" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <line uuid="{967bff13-13bd-444e-9c7d-2fbcbb04c6d1}" x1="150" y1="340" x2="150" y2="350" antialias="true" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <line uuid="{e964d8a4-285b-445f-aaab-02f2121469e2}" x1="170" y1="340" x2="170" y2="350" antialias="true" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <text uuid="{e03cfb40-bf56-4f96-8165-14b8015e6ae7}" x="124" y="335" text="TA" rotation="0" font="Sans Serif,7,-1,5,50,0,0,0,0,0" color="#000000" />
+        <text uuid="{bc796c48-cc1b-48d2-9e56-ad6bbd7ef91e}" x="144" y="335" text="TB" rotation="0" font="Sans Serif,7,-1,5,50,0,0,0,0,0" color="#000000" />
+        <text uuid="{9291095d-5b1b-4a41-96ae-1d95abd95b9f}" x="164" y="322" text="TC" rotation="0" font="Sans Serif,7,-1,5,50,0,0,0,0,0" color="#000000" />
+        <text uuid="{9651c4b1-3937-47a3-a6f8-f55fefdfbe6b}" x="60" y="150" text="VFD" rotation="0" font="Sans Serif,12,-1,5,50,0,0,0,0,0" color="#000000" />
+        <text uuid="{46d54ee1-f85d-49b7-972d-760a5e842501}" x="50" y="170" text="Nflixin 9600" rotation="0" font="Sans Serif,8,-1,5,50,0,0,0,0,0" color="#000000" />
+        <text uuid="{7ebaae0c-d678-448a-8547-ca55d165f05d}" x="40" y="185" text="2.2 kW  220 V 1~ in" rotation="0" font="Sans Serif,7,-1,5,50,0,0,0,0,0" color="#000000" />
+        <terminal x="10" y="-10" orientation="n" type="Generic" uuid="{a3be1983-d89b-4011-8c92-ddb4611791bb}" name="R" />
+        <terminal x="30" y="-10" orientation="n" type="Generic" uuid="{0542d1dd-e5e3-42e2-baee-b7b4a7e24e07}" name="S" />
+        <terminal x="50" y="-10" orientation="n" type="Generic" uuid="{7ca6ea31-5230-464d-aacb-7857f6c81ea9}" name="T" />
+        <terminal x="70" y="-10" orientation="n" type="Generic" uuid="{13014c6e-d2b6-49f2-adde-329368b3a891}" name="E" />
+        <terminal x="-10" y="10" orientation="w" type="Generic" uuid="{b3d76ea0-25de-406d-8ab7-9c516e76135f}" name="U" />
+        <terminal x="-10" y="30" orientation="w" type="Generic" uuid="{ca1aab12-cda9-4b2a-8c4c-50a4e00e3cee}" name="V" />
+        <terminal x="-10" y="50" orientation="w" type="Generic" uuid="{28f8a2f6-8dc1-44ec-94a0-c15918ff5893}" name="W" />
+        <terminal x="-10" y="70" orientation="w" type="Generic" uuid="{2d8a2551-f284-4bbb-a265-d8a416d59abf}" name="P" />
+        <terminal x="-10" y="90" orientation="w" type="Generic" uuid="{ba39dde4-f571-40cd-b0b1-b37de72051f0}" name="B" />
+        <terminal x="210" y="10" orientation="e" type="Generic" uuid="{bffbe3fb-aa3c-4b24-b546-23e740458919}" name="10V" />
+        <terminal x="210" y="30" orientation="e" type="Generic" uuid="{ea49db8d-e771-48f5-a403-cadbf4d09c64}" name="24V" />
+        <terminal x="210" y="50" orientation="e" type="Generic" uuid="{bb2abc98-f3c8-4caf-bc5c-d2148b5f32d4}" name="AM" />
+        <terminal x="210" y="70" orientation="e" type="Generic" uuid="{5b76860c-ca9f-4aec-9d2e-d536abd1a061}" name="AI1" />
+        <terminal x="210" y="90" orientation="e" type="Generic" uuid="{ad64630c-6977-45e7-9780-d6173f5ee40f}" name="AI2" />
+        <terminal x="210" y="110" orientation="e" type="Generic" uuid="{eedb1453-9d80-4208-aef9-078dee0e6c5e}" name="ACOM" />
+        <terminal x="210" y="130" orientation="e" type="Generic" uuid="{4c9e143e-9c2e-4ec8-ba21-3f67a37dd8af}" name="485A" />
+        <terminal x="210" y="150" orientation="e" type="Generic" uuid="{a9a61729-a0e3-48f9-80a5-8a763fa91cfe}" name="485B" />
+        <terminal x="210" y="170" orientation="e" type="Generic" uuid="{dcb042fb-c2ea-4d1e-8cff-0473f6e705a0}" name="X1" />
+        <terminal x="210" y="190" orientation="e" type="Generic" uuid="{b13b9c43-3df3-40d6-82d6-d9465b8fc777}" name="X2" />
+        <terminal x="210" y="210" orientation="e" type="Generic" uuid="{8b6a49a6-67ab-4216-8d78-00185c748395}" name="X3" />
+        <terminal x="210" y="230" orientation="e" type="Generic" uuid="{f0021176-fa09-4ff1-9dc0-4aaeaebfffef}" name="X4" />
+        <terminal x="210" y="250" orientation="e" type="Generic" uuid="{e009bbbc-16d3-4906-b093-f0b1a2d838ea}" name="FWD_X5" />
+        <terminal x="210" y="270" orientation="e" type="Generic" uuid="{5684a0ac-693b-4793-bfbe-1d416b1d0a1f}" name="REV_X6" />
+        <terminal x="210" y="290" orientation="e" type="Generic" uuid="{442e10e7-5064-4c48-b39f-e78f45a9b7bc}" name="DO1" />
+        <terminal x="210" y="310" orientation="e" type="Generic" uuid="{12855b67-6985-4ee2-85a1-cd0a91f27840}" name="DO2" />
+        <terminal x="210" y="330" orientation="e" type="Generic" uuid="{675135c4-6a8c-4834-8564-b888cc81878b}" name="DCOM" />
+        <terminal x="130" y="350" orientation="s" type="Generic" uuid="{f6022f44-5963-4a7d-8676-399bee04ece6}" name="TA" />
+        <terminal x="150" y="350" orientation="s" type="Generic" uuid="{e722a30f-a133-4862-ab1f-5008c96756dc}" name="TB" />
+        <terminal x="170" y="350" orientation="s" type="Generic" uuid="{501d0249-37f4-493c-80c0-1d8612160e4c}" name="TC" />
+    </description>
+</definition>

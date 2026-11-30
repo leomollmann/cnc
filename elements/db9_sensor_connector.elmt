@@ -1,0 +1,49 @@
+<?xml version='1.0' encoding='utf-8'?>
+<definition version="0.100.0" type="element" link_type="simple" width="350" height="60" hotspot_x="20" hotspot_y="20">
+    <uuid uuid="{f8a0624a-5aee-42c4-b6a1-f1b6c1fdbb63}" />
+    <names>
+        <name lang="en">DB9 connector - home sensors (1 0V, 2 +12V, 3 X1, 4 X2, 5 Y, 6 Z, 7-9 spare)</name>
+        <name lang="fr">Connecteur DB9 - capteurs</name>
+    </names>
+    <informations />
+    <description>
+        <rect uuid="{72410312-f93b-4ce1-890b-cb825f08e97a}" x="-10" y="0" width="330" height="20" antialias="true" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <line uuid="{178f8b10-86df-41f7-8019-f399f1493fda}" x1="0" y1="-10" x2="0" y2="30" antialias="true" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <line uuid="{e15505ad-ea8a-4059-860d-e40d80e289a6}" x1="20" y1="-10" x2="20" y2="30" antialias="true" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <line uuid="{3c5d758d-29b2-48f5-89b8-2c0856ad0f76}" x1="60" y1="-10" x2="60" y2="30" antialias="true" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <line uuid="{44fcc110-2aa0-494f-b807-64a6117b4a2e}" x1="100" y1="-10" x2="100" y2="30" antialias="true" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <line uuid="{07592350-2a50-4d94-a27a-978421a21cf3}" x1="140" y1="-10" x2="140" y2="30" antialias="true" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <line uuid="{789d89dd-212f-4ac0-b59e-28810765321b}" x1="180" y1="-10" x2="180" y2="30" antialias="true" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <line uuid="{f2b63a01-de6b-499e-bcfd-14aa213a7ed7}" x1="220" y1="-10" x2="220" y2="30" antialias="true" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <line uuid="{cc2fb793-2885-4b85-ac0f-b38dad83d741}" x1="260" y1="-10" x2="260" y2="30" antialias="true" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <line uuid="{32a4526e-dbe2-42f4-b541-e6b92c53b58a}" x1="300" y1="-10" x2="300" y2="30" antialias="true" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <text uuid="{e724194c-967a-4427-a00e-d730505bd246}" x="2" y="14" text="1" rotation="0" font="Sans Serif,6,-1,5,50,0,0,0,0,0" color="#000000" />
+        <text uuid="{a74b1abe-538e-4c20-9d23-59d19827315c}" x="22" y="14" text="2" rotation="0" font="Sans Serif,6,-1,5,50,0,0,0,0,0" color="#000000" />
+        <text uuid="{4cf60d86-6876-4bdd-a8fa-31927e8aabfe}" x="62" y="14" text="3" rotation="0" font="Sans Serif,6,-1,5,50,0,0,0,0,0" color="#000000" />
+        <text uuid="{fe20a2c3-9e17-424d-b775-51a6037f5eb8}" x="102" y="14" text="7" rotation="0" font="Sans Serif,6,-1,5,50,0,0,0,0,0" color="#000000" />
+        <text uuid="{8556a14e-355e-4ca9-8176-ebd3ab4841c7}" x="142" y="14" text="4" rotation="0" font="Sans Serif,6,-1,5,50,0,0,0,0,0" color="#000000" />
+        <text uuid="{fafff280-3490-49f7-8a07-4f6290281399}" x="182" y="14" text="8" rotation="0" font="Sans Serif,6,-1,5,50,0,0,0,0,0" color="#000000" />
+        <text uuid="{7f172b13-b660-4e0c-adf6-0cf7266c8978}" x="222" y="14" text="5" rotation="0" font="Sans Serif,6,-1,5,50,0,0,0,0,0" color="#000000" />
+        <text uuid="{587d9e5d-765d-4ab1-b260-1de2ec207cb5}" x="262" y="14" text="9" rotation="0" font="Sans Serif,6,-1,5,50,0,0,0,0,0" color="#000000" />
+        <text uuid="{b293aff3-a171-484c-9729-ee9956fb7b0e}" x="302" y="14" text="6" rotation="0" font="Sans Serif,6,-1,5,50,0,0,0,0,0" color="#000000" />
+        <text uuid="{aec4a965-0a44-4290-bc8e-0b5508253ff1}" x="30" y="14" text="DB9" rotation="0" font="Sans Serif,7,-1,5,50,0,0,0,0,0" color="#000000" />
+        <terminal x="0" y="-10" orientation="n" type="Generic" uuid="{d13314df-c46e-4d1a-bf54-5bd4369cadc7}" name="1 field" />
+        <terminal x="20" y="-10" orientation="n" type="Generic" uuid="{25da87bc-ce44-483c-9ea1-5d2fb11a24a4}" name="2 field" />
+        <terminal x="60" y="-10" orientation="n" type="Generic" uuid="{2a245f26-dac0-4d5a-b0f2-3bb0ed0392bd}" name="3 field" />
+        <terminal x="100" y="-10" orientation="n" type="Generic" uuid="{a4e95243-54bf-4e9a-a658-5f78db3a68c1}" name="7 field" />
+        <terminal x="140" y="-10" orientation="n" type="Generic" uuid="{04c09381-b0d1-47d0-9324-2830af918e7f}" name="4 field" />
+        <terminal x="180" y="-10" orientation="n" type="Generic" uuid="{662b01f6-7861-4386-b2c6-962370c13efc}" name="8 field" />
+        <terminal x="220" y="-10" orientation="n" type="Generic" uuid="{cd517d8f-b596-44de-b909-2139138b82b4}" name="5 field" />
+        <terminal x="260" y="-10" orientation="n" type="Generic" uuid="{c91f16cd-f37f-4c22-b699-189f6f267849}" name="9 field" />
+        <terminal x="300" y="-10" orientation="n" type="Generic" uuid="{c17d9fa3-188f-4e37-b90b-0adaff41e3ce}" name="6 field" />
+        <terminal x="0" y="30" orientation="s" type="Generic" uuid="{a747a6ef-766d-466d-9774-9568b99819fc}" name="1 panel" />
+        <terminal x="20" y="30" orientation="s" type="Generic" uuid="{6176ec38-9a66-4fcc-8ab8-b2a0d82f440e}" name="2 panel" />
+        <terminal x="60" y="30" orientation="s" type="Generic" uuid="{f4390dad-a58f-47f1-9c32-574b667dc573}" name="3 panel" />
+        <terminal x="100" y="30" orientation="s" type="Generic" uuid="{c276f15f-03a6-45b5-b3a2-937e7f915674}" name="7 panel" />
+        <terminal x="140" y="30" orientation="s" type="Generic" uuid="{64f45e5c-4b41-4c3d-a8d9-69396f4245ab}" name="4 panel" />
+        <terminal x="180" y="30" orientation="s" type="Generic" uuid="{00828e6c-b404-46c2-9214-1217c8eec5f3}" name="8 panel" />
+        <terminal x="220" y="30" orientation="s" type="Generic" uuid="{d9c253dd-3415-41dd-8ea0-30d934f11601}" name="5 panel" />
+        <terminal x="260" y="30" orientation="s" type="Generic" uuid="{ad25cdae-b6ed-4916-a544-f2a4a9b37591}" name="9 panel" />
+        <terminal x="300" y="30" orientation="s" type="Generic" uuid="{21e276ac-7e1a-4fcf-89fa-311b42f0693e}" name="6 panel" />
+    </description>
+</definition>

@@ -1,0 +1,38 @@
+<?xml version='1.0' encoding='utf-8'?>
+<definition version="0.100.0" type="element" link_type="simple" width="140" height="110" hotspot_x="10" hotspot_y="20">
+    <uuid uuid="{8ca00a61-68a8-4014-bdd6-385de27e0d24}" />
+    <names>
+        <name lang="en">ATX power supply</name>
+        <name lang="fr">Alimentation ATX</name>
+        <name lang="pt">Fonte ATX</name>
+    </names>
+    <informations />
+    <description>
+        <rect uuid="{feacb11f-2267-45fc-a013-27b29b6ea38f}" x="0" y="0" width="120" height="70" antialias="true" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <line uuid="{6d724457-ae13-4342-af27-a30c7b367e1a}" x1="10" y1="0" x2="10" y2="-10" antialias="true" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <line uuid="{b80fa5b7-3899-4883-8461-aaf6a3865b97}" x1="30" y1="0" x2="30" y2="-10" antialias="true" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <line uuid="{148a32c5-13c4-4fc7-98e3-6a0f7f507233}" x1="50" y1="0" x2="50" y2="-10" antialias="true" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <line uuid="{6604f9b4-ba0d-4d47-99e7-5095b80b3be1}" x1="10" y1="70" x2="10" y2="80" antialias="true" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <line uuid="{80927c6a-af1a-4089-acfd-4f853234ac00}" x1="30" y1="70" x2="30" y2="80" antialias="true" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <line uuid="{2b9c6084-52de-43ba-83f0-5ccb0099962b}" x1="50" y1="70" x2="50" y2="80" antialias="true" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <line uuid="{2e87bc66-5c47-4817-bf61-71d0337226ae}" x1="70" y1="70" x2="70" y2="80" antialias="true" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <line uuid="{56f1eb01-0e3d-4bd6-8010-85e8afdc9bd7}" x1="90" y1="70" x2="90" y2="80" antialias="true" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <text uuid="{fdba5791-e722-41f3-8126-d7b06718bd3a}" x="7" y="12" text="L" rotation="0" font="Sans Serif,6,-1,5,50,0,0,0,0,0" color="#000000" />
+        <text uuid="{fbf1ea8e-8869-4345-a4c3-319eb08b3f48}" x="27" y="12" text="N" rotation="0" font="Sans Serif,6,-1,5,50,0,0,0,0,0" color="#000000" />
+        <text uuid="{46b06bb5-431c-49dc-a692-145d16cb2dce}" x="44" y="12" text="PE" rotation="0" font="Sans Serif,6,-1,5,50,0,0,0,0,0" color="#000000" />
+        <text uuid="{fe6cc32f-9981-47df-bd65-015362b4f099}" x="4" y="66" text="+5V" rotation="0" font="Sans Serif,5,-1,5,50,0,0,0,0,0" color="#000000" />
+        <text uuid="{105d63e9-4666-4923-a26d-05630742a960}" x="22" y="66" text="+12V" rotation="0" font="Sans Serif,5,-1,5,50,0,0,0,0,0" color="#000000" />
+        <text uuid="{d939e3b8-f689-454d-8dde-fd327b146cb9}" x="44" y="66" text="GND" rotation="0" font="Sans Serif,5,-1,5,50,0,0,0,0,0" color="#000000" />
+        <text uuid="{e33a7d42-8e78-4fd4-8d98-57660c37200e}" x="63" y="66" text="5VSB" rotation="0" font="Sans Serif,5,-1,5,50,0,0,0,0,0" color="#000000" />
+        <text uuid="{8affdb2f-219e-494e-a0c0-d56a6081bc1d}" x="82" y="66" text="PS_ON" rotation="0" font="Sans Serif,5,-1,5,50,0,0,0,0,0" color="#000000" />
+        <text uuid="{1e948092-f4ed-4297-8a04-e01722da4dd4}" x="38" y="36" text="ATX PSU" rotation="0" font="Sans Serif,9,-1,5,50,0,0,0,0,0" color="#000000" />
+        <terminal x="10" y="-10" orientation="n" type="Generic" uuid="{7fa2ff97-37e7-435c-a0a4-8759d44de467}" name="L" />
+        <terminal x="30" y="-10" orientation="n" type="Generic" uuid="{a15fefba-d354-4e2a-8854-0291cfa93dba}" name="N" />
+        <terminal x="50" y="-10" orientation="n" type="Generic" uuid="{0042cc6a-5f3f-4ae5-8162-e97bc8ad16e5}" name="PE" />
+        <terminal x="10" y="80" orientation="s" type="Generic" uuid="{597f351e-0c66-4fd8-8818-7c260bb6602e}" name="+5V" />
+        <terminal x="30" y="80" orientation="s" type="Generic" uuid="{8c64f8b5-aef0-4786-b0bd-d9a8d9cbc377}" name="+12V" />
+        <terminal x="50" y="80" orientation="s" type="Generic" uuid="{37cede12-aae2-4a7e-9133-e3565322b05c}" name="GND" />
+        <terminal x="70" y="80" orientation="s" type="Generic" uuid="{83af003d-4789-457a-8b11-40ef4dc17508}" name="5VSB" />
+        <terminal x="90" y="80" orientation="s" type="Generic" uuid="{aac5ffb6-be39-4f2f-863a-fc94e6445911}" name="PS_ON" />
+    </description>
+</definition>

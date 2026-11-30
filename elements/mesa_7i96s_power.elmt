@@ -1,0 +1,24 @@
+<?xml version='1.0' encoding='utf-8'?>
+<definition version="0.100.0" type="element" link_type="simple" width="140" height="90" hotspot_x="20" hotspot_y="20">
+    <uuid uuid="{765ee1b0-48e3-4926-8204-ab4f7f0fb9f9}" />
+    <names>
+        <name lang="en">Mesa 7I96S P4 power (5 V only) and Ethernet</name>
+        <name lang="fr">Mesa 7I96S alimentation P4 et Ethernet</name>
+    </names>
+    <informations />
+    <description>
+        <rect uuid="{30c011e4-23c2-4d0e-ab1c-18e2176540b5}" x="0" y="0" width="110" height="60" antialias="true" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <line uuid="{86f4634c-7517-4fba-9f0a-2a093991ee77}" x1="10" y1="0" x2="10" y2="-10" antialias="true" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <line uuid="{a5a0b36c-bc47-473f-901b-9749ee96fbc2}" x1="30" y1="0" x2="30" y2="-10" antialias="true" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <line uuid="{2364eca0-db45-43aa-a40a-73ebac656895}" x1="0" y1="30" x2="-10" y2="30" antialias="true" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <text uuid="{7cb19ac8-436c-4974-a147-5c14af34e168}" x="3" y="12" text="+5V" rotation="0" font="Sans Serif,6,-1,5,50,0,0,0,0,0" color="#000000" />
+        <text uuid="{0e9273da-4a4c-4968-96df-6a62c8b2d5cf}" x="23" y="12" text="GND" rotation="0" font="Sans Serif,6,-1,5,50,0,0,0,0,0" color="#000000" />
+        <text uuid="{bb7bdea1-0cf8-44fb-9620-2f7b4e18f986}" x="3" y="40" text="ETH" rotation="0" font="Sans Serif,6,-1,5,50,0,0,0,0,0" color="#000000" />
+        <text uuid="{18e0f5cb-92e8-40bf-9cca-0949b6bed0f6}" x="45" y="28" text="7I96S" rotation="0" font="Sans Serif,9,-1,5,50,0,0,0,0,0" color="#000000" />
+        <text uuid="{aa7ddcdd-f1b6-4718-811d-3ba95eb59de8}" x="45" y="42" text="P4 (5 V only)" rotation="0" font="Sans Serif,6,-1,5,50,0,0,0,0,0" color="#000000" />
+        <text uuid="{5fab6d13-830f-44ad-8376-3e9737687835}" x="45" y="53" text="IP 10.10.10.10" rotation="0" font="Sans Serif,6,-1,5,50,0,0,0,0,0" color="#000000" />
+        <terminal x="10" y="-10" orientation="n" type="Generic" uuid="{69fe6c15-0691-4748-a585-3a4be0c6b247}" name="P4.1 +5V" />
+        <terminal x="30" y="-10" orientation="n" type="Generic" uuid="{0bcce239-58ce-4718-bfa2-7effb11ea60c}" name="P4.2 GND" />
+        <terminal x="-10" y="30" orientation="w" type="Generic" uuid="{48198d95-4a61-430a-89f4-f122914c4a04}" name="ETH" />
+    </description>
+</definition>

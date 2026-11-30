@@ -1,0 +1,23 @@
+<?xml version='1.0' encoding='utf-8'?>
+<definition version="0.100.0" type="element" link_type="simple" width="70" height="80" hotspot_x="50" hotspot_y="20">
+    <uuid uuid="{f85077a3-05be-42d6-a934-efb5484cfda1}" />
+    <names>
+        <name lang="en">Emergency stop, mushroom head, NC contact 11-12</name>
+        <name lang="fr">Arrêt d'urgence coup de poing, contact NF 11-12</name>
+    </names>
+    <informations />
+    <description>
+        <line uuid="{93ccc5a8-14c4-41b2-a41a-bff62a1bbbc6}" x1="0" y1="-10" x2="0" y2="10" antialias="true" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <line uuid="{1bc24646-6758-4e5d-b527-f00229e83837}" x1="0" y1="30" x2="0" y2="50" antialias="true" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <line uuid="{2094ea8f-679d-4281-aec4-b0d67c8f6ff0}" x1="0" y1="10" x2="7" y2="10" antialias="true" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <line uuid="{23a27772-4350-49ea-a7f4-e1d0f8ce4341}" x1="0" y1="30" x2="10" y2="8" antialias="true" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <line uuid="{2c290ecc-5a7a-44c0-8318-ca67863697d3}" x1="5" y1="19" x2="-22" y2="19" antialias="true" style="line-style:dashed;line-weight:normal;filling:none;color:black" />
+        <line uuid="{fbdbde7d-538c-4ef4-b1af-989ceaf5b007}" x1="-22" y1="9" x2="-22" y2="29" antialias="true" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <arc uuid="{8778c3c6-9bf8-499e-b368-ef54b9c0cd65}" x="-32" y="9" width="20" height="20" start="90" angle="180" antialias="true" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <text uuid="{39fe1fa3-e0c1-46eb-8836-8ea478f099a8}" x="3" y="-2" text="11" rotation="0" font="Sans Serif,6,-1,5,50,0,0,0,0,0" color="#000000" />
+        <text uuid="{40e1f3da-3a18-438c-aee3-d63540b959a2}" x="3" y="48" text="12" rotation="0" font="Sans Serif,6,-1,5,50,0,0,0,0,0" color="#000000" />
+        <text uuid="{d0d87718-6c02-4548-a314-cf3b43132a1e}" x="-40" y="44" text="E-STOP" rotation="0" font="Sans Serif,6,-1,5,50,0,0,0,0,0" color="#000000" />
+        <terminal x="0" y="-10" orientation="n" type="Generic" uuid="{bbe9f3d8-93a7-4e89-9d3e-8f239fbb7b9d}" name="11" />
+        <terminal x="0" y="50" orientation="s" type="Generic" uuid="{9212fa23-19bb-4fb0-9984-ba420c6018d0}" name="12" />
+    </description>
+</definition>

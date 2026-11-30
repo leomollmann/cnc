@@ -1,0 +1,17 @@
+<?xml version='1.0' encoding='utf-8'?>
+<definition version="0.100.0" type="element" link_type="simple" width="50" height="40" hotspot_x="20" hotspot_y="20">
+    <uuid uuid="{db914879-0982-4647-a541-4d2cf48ec6be}" />
+    <names>
+        <name lang="en">Mesa 7I96S frame ground (top-left mounting hole)</name>
+        <name lang="fr">Mesa 7I96S masse châssis (trou de fixation)</name>
+    </names>
+    <informations />
+    <description>
+        <circle uuid="{ff7f8093-e6ac-4b45-86db-974af5c6bbcf}" x="-8" y="-8" diameter="16" antialias="true" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <line uuid="{dbc6f449-aa5a-4945-b545-50bbb38c82db}" x1="-5" y1="-5" x2="5" y2="5" antialias="true" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <line uuid="{c615230a-b8a1-434b-b895-abbffeace2fd}" x1="-5" y1="5" x2="5" y2="-5" antialias="true" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <line uuid="{b042cae5-c7ce-4094-9c48-e89354661996}" x1="8" y1="0" x2="20" y2="0" antialias="true" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <text uuid="{b03ddc88-94d3-41d4-91c0-52fee3a109c3}" x="-14" y="-12" text="7I96S FG" rotation="0" font="Sans Serif,6,-1,5,50,0,0,0,0,0" color="#000000" />
+        <terminal x="20" y="0" orientation="e" type="Generic" uuid="{0c2b1ba2-411c-4f76-80f9-771a563bc816}" name="FG" />
+    </description>
+</definition>

@@ -1,0 +1,34 @@
+<?xml version='1.0' encoding='utf-8'?>
+<definition version="0.100.0" type="element" link_type="simple" width="130" height="60" hotspot_x="20" hotspot_y="20">
+    <uuid uuid="{bb5aed14-dd7f-410d-aa54-293f88557508}" />
+    <names>
+        <name lang="en">GX20 aviation connector 5-pin (1 A+, 2 A-, 3 B+, 4 B-, 5 PE)</name>
+        <name lang="fr">Connecteur aviation GX20 5 broches avec PE</name>
+    </names>
+    <informations />
+    <description>
+        <rect uuid="{2579e763-6b57-4094-b6cf-53e7c5d89bb5}" x="-10" y="0" width="100" height="20" antialias="true" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <line uuid="{7aa9f65f-72ff-434a-9d31-4ca0b15c1ac8}" x1="0" y1="-10" x2="0" y2="30" antialias="true" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <line uuid="{7bed2625-2f0f-4420-9417-cd3f56644f0f}" x1="20" y1="-10" x2="20" y2="30" antialias="true" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <line uuid="{43b40931-a267-4020-bfac-35aa77201337}" x1="40" y1="-10" x2="40" y2="30" antialias="true" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <line uuid="{352d6b79-2a08-4532-8dc9-f986512a3913}" x1="60" y1="-10" x2="60" y2="30" antialias="true" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <line uuid="{b71fc88e-7015-4cec-bebc-0ef0ceef0afd}" x1="80" y1="0" x2="80" y2="30" antialias="true" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <line uuid="{01bb96ad-9eac-4dc4-8fff-46d9da278712}" x1="80" y1="10" x2="100" y2="10" antialias="true" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <text uuid="{a6563afc-ef0f-45de-a355-7e65396cfba7}" x="2" y="14" text="1" rotation="0" font="Sans Serif,6,-1,5,50,0,0,0,0,0" color="#000000" />
+        <text uuid="{2a422c4d-93ee-4eb6-a8d3-a3be121b7725}" x="22" y="14" text="2" rotation="0" font="Sans Serif,6,-1,5,50,0,0,0,0,0" color="#000000" />
+        <text uuid="{6f3b4322-ed99-4d56-855b-fb8b9d56d86e}" x="42" y="14" text="3" rotation="0" font="Sans Serif,6,-1,5,50,0,0,0,0,0" color="#000000" />
+        <text uuid="{fd6e299d-f9af-4f60-9c49-7f1c2e044849}" x="62" y="14" text="4" rotation="0" font="Sans Serif,6,-1,5,50,0,0,0,0,0" color="#000000" />
+        <text uuid="{aef8ec64-b29e-43ec-a2f6-4c7107572fd4}" x="82" y="19" text="5" rotation="0" font="Sans Serif,6,-1,5,50,0,0,0,0,0" color="#000000" />
+        <text uuid="{575186d7-d6cb-4a4b-a412-a290ee37ee70}" x="92" y="7" text="PE" rotation="0" font="Sans Serif,5,-1,5,50,0,0,0,0,0" color="#000000" />
+        <terminal x="0" y="-10" orientation="n" type="Generic" uuid="{5fecfda4-226c-4ae8-a903-372077396e2a}" name="1 A+ panel" />
+        <terminal x="20" y="-10" orientation="n" type="Generic" uuid="{104f90d6-7f8e-4cef-a4e7-aeb490ca1d44}" name="2 A- panel" />
+        <terminal x="40" y="-10" orientation="n" type="Generic" uuid="{68ce9298-3c03-4fa8-aeba-754d069c0a0a}" name="3 B+ panel" />
+        <terminal x="60" y="-10" orientation="n" type="Generic" uuid="{fed8536b-7be7-4974-a8ba-6683e740f920}" name="4 B- panel" />
+        <terminal x="100" y="10" orientation="e" type="Generic" uuid="{7e2ad2e4-c8bf-42b7-87f9-10bc9e0fa3a5}" name="5 PE panel" />
+        <terminal x="0" y="30" orientation="s" type="Generic" uuid="{d1a80c7b-2b42-470f-a131-71eb5f72048e}" name="1 A+ field" />
+        <terminal x="20" y="30" orientation="s" type="Generic" uuid="{8a0fe7d7-85a9-4e23-9b77-db3c04feffeb}" name="2 A- field" />
+        <terminal x="40" y="30" orientation="s" type="Generic" uuid="{cd48667c-7871-4d86-81d0-399d6ab516ea}" name="3 B+ field" />
+        <terminal x="60" y="30" orientation="s" type="Generic" uuid="{e9763c55-d2ae-4d57-887f-cbe1882ca071}" name="4 B- field" />
+        <terminal x="80" y="30" orientation="s" type="Generic" uuid="{208566e8-f345-4200-aca4-6b35047f0613}" name="5 PE field" />
+    </description>
+</definition>

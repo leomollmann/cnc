@@ -1,0 +1,71 @@
+<?xml version='1.0' encoding='utf-8'?>
+<definition version="0.100.0" type="element" link_type="simple" width="170" height="270" hotspot_x="20" hotspot_y="10">
+    <uuid uuid="{166cbb9d-523d-4593-aac9-7f301ecfd7a1}" />
+    <names>
+        <name lang="en">Relay board 4 channel 12 VDC</name>
+        <name lang="fr">Module 4 relais 12 VDC</name>
+    </names>
+    <informations />
+    <description>
+        <rect uuid="{5a7ea27f-da73-4d96-849d-7d8cbe5d4945}" x="0" y="0" width="130" height="240" antialias="true" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <line uuid="{890bcc46-8aa7-4923-906c-dba9e40d6f57}" x1="0" y1="10" x2="-10" y2="10" antialias="true" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <line uuid="{eb21cff0-749a-4f25-afde-bc44edd13277}" x1="0" y1="50" x2="-10" y2="50" antialias="true" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <line uuid="{8a97d076-64da-4d0a-b65d-17e293d381f1}" x1="0" y1="90" x2="-10" y2="90" antialias="true" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <line uuid="{9cd6f2bf-10cd-438b-8f17-a09aa0f58517}" x1="0" y1="130" x2="-10" y2="130" antialias="true" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <text uuid="{c113b0a0-5054-4588-bbd7-37737a42f943}" x="4" y="13" text="IN1" rotation="0" font="Sans Serif,7,-1,5,50,0,0,0,0,0" color="#000000" />
+        <text uuid="{300011f2-10f7-4803-97aa-84e1e30a0f63}" x="4" y="53" text="IN2" rotation="0" font="Sans Serif,7,-1,5,50,0,0,0,0,0" color="#000000" />
+        <text uuid="{0ae0780c-7b9a-4180-b635-0b255e38d583}" x="4" y="93" text="IN3" rotation="0" font="Sans Serif,7,-1,5,50,0,0,0,0,0" color="#000000" />
+        <text uuid="{c2fb06e7-6e7b-40fd-b776-2dc17b35719d}" x="4" y="133" text="IN4" rotation="0" font="Sans Serif,7,-1,5,50,0,0,0,0,0" color="#000000" />
+        <line uuid="{1a270b0f-d7d3-48ae-aeff-9c313feb552d}" x1="10" y1="240" x2="10" y2="250" antialias="true" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <line uuid="{3d633ee7-cfb6-4529-896a-7ef295ddc5f7}" x1="30" y1="240" x2="30" y2="250" antialias="true" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <text uuid="{d86850fe-996d-4a73-bf62-9017fabe4a1c}" x="3" y="236" text="DC+" rotation="0" font="Sans Serif,6,-1,5,50,0,0,0,0,0" color="#000000" />
+        <text uuid="{e6dcd366-8e67-4a5b-8e24-0233d9b8de20}" x="24" y="236" text="DC-" rotation="0" font="Sans Serif,6,-1,5,50,0,0,0,0,0" color="#000000" />
+        <line uuid="{76039121-c0d0-4370-83e1-42cd78236483}" x1="130" y1="10" x2="140" y2="10" antialias="true" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <line uuid="{ca7570d9-4f46-4ae9-8755-63f8e8e9b2a0}" x1="130" y1="30" x2="140" y2="30" antialias="true" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <line uuid="{a02da53b-29fb-4019-b63c-3668263edd58}" x1="130" y1="50" x2="140" y2="50" antialias="true" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <line uuid="{c391ac7f-1bc7-4348-aa14-7e0a62306294}" x1="130" y1="70" x2="140" y2="70" antialias="true" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <line uuid="{bdd60e99-9274-4e89-98cc-646e33d5bcd4}" x1="130" y1="90" x2="140" y2="90" antialias="true" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <line uuid="{40058e13-8e9c-45a7-a207-f71e9bb8fa2f}" x1="130" y1="110" x2="140" y2="110" antialias="true" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <line uuid="{76483090-f3a7-416b-a55e-880a7c245773}" x1="130" y1="130" x2="140" y2="130" antialias="true" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <line uuid="{3338335e-f747-4b18-957f-3ab9a04bf170}" x1="130" y1="150" x2="140" y2="150" antialias="true" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <line uuid="{66d04446-6b38-4244-b80e-a3a0706549b4}" x1="130" y1="170" x2="140" y2="170" antialias="true" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <line uuid="{7fe95160-9d87-4839-a571-107d112a838e}" x1="130" y1="190" x2="140" y2="190" antialias="true" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <line uuid="{bb13687c-402b-45ab-b7bb-406273c73ee1}" x1="130" y1="210" x2="140" y2="210" antialias="true" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <line uuid="{7c752c39-139c-4eb9-a29b-fc85288db098}" x1="130" y1="230" x2="140" y2="230" antialias="true" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <text uuid="{e6bc51b7-99b4-46fc-835a-f670ba77a665}" x="88" y="13" text="K1 NO" rotation="0" font="Sans Serif,6,-1,5,50,0,0,0,0,0" color="#000000" />
+        <text uuid="{d1e8a3d4-a995-4b29-b082-e704a7ebffbc}" x="82" y="33" text="K1 COM" rotation="0" font="Sans Serif,6,-1,5,50,0,0,0,0,0" color="#000000" />
+        <text uuid="{71c466c0-b7e2-49fe-9ed6-5eea274d00f3}" x="88" y="53" text="K1 NC" rotation="0" font="Sans Serif,6,-1,5,50,0,0,0,0,0" color="#000000" />
+        <text uuid="{dce1c757-50b8-4af7-b9de-940af2e0889b}" x="88" y="73" text="K2 NO" rotation="0" font="Sans Serif,6,-1,5,50,0,0,0,0,0" color="#000000" />
+        <text uuid="{7c3d66b0-d7ef-4357-aa20-272b4f645d61}" x="82" y="93" text="K2 COM" rotation="0" font="Sans Serif,6,-1,5,50,0,0,0,0,0" color="#000000" />
+        <text uuid="{b96d5191-2b73-4443-a44b-82072d3a9705}" x="88" y="113" text="K2 NC" rotation="0" font="Sans Serif,6,-1,5,50,0,0,0,0,0" color="#000000" />
+        <text uuid="{5a38eb7b-e013-43c7-b062-61d3ad3020d8}" x="88" y="133" text="K3 NO" rotation="0" font="Sans Serif,6,-1,5,50,0,0,0,0,0" color="#000000" />
+        <text uuid="{d5403761-c53b-4dc4-bc50-4e216718734b}" x="82" y="153" text="K3 COM" rotation="0" font="Sans Serif,6,-1,5,50,0,0,0,0,0" color="#000000" />
+        <text uuid="{cea2359f-42dc-42c5-bc66-01a7f878e26c}" x="88" y="173" text="K3 NC" rotation="0" font="Sans Serif,6,-1,5,50,0,0,0,0,0" color="#000000" />
+        <text uuid="{e9613174-6915-4b53-856d-c453f60b5f18}" x="88" y="193" text="K4 NO" rotation="0" font="Sans Serif,6,-1,5,50,0,0,0,0,0" color="#000000" />
+        <text uuid="{ad06d2cd-ef79-4f42-aeda-25ee2e4b8441}" x="82" y="213" text="K4 COM" rotation="0" font="Sans Serif,6,-1,5,50,0,0,0,0,0" color="#000000" />
+        <text uuid="{9024c233-7185-4c7a-a422-aa28c7733a2d}" x="88" y="233" text="K4 NC" rotation="0" font="Sans Serif,6,-1,5,50,0,0,0,0,0" color="#000000" />
+        <line uuid="{24654db1-a8ff-4242-bf3f-1ffa8ec8b85a}" x1="75" y1="60" x2="130" y2="60" antialias="true" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <line uuid="{ab3a1aae-3d02-45f4-baa5-08ec30fe2b9c}" x1="75" y1="120" x2="130" y2="120" antialias="true" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <line uuid="{9c977a63-0d52-4b60-b5ca-6a24d263ae6e}" x1="75" y1="180" x2="130" y2="180" antialias="true" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <text uuid="{6f8135f4-fb4f-45f2-9afa-c4ebbf920b2e}" x="20" y="180" text="RELAY" rotation="0" font="Sans Serif,9,-1,5,50,0,0,0,0,0" color="#000000" />
+        <text uuid="{fc4de83a-1853-4418-98ad-82d6d9fc4681}" x="14" y="195" text="4 ch  12 V" rotation="0" font="Sans Serif,7,-1,5,50,0,0,0,0,0" color="#000000" />
+        <terminal x="-10" y="10" orientation="w" type="Generic" uuid="{ed6b6f43-b3e2-4ebe-9d19-fbf19bec17e0}" name="IN1" />
+        <terminal x="-10" y="50" orientation="w" type="Generic" uuid="{b70806b1-6ba0-4b64-a7f4-34254e479aee}" name="IN2" />
+        <terminal x="-10" y="90" orientation="w" type="Generic" uuid="{94b8774e-91e1-4a42-ad94-2620300dbcfc}" name="IN3" />
+        <terminal x="-10" y="130" orientation="w" type="Generic" uuid="{bee618cf-e9b0-4398-81ea-546967281184}" name="IN4" />
+        <terminal x="10" y="250" orientation="s" type="Generic" uuid="{cca19b18-3c4a-4f6a-aabb-c9af3eaf680a}" name="DC+" />
+        <terminal x="30" y="250" orientation="s" type="Generic" uuid="{3f45e44b-7a5c-4c72-b6c2-1c425892cf4c}" name="DC-" />
+        <terminal x="140" y="10" orientation="e" type="Generic" uuid="{3f80cb05-a9c2-4bb0-9bbd-4c4e9e160047}" name="K1 NO" />
+        <terminal x="140" y="30" orientation="e" type="Generic" uuid="{031ac66e-ae89-457a-bba2-9e8cf3e4ea3b}" name="K1 COM" />
+        <terminal x="140" y="50" orientation="e" type="Generic" uuid="{208ebdb6-6aa4-459f-82ec-accb52810586}" name="K1 NC" />
+        <terminal x="140" y="70" orientation="e" type="Generic" uuid="{ad3a0efe-bfd6-43ab-ab0a-54bd4d950dcc}" name="K2 NO" />
+        <terminal x="140" y="90" orientation="e" type="Generic" uuid="{50fc0845-e41a-4777-9571-9681fa2b5fc6}" name="K2 COM" />
+        <terminal x="140" y="110" orientation="e" type="Generic" uuid="{480d68d0-9a8c-464b-96d1-831c6f7ae78b}" name="K2 NC" />
+        <terminal x="140" y="130" orientation="e" type="Generic" uuid="{2148ec1d-342f-4e28-8c0c-09071e4cf187}" name="K3 NO" />
+        <terminal x="140" y="150" orientation="e" type="Generic" uuid="{f3db15df-d2f4-49df-959b-6e6285532def}" name="K3 COM" />
+        <terminal x="140" y="170" orientation="e" type="Generic" uuid="{91aa9683-9f31-4632-832d-ee41fd32778a}" name="K3 NC" />
+        <terminal x="140" y="190" orientation="e" type="Generic" uuid="{94a9c72d-cb20-47f3-8e91-a78ef1c421fd}" name="K4 NO" />
+        <terminal x="140" y="210" orientation="e" type="Generic" uuid="{43d97a63-a662-4de7-8086-ff18f6ecc82c}" name="K4 COM" />
+        <terminal x="140" y="230" orientation="e" type="Generic" uuid="{c357e9f0-db63-423b-9064-68f0afc66e8a}" name="K4 NC" />
+    </description>
+</definition>

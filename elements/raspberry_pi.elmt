@@ -1,0 +1,23 @@
+<?xml version='1.0' encoding='utf-8'?>
+<definition version="0.100.0" type="element" link_type="simple" width="150" height="100" hotspot_x="10" hotspot_y="20">
+    <uuid uuid="{6a56e046-0172-4da0-a6a7-2d641b0662bf}" />
+    <names>
+        <name lang="en">Raspberry Pi (LinuxCNC host)</name>
+        <name lang="fr">Raspberry Pi (hôte LinuxCNC)</name>
+    </names>
+    <informations />
+    <description>
+        <rect uuid="{813851b7-6c64-47e9-8ff8-47b391c81961}" x="0" y="0" width="120" height="70" antialias="true" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <line uuid="{0dcc026a-e2f3-4a84-9717-a13f89c54552}" x1="10" y1="0" x2="10" y2="-10" antialias="true" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <line uuid="{8ef6de6a-ff31-4813-bf27-139144bd528e}" x1="30" y1="0" x2="30" y2="-10" antialias="true" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <line uuid="{3c9cd6cf-a0fc-4075-a65c-a37cd97c1641}" x1="120" y1="50" x2="130" y2="50" antialias="true" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <text uuid="{6dcd28b9-0ad2-40e2-9b10-c5526b62ba93}" x="5" y="12" text="5V" rotation="0" font="Sans Serif,6,-1,5,50,0,0,0,0,0" color="#000000" />
+        <text uuid="{342e4484-4b80-4c7c-8cd0-e86f23c175a3}" x="23" y="12" text="GND" rotation="0" font="Sans Serif,6,-1,5,50,0,0,0,0,0" color="#000000" />
+        <text uuid="{5a311790-7ab4-42d2-8fca-089e00214d45}" x="100" y="53" text="ETH" rotation="0" font="Sans Serif,6,-1,5,50,0,0,0,0,0" color="#000000" />
+        <text uuid="{fe5c3360-2c59-4f3e-9ac2-05314426110f}" x="20" y="32" text="Raspberry Pi" rotation="0" font="Sans Serif,9,-1,5,50,0,0,0,0,0" color="#000000" />
+        <text uuid="{4d16a1ed-e3be-409c-a9b1-2deff1b9bb72}" x="32" y="45" text="LinuxCNC" rotation="0" font="Sans Serif,7,-1,5,50,0,0,0,0,0" color="#000000" />
+        <terminal x="10" y="-10" orientation="n" type="Generic" uuid="{4f54edef-3a85-4265-9945-7dda61522c6d}" name="5V" />
+        <terminal x="30" y="-10" orientation="n" type="Generic" uuid="{9049ec2e-e8fd-4b13-bc80-9d7aa6dde7b0}" name="GND" />
+        <terminal x="130" y="50" orientation="e" type="Generic" uuid="{682ce1ce-6bdd-4ee0-a863-9471f3571d54}" name="ETH" />
+    </description>
+</definition>

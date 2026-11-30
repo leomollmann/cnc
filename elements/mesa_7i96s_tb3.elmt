@@ -1,0 +1,85 @@
+<?xml version='1.0' encoding='utf-8'?>
+<definition version="0.100.0" type="element" link_type="simple" width="160" height="500" hotspot_x="10" hotspot_y="10">
+    <uuid uuid="{b633c3f9-8f26-40bd-ad36-d1095000848a}" />
+    <names>
+        <name lang="en">Mesa 7I96S TB3 isolated I/O connector</name>
+        <name lang="fr">Mesa 7I96S TB3 E/S isolées</name>
+    </names>
+    <informations />
+    <description>
+        <rect uuid="{8621c551-9646-4a74-bad1-31a14cc9bdb9}" x="0" y="0" width="130" height="480" antialias="true" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <line uuid="{1d54b29e-520b-4170-8e33-a31f199187fd}" x1="130" y1="10" x2="140" y2="10" antialias="true" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <text uuid="{ab7636b3-a30d-4a10-9bd3-1c7fb2f13d71}" x="50" y="13" text="INPUT0  1" rotation="0" font="Sans Serif,7,-1,5,50,0,0,0,0,0" color="#000000" />
+        <line uuid="{726a435e-7a0d-4ab4-b6d3-4014d7122a14}" x1="130" y1="30" x2="140" y2="30" antialias="true" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <text uuid="{c06df800-7344-4220-b825-1f18e69ef41c}" x="50" y="33" text="INPUT1  2" rotation="0" font="Sans Serif,7,-1,5,50,0,0,0,0,0" color="#000000" />
+        <line uuid="{24c751d2-32b9-4040-8573-444c8b7ab4a0}" x1="130" y1="50" x2="140" y2="50" antialias="true" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <text uuid="{39c180f2-7892-48fc-a6b2-87a2e732a432}" x="50" y="53" text="INPUT2  3" rotation="0" font="Sans Serif,7,-1,5,50,0,0,0,0,0" color="#000000" />
+        <line uuid="{8851c846-9f80-4b36-826d-561888f69089}" x1="130" y1="70" x2="140" y2="70" antialias="true" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <text uuid="{9085caba-4ff2-47eb-8373-7beb24cc8890}" x="50" y="73" text="INPUT3  4" rotation="0" font="Sans Serif,7,-1,5,50,0,0,0,0,0" color="#000000" />
+        <line uuid="{3bccd401-6e5a-4087-adae-1694cee4e336}" x1="130" y1="90" x2="140" y2="90" antialias="true" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <text uuid="{77d5da92-0b68-4f90-975d-a52d76bd432e}" x="50" y="93" text="INPUT4  5" rotation="0" font="Sans Serif,7,-1,5,50,0,0,0,0,0" color="#000000" />
+        <line uuid="{1dad3a1c-fba0-4e0f-9ca8-f39994ad385c}" x1="130" y1="110" x2="140" y2="110" antialias="true" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <text uuid="{02680645-c11d-4b60-ae39-6200603b600f}" x="50" y="113" text="INPUT5  6" rotation="0" font="Sans Serif,7,-1,5,50,0,0,0,0,0" color="#000000" />
+        <line uuid="{353f0e11-e889-4886-9b62-3698557b273f}" x1="130" y1="130" x2="140" y2="130" antialias="true" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <text uuid="{6a8c4eef-402b-4f84-9526-ba6c2e08e8b1}" x="50" y="133" text="INPUT6  7" rotation="0" font="Sans Serif,7,-1,5,50,0,0,0,0,0" color="#000000" />
+        <line uuid="{eb1b7efa-3699-4735-abd1-0147afa574c0}" x1="130" y1="150" x2="140" y2="150" antialias="true" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <text uuid="{ee6a447f-c34f-4429-b92f-729c312ded69}" x="50" y="153" text="INPUT7  8" rotation="0" font="Sans Serif,7,-1,5,50,0,0,0,0,0" color="#000000" />
+        <line uuid="{898260a2-ecda-49be-95c5-4236cba172ea}" x1="130" y1="170" x2="140" y2="170" antialias="true" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <text uuid="{88e9db8f-da88-4c5f-8f9d-20097a220754}" x="50" y="173" text="INPUT8  9" rotation="0" font="Sans Serif,7,-1,5,50,0,0,0,0,0" color="#000000" />
+        <line uuid="{c6fca476-e09a-4077-a9d5-b219e077330c}" x1="130" y1="190" x2="140" y2="190" antialias="true" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <text uuid="{287fba24-8429-468a-8222-c01309ab733d}" x="50" y="193" text="INPUT9  10" rotation="0" font="Sans Serif,7,-1,5,50,0,0,0,0,0" color="#000000" />
+        <line uuid="{9edd33aa-b931-4780-ada5-ae4b7216f75a}" x1="130" y1="210" x2="140" y2="210" antialias="true" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <text uuid="{2100b003-f7b4-4676-be01-ab0a496f1572}" x="50" y="213" text="INPUT10  11" rotation="0" font="Sans Serif,7,-1,5,50,0,0,0,0,0" color="#000000" />
+        <line uuid="{de0abc3f-a734-45f6-87cd-46792ed6c7ce}" x1="130" y1="230" x2="140" y2="230" antialias="true" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <text uuid="{1a5d1544-a023-498a-bc9b-2c09e25b338f}" x="50" y="233" text="IN_COMMON  12" rotation="0" font="Sans Serif,7,-1,5,50,0,0,0,0,0" color="#000000" />
+        <line uuid="{cc1ba9b7-7941-46e3-9d2a-1a4cb91ec437}" x1="130" y1="250" x2="140" y2="250" antialias="true" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <text uuid="{464ff562-fde1-4958-bd0f-43fda23027d9}" x="50" y="253" text="OUT0-  13" rotation="0" font="Sans Serif,7,-1,5,50,0,0,0,0,0" color="#000000" />
+        <line uuid="{08177f1e-f152-4e5a-a674-6c0ee0b1eb79}" x1="130" y1="270" x2="140" y2="270" antialias="true" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <text uuid="{518bbc97-6788-46a8-bb8e-49ada2ec56dc}" x="50" y="273" text="OUT0+  14" rotation="0" font="Sans Serif,7,-1,5,50,0,0,0,0,0" color="#000000" />
+        <line uuid="{e39a6441-5920-4db8-ae7e-b6638bcd10fc}" x1="130" y1="290" x2="140" y2="290" antialias="true" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <text uuid="{694f7f6f-6630-4847-b848-d60ce1c1180d}" x="50" y="293" text="OUT1-  15" rotation="0" font="Sans Serif,7,-1,5,50,0,0,0,0,0" color="#000000" />
+        <line uuid="{cc120278-96c8-45b1-8e39-b063cab5bb65}" x1="130" y1="310" x2="140" y2="310" antialias="true" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <text uuid="{05d7ce83-cec2-40f4-9216-9930305737d4}" x="50" y="313" text="OUT1+  16" rotation="0" font="Sans Serif,7,-1,5,50,0,0,0,0,0" color="#000000" />
+        <line uuid="{fcfbc25d-a576-4019-aff0-feceadf14cd1}" x1="130" y1="330" x2="140" y2="330" antialias="true" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <text uuid="{527b2e41-9b9d-401a-8388-76dc17212387}" x="50" y="333" text="OUT2-  17" rotation="0" font="Sans Serif,7,-1,5,50,0,0,0,0,0" color="#000000" />
+        <line uuid="{0f9ae402-b9e1-49c4-94b6-b345502a9edc}" x1="130" y1="350" x2="140" y2="350" antialias="true" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <text uuid="{7af00d96-47aa-4590-97db-5d04486e9ea5}" x="50" y="353" text="OUT2+  18" rotation="0" font="Sans Serif,7,-1,5,50,0,0,0,0,0" color="#000000" />
+        <line uuid="{1449babd-faf3-444a-adf8-022489df1505}" x1="130" y1="370" x2="140" y2="370" antialias="true" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <text uuid="{5a4166bf-2395-40a8-9659-f5265f2dbe34}" x="50" y="373" text="OUT3-  19" rotation="0" font="Sans Serif,7,-1,5,50,0,0,0,0,0" color="#000000" />
+        <line uuid="{0db8cfdb-5a0c-431b-be8a-97e2e176b32e}" x1="130" y1="390" x2="140" y2="390" antialias="true" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <text uuid="{eceb270e-66bd-463f-ba85-310962d9aa6d}" x="50" y="393" text="OUT3+  20" rotation="0" font="Sans Serif,7,-1,5,50,0,0,0,0,0" color="#000000" />
+        <line uuid="{0fe418bf-5d81-44f8-8545-048860fd3a81}" x1="130" y1="410" x2="140" y2="410" antialias="true" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <text uuid="{f6318ee6-b14c-4c09-a014-bd7250df41c8}" x="50" y="413" text="OUT4A  21" rotation="0" font="Sans Serif,7,-1,5,50,0,0,0,0,0" color="#000000" />
+        <line uuid="{c523b38d-5de2-4025-bc3d-c40710866ad4}" x1="130" y1="430" x2="140" y2="430" antialias="true" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <text uuid="{d729fd6b-4e74-403b-8893-1b4047ec397b}" x="50" y="433" text="OUT4B  22" rotation="0" font="Sans Serif,7,-1,5,50,0,0,0,0,0" color="#000000" />
+        <line uuid="{93bb99d2-b74e-4905-a7cb-d206977ef7a7}" x1="130" y1="450" x2="140" y2="450" antialias="true" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <text uuid="{b36b5f86-86e2-451a-b6cd-69442dc8fb35}" x="50" y="453" text="OUT5A  23" rotation="0" font="Sans Serif,7,-1,5,50,0,0,0,0,0" color="#000000" />
+        <line uuid="{564a5810-4e5f-4e54-840d-7cdfabb4dddc}" x1="130" y1="470" x2="140" y2="470" antialias="true" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <text uuid="{b8f2d3ab-bbf8-443a-9a91-abddd647e35a}" x="50" y="473" text="OUT5B  24" rotation="0" font="Sans Serif,7,-1,5,50,0,0,0,0,0" color="#000000" />
+        <text uuid="{5e2c655e-1979-4344-967d-addd3808f019}" x="12" y="170" text="MESA 7I96S  TB3" rotation="90" font="Sans Serif,10,-1,5,50,0,0,0,0,0" color="#000000" />
+        <terminal x="140" y="10" orientation="e" type="Generic" uuid="{3cae9d9c-109e-4d74-a1e0-bf7e413026cc}" name="TB3.1" />
+        <terminal x="140" y="30" orientation="e" type="Generic" uuid="{e8544645-4295-4244-9b30-527d8f792dbe}" name="TB3.2" />
+        <terminal x="140" y="50" orientation="e" type="Generic" uuid="{bf4b1e32-135c-4ff0-9601-c85f66acea74}" name="TB3.3" />
+        <terminal x="140" y="70" orientation="e" type="Generic" uuid="{2952afa0-91fa-481e-a90e-5d312916c475}" name="TB3.4" />
+        <terminal x="140" y="90" orientation="e" type="Generic" uuid="{6060d72a-5041-479f-b262-b754e02f00c9}" name="TB3.5" />
+        <terminal x="140" y="110" orientation="e" type="Generic" uuid="{3046ce26-03e4-43f6-ac9b-b72ad217a0af}" name="TB3.6" />
+        <terminal x="140" y="130" orientation="e" type="Generic" uuid="{4afd208a-a41c-47eb-98fc-4a233ee6e7de}" name="TB3.7" />
+        <terminal x="140" y="150" orientation="e" type="Generic" uuid="{5d16789f-14ff-48bc-9681-d181d643abb4}" name="TB3.8" />
+        <terminal x="140" y="170" orientation="e" type="Generic" uuid="{d196e6e6-c6bc-4ba3-9a9c-98d3796347ff}" name="TB3.9" />
+        <terminal x="140" y="190" orientation="e" type="Generic" uuid="{089139f8-11e4-4b56-80ff-077b9113afba}" name="TB3.10" />
+        <terminal x="140" y="210" orientation="e" type="Generic" uuid="{61c444fc-5d8d-4257-b6a7-e70182ce26e0}" name="TB3.11" />
+        <terminal x="140" y="230" orientation="e" type="Generic" uuid="{3411baa1-26df-4a84-91a2-03fea5579822}" name="TB3.12" />
+        <terminal x="140" y="250" orientation="e" type="Generic" uuid="{d5bc8c3e-d918-4ca3-b05b-f930b64e85a2}" name="TB3.13" />
+        <terminal x="140" y="270" orientation="e" type="Generic" uuid="{3124424f-199a-442c-8929-71adacea70ae}" name="TB3.14" />
+        <terminal x="140" y="290" orientation="e" type="Generic" uuid="{ba7995f5-2097-49ce-b3e8-97395a1a380a}" name="TB3.15" />
+        <terminal x="140" y="310" orientation="e" type="Generic" uuid="{a8a74d73-7f37-459c-b561-434698bfd2a6}" name="TB3.16" />
+        <terminal x="140" y="330" orientation="e" type="Generic" uuid="{87793864-24bc-4770-a909-58defd3f0c56}" name="TB3.17" />
+        <terminal x="140" y="350" orientation="e" type="Generic" uuid="{16ac7398-f73b-4e34-9dbf-70eee2394861}" name="TB3.18" />
+        <terminal x="140" y="370" orientation="e" type="Generic" uuid="{5b008966-c6df-4929-91dd-17e567eb1902}" name="TB3.19" />
+        <terminal x="140" y="390" orientation="e" type="Generic" uuid="{e1a191a6-feb8-48b8-93bb-c70208977b4b}" name="TB3.20" />
+        <terminal x="140" y="410" orientation="e" type="Generic" uuid="{a3b04b2d-46e7-4995-a1a8-71d9762b2bbb}" name="TB3.21" />
+        <terminal x="140" y="430" orientation="e" type="Generic" uuid="{bff8aa21-f943-4487-b7d8-6eec42a6cdac}" name="TB3.22" />
+        <terminal x="140" y="450" orientation="e" type="Generic" uuid="{e1876b92-a268-4f53-ab36-3632fb7b74ea}" name="TB3.23" />
+        <terminal x="140" y="470" orientation="e" type="Generic" uuid="{4c0db666-4dfb-4c10-8f99-2b02b71a12b4}" name="TB3.24" />
+    </description>
+</definition>

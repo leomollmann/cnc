@@ -1,0 +1,20 @@
+<?xml version='1.0' encoding='utf-8'?>
+<definition version="0.100.0" type="element" link_type="simple" width="80" height="40" hotspot_x="20" hotspot_y="30">
+    <uuid uuid="{216aad48-1e72-44ea-bdf2-ea7a33de7b4f}" />
+    <names>
+        <name lang="en">Emergency stop, second NC contact 21-22 (horizontal)</name>
+        <name lang="fr">Arrêt d'urgence, 2e contact NF 21-22</name>
+    </names>
+    <informations />
+    <description>
+        <line uuid="{cf0225cc-2d75-49ce-aa21-0e46f60a2aca}" x1="-10" y1="0" x2="10" y2="0" antialias="true" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <line uuid="{168f060e-579b-4419-98d2-fc70c3738633}" x1="30" y1="0" x2="50" y2="0" antialias="true" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <line uuid="{0b82fee6-7d11-4f79-839e-00c1116def17}" x1="10" y1="0" x2="10" y2="-7" antialias="true" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <line uuid="{c361270c-0795-4096-aa2a-a864a1acd65e}" x1="30" y1="0" x2="8" y2="-10" antialias="true" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <line uuid="{4c0a75b0-d424-449e-86f3-058a29bb0da4}" x1="19" y1="-5" x2="19" y2="-22" antialias="true" style="line-style:dashed;line-weight:normal;filling:none;color:black" />
+        <text uuid="{aacf5f8c-543c-48a7-a45a-c4cc1aa075e3}" x="-10" y="-4" text="21" rotation="0" font="Sans Serif,6,-1,5,50,0,0,0,0,0" color="#000000" />
+        <text uuid="{5c547cc6-6694-4f5b-9556-0a0d90244a88}" x="42" y="-4" text="22" rotation="0" font="Sans Serif,6,-1,5,50,0,0,0,0,0" color="#000000" />
+        <terminal x="-10" y="0" orientation="w" type="Generic" uuid="{b7318fd9-6f4f-46ab-ae76-66494e8a4e4f}" name="21" />
+        <terminal x="50" y="0" orientation="e" type="Generic" uuid="{a7ae4e5c-4818-43bd-b673-f1af9c1e3def}" name="22" />
+    </description>
+</definition>

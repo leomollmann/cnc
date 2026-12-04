@@ -1,0 +1,22 @@
+<?xml version='1.0' encoding='utf-8'?>
+<definition version="0.100.0" type="element" link_type="simple" width="60" height="90" hotspot_x="10" hotspot_y="10">
+    <uuid uuid="{2189e094-3ba8-4796-b380-a435de630add}" />
+    <names>
+        <name lang="en">Water level float switch (reed, 2-wire)</name>
+        <name lang="fr">Interrupteur à flotteur niveau d'eau</name>
+    </names>
+    <informations />
+    <description>
+        <rect uuid="{6c0aa3a2-36a8-4ead-b64d-9116f47a2d90}" x="0" y="0" width="40" height="60" antialias="true" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <circle uuid="{6ed26d71-1a9f-4123-a196-cf61010c2361}" x="12" y="6" diameter="16" antialias="true" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <line uuid="{281e92f7-5839-43d5-ab56-d88663b64562}" x1="20" y1="22" x2="20" y2="30" antialias="true" style="line-style:dashed;line-weight:normal;filling:none;color:black" />
+        <line uuid="{dbc6f5b9-fb3c-42d6-99e3-d01e6994a088}" x1="10" y1="60" x2="10" y2="48" antialias="true" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <line uuid="{35a942b8-fbf9-4d43-bbe7-e1154caa249f}" x1="30" y1="60" x2="30" y2="48" antialias="true" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <line uuid="{5aec1f4b-5c43-4e8e-aeec-7694b82d31bd}" x1="10" y1="48" x2="28" y2="36" antialias="true" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <text uuid="{9e37e3c7-8b06-457a-851e-7d8f26befb38}" x="3" y="45" text="LVL" rotation="0" font="Sans Serif,5,-1,5,50,0,0,0,0,0" color="#000000" />
+        <line uuid="{e1fbdd37-b74e-4768-9b9a-79dc5c9ba89b}" x1="10" y1="60" x2="10" y2="70" antialias="true" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <line uuid="{4d962767-c443-4445-804f-0a02daf96116}" x1="30" y1="60" x2="30" y2="70" antialias="true" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <terminal x="10" y="70" orientation="s" type="Generic" uuid="{7a8071fc-c6f4-45a5-ac43-1b0cef9b5d8a}" name="1 signal" />
+        <terminal x="30" y="70" orientation="s" type="Generic" uuid="{e723ec60-b069-4ad9-a830-3be67a7f63f4}" name="2 common" />
+    </description>
+</definition>

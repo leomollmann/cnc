@@ -1,0 +1,22 @@
+<?xml version='1.0' encoding='utf-8'?>
+<definition version="0.100.0" type="element" link_type="simple" width="200" height="70" hotspot_x="20" hotspot_y="20">
+    <uuid uuid="{8ab0eb0e-49af-4e2e-a9b0-e9b8e1b2ac8e}" />
+    <names>
+        <name lang="en">Raspberry Pi 40-pin GPIO header (pins used: 1 3V3, 7 GPIO4, 9 GND)</name>
+        <name lang="fr">Connecteur GPIO Raspberry Pi</name>
+    </names>
+    <informations />
+    <description>
+        <rect uuid="{a0a438e4-92c8-4822-b5d2-b51c7b8ad7a3}" x="-10" y="0" width="180" height="40" antialias="true" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <line uuid="{01e466c5-d26f-4b65-ac6e-a13dd458a33e}" x1="0" y1="0" x2="0" y2="-10" antialias="true" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <line uuid="{0f1ada7d-d046-48e7-b743-274da86fb38f}" x1="80" y1="0" x2="80" y2="-10" antialias="true" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <line uuid="{f7713fcd-740b-490d-88c5-c889146f02e5}" x1="160" y1="0" x2="160" y2="-10" antialias="true" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <text uuid="{b98afd36-9e8e-47b2-89c7-6a12e0419c7c}" x="-6" y="12" text="9 GND" rotation="0" font="Sans Serif,6,-1,5,50,0,0,0,0,0" color="#000000" />
+        <text uuid="{c444ce42-c4db-4b68-9dcc-7eee409de8fc}" x="58" y="12" text="7 GPIO4 1-Wire" rotation="0" font="Sans Serif,6,-1,5,50,0,0,0,0,0" color="#000000" />
+        <text uuid="{667dbeb9-8dc7-4b0a-83ac-cb07d38e157d}" x="140" y="12" text="1 3V3" rotation="0" font="Sans Serif,6,-1,5,50,0,0,0,0,0" color="#000000" />
+        <text uuid="{8716af51-9713-4d4f-a701-631cc6cf10aa}" x="10" y="32" text="RASPBERRY PI  GPIO HEADER" rotation="0" font="Sans Serif,7,-1,5,50,0,0,0,0,0" color="#000000" />
+        <terminal x="0" y="-10" orientation="n" type="Generic" uuid="{05ce1e4c-6db2-49bb-8f05-dfb8b5d05a49}" name="pin 9 GND" />
+        <terminal x="80" y="-10" orientation="n" type="Generic" uuid="{f9aa9935-d2f4-4dff-ba75-8fb7cc57f36c}" name="pin 7 GPIO4" />
+        <terminal x="160" y="-10" orientation="n" type="Generic" uuid="{716eca4e-e2b1-47ec-92e4-8cd5e38d9218}" name="pin 1 3V3" />
+    </description>
+</definition>

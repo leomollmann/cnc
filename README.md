@@ -9,7 +9,7 @@ My journey to learn and build a CNC from scratch, with no prior knowledge
 # BOM
 
 ## Spindle & cooling
-- [x] 1x [Water-cooled spindle SQD80-2.2-24K (2.2 kW / 3 cv, 220 V 3~, 10 A, 400 Hz, 24 000 rpm, Ø80 mm)](https://oceantech-automation.com.br) -> R$ 1290,00
+- [x] 1x [Water-cooled spindle SQD80-2.2-24K (2.2 kW / 3 cv, 220 V 3~, 10 A, 400 Hz, 24 000 rpm, Ø80 mm)](https://oceantech-automation.com.br) -> R$ 1.290,00
 - [x] 1x [VFD Nflixin 9600 series 3 cv 2.2 kW, 220 V 1-ph in, 10 A out](https://inverterpro.com.br) -> R$ 634,00
 - [x] 1x [Spindle Support 80mm](https://oceantech-automation.com.br) -> R$ 149,00
 - [x] 20m [Pneumatic Hose 10mm](https://mercadolivre.com.br) -> R$ 75,00
@@ -19,8 +19,10 @@ My journey to learn and build a CNC from scratch, with no prior knowledge
 - [ ] 1x Water temperature sensor (DS18B20 waterproof) -> ~R$ 15,00
 - [ ] 1x Water level float sensor -> ~R$ 15,00
 - [x] 1x 120mm radiator -> scrap
-- [x] 2x 120mm fans -> scrap
-- [ ] 2x 140mm 12 V fans -> ~R$ 140,00
+- [x] 3x 120mm fans -> scrap
+- [ ] 2x 120mm 12 V fans -> ~R$ 40,00
+- [ ] 5x 120mm fan grid -> ?
+- [x] 1x Metal enclosure 300 x 200 x 200 mm (cooling unit) -> R$ 89,00
 
 ## Motion
 - [x] 4x [Stepper Nema 23 30Kgf](https://lojapolicompcomponentes.com.br) -> R$ 870,00
@@ -50,18 +52,21 @@ My journey to learn and build a CNC from scratch, with no prior knowledge
 - [x] 4x [Aluminium Corner Bracket for 60 Profile 90°](https://oceantech-automation.com.br) -> R$ 40,00
 
 ## Electronics
-- [ ] 1x [Mesa 7I96S Ethernet motion card (5 axes step/dir, 11 in, 6 out, 5 V)](https://store.mesanet.com/index.php?product_id=374&route=product/product) -> ~R$ 450,00 (buy in person in Germany)
+- [ ] 1x [Mesa 7I96S Ethernet motion card](https://store.mesanet.com/index.php?product_id=374&route=product/product) -> ~R$ 450,00
 - [x] 1x [Raspberry Pi 4 Model B](https://amazon.com) -> R$ 400,00
 - [x] 1x [Ethernet cable](https://amazon.com) -> R$ 10,00
 - [x] 4x [Inductive proximity sensor LJ12A3-4-Z/BX (M12, 4 mm, NPN NO, 6-36 VDC)](https://mercadolivre.com.br) -> R$ 106,00
 - [x] 2x [Power Supply 42V 500W](https://oceantech-automation.com.br) -> R$ 368,00
 - [x] 2x [Wire Track](https://oceantech-automation.com.br) -> R$ 64,00
-- [x] 7m [Shielded Wire 1mm](https://oceantech-automation.com.br) -> R$ 112,00
-- [x] 1m [Shielded Cable 8x22 AWG copper braid](https://loja.ccabos.com.br) -> R$ 9,34
-- [x] 6m [Shielded Cable 3x22 AWG copper braid](https://loja.ccabos.com.br/produtos/cabo-manga-3-vias-3x22-awg-blindado-em-malha-de-cobre/?variant=1161810722&pf=mc) -> R$ 26,10
+- [x] 11m [4 Way Shielded Wire 1mm](https://oceantech-automation.com.br) -> R$ 170,00
+- [x] 1m [9 Way Shielded Cable 8x22 AWG copper braid](https://loja.ccabos.com.br) -> R$ 9,34
+- [x] 6m [3 Way Shielded Cable 3x22 AWG copper braid](https://loja.ccabos.com.br/produtos/cabo-manga-3-vias-3x22-awg-blindado-em-malha-de-cobre/?variant=1161810722&pf=mc) -> R$ 26,10
 - [x] 6m 1mm² wire -> R$ 20,00
 - [x] 6m 1.5mm² wire -> R$ 20,00
-- [x] 1x [4-channel relay board 12 V](https://mercadolivre.com) -> R$ 40,00
+- [x] 1x [4-channel relay board 12 V](https://mercadolivre.com) -> R$ 30,00
+- [x] 1x [Plastic enclosure 280 x 180 x 140 mm](https://mercadolivre.com) -> R$ 44,00
+- [x] 1x [Pastic enclosure 110 x 90 x ](https://mercadolivre.com) -> $ 25,00
+- [x] 10m [CAT5 cable](https://mercadolivre.com) -> R$ 10,00
 
 ## Electrical panel
 - [x] 1x [Electrical box](https://oceantech-automation.com.br) -> R$ 220,00
@@ -72,12 +77,12 @@ My journey to learn and build a CNC from scratch, with no prior knowledge
 - [x] 1x [WEG bipolar circuit breaker 10A curve C](https://mercadolivre.com.br) -> R$ 40,00
 - [x] 1x [GE bipolar circuit breaker 6A curve C](https://mercadolivre.com.br) -> R$ 37,55
 - [x] 1x [Button switch](https://ryndackcomponentes.com.br) -> R$ 4,60
-- [ ] 4x [GX20 4 pin female cable connector](https://ryndackcomponentes.com.br) -> ~R$ 35,88
-- [ ] 4x [GX20 4 pin male panel connector](https://ryndackcomponentes.com.br) -> ~R$ 34,84
-- [ ] 1x [GX25 4 pin male panel connector](https://ryndackcomponentes.com.br) -> ~R$ 15,00
-- [ ] 1x [GX25 4 pin female cable connector](https://ryndackcomponentes.com.br) -> ~R$ 15,00
-- [ ] 2x [DB9 male 180° wire connector breakout](https://mercadolivre.com.br) -> ~R$ 50,00
-- [ ] 2x [DB9 female 180° wire connector breakout](https://mercadolivre.com.br) -> ~R$ 50,00
+- [x] 4x [GX20 4 pin female cable connector](https://ryndackcomponentes.com.br) -> ~R$ 35,88
+- [x] 4x [GX20 4 pin male panel connector](https://ryndackcomponentes.com.br) -> ~R$ 34,84
+- [x] 1x [GX25 4 pin male panel connector](https://ryndackcomponentes.com.br) -> ~R$ 15,00
+- [x] 1x [GX25 4 pin female cable connector](https://ryndackcomponentes.com.br) -> ~R$ 15,00
+- [x] 2x [DB9 male 180° wire connector breakout](https://mercadolivre.com.br) -> ~R$ 50,00
+- [x] 2x [DB9 female 180° wire connector breakout](https://mercadolivre.com.br) -> ~R$ 50,00
 - [x] 1x [20A 3-pole isolator switch](https://mercadolivre.com.br) -> R$ 149,00
 - [x] 1x [Digital ammeter/voltmeter](https://mercadolivre.com.br) -> R$ 70,00
 - [x] 1x [Breaker rail 30cm](https://mercadolivre.com.br) -> R$ 12,00
@@ -107,8 +112,3 @@ My journey to learn and build a CNC from scratch, with no prior knowledge
 - [x] 100x [M6 flat washer stainless](https://mercadolivre.com.br) -> R$ 19,00
 - [x] 8x [M8 socket head 40mm carbon steel](https://mercadolivre.com.br) -> R$ 13,76
 - [x] 70x [T-Nut M5](https://oceantech-automation.com.br) -> R$ 100,00
-
-# Cost summary
-- Spent (checked): **R$ 11.348,10**
-- Remaining (est.): **R$ 1.080,72**
-- Projected total: **R$ 12.428,82**

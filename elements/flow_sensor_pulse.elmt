@@ -1,0 +1,25 @@
+<?xml version='1.0' encoding='utf-8'?>
+<definition version="0.100.0" type="element" link_type="simple" width="80" height="90" hotspot_x="10" hotspot_y="10">
+    <uuid uuid="{1d553c25-eadf-43aa-82a0-4f7b4065b0d8}" />
+    <names>
+        <name lang="en">Water flow sensor, Hall pulse output (YF-S201 type, 5-24 VDC)</name>
+        <name lang="fr">Débitmètre eau à impulsions (type YF-S201)</name>
+    </names>
+    <informations />
+    <description>
+        <rect uuid="{68c80390-4759-44c2-91e7-bb5f56425180}" x="0" y="0" width="60" height="60" antialias="true" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <circle uuid="{57c0683f-0df0-4814-8d58-6f9f19044d20}" x="18" y="8" diameter="24" antialias="true" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <line uuid="{99e77518-a551-451d-b973-97c258237c65}" x1="30" y1="8" x2="30" y2="32" antialias="true" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <line uuid="{5b8cf032-66ac-4afb-94b2-309b133db92e}" x1="18" y1="20" x2="42" y2="20" antialias="true" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <text uuid="{6286fb10-a103-4034-aa01-70db2102ce95}" x="17" y="44" text="FLOW" rotation="0" font="Sans Serif,6,-1,5,50,0,0,0,0,0" color="#000000" />
+        <line uuid="{5685ee57-26d2-4672-b44b-79a5eebf8277}" x1="10" y1="60" x2="10" y2="70" antialias="true" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <line uuid="{12d24ec3-199e-4639-8862-d4d4834552c6}" x1="30" y1="60" x2="30" y2="70" antialias="true" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <line uuid="{64c811a0-b1b2-402a-be27-dd0720312213}" x1="50" y1="60" x2="50" y2="70" antialias="true" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <text uuid="{68c5cfb3-d40c-4b18-a365-0b620d3b7468}" x="4" y="57" text="RD" rotation="0" font="Sans Serif,5,-1,5,50,0,0,0,0,0" color="#000000" />
+        <text uuid="{4b69fc98-61c7-4f75-a902-d939b97a4faf}" x="24" y="57" text="YE" rotation="0" font="Sans Serif,5,-1,5,50,0,0,0,0,0" color="#000000" />
+        <text uuid="{efe71c85-5df9-4773-bde2-743f8e2a3ee1}" x="44" y="57" text="BK" rotation="0" font="Sans Serif,5,-1,5,50,0,0,0,0,0" color="#000000" />
+        <terminal x="10" y="70" orientation="s" type="Generic" uuid="{01ee52de-a83d-49f0-880a-01a77bb57ed5}" name="RD +V" />
+        <terminal x="30" y="70" orientation="s" type="Generic" uuid="{ee356019-20be-4a41-8af5-1c94564a2e76}" name="YE pulse" />
+        <terminal x="50" y="70" orientation="s" type="Generic" uuid="{5af36ed9-fb2e-48b1-9a32-9adbb358fafe}" name="BK 0V" />
+    </description>
+</definition>

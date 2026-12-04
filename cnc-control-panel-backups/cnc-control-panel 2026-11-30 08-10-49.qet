@@ -1,13 +1,13 @@
 <project title="CNC Machine - Control &amp; Distribution Panel" uuid="{81e39893-cc9c-557c-b53c-a33e6e487730}" version="0.200.1">
     <properties>
-        <property name="saveddate" show="1">11/29/26</property>
-        <property name="saveddate-eu" show="1">29-11-2026</property>
-        <property name="saveddate-us" show="1">2026-11-29</property>
+        <property name="saveddate" show="1">11/30/26</property>
+        <property name="saveddate-eu" show="1">30-11-2026</property>
+        <property name="saveddate-us" show="1">2026-11-30</property>
         <property name="savedfilename" show="1">cnc-control-panel</property>
-        <property name="savedfilepath" show="1">/Users/leonardoscholler/Documents/cnc-wiring/cnc-control-panel.qet</property>
-        <property name="savedtime" show="1">21:28</property>
+        <property name="savedfilepath" show="1">/Users/leonardoscholler/Documents/github/cnc/cnc-control-panel.qet</property>
+        <property name="savedtime" show="1">08:10</property>
     </properties>
-    <usage enabled="true" time_spent="4390"/>
+    <usage enabled="true" time_spent="5148"/>
     <newdiagrams>
         <border cols="17" colsize="60" displaycols="true" displayrows="true" rows="8" rowsize="80"/>
         <inset author="" auto_page_num="" date="null" displayAt="bottom" filename="" folio="%id/%total" indexrev="" locmach="" plant="" title="" version=""/>
@@ -101,7 +101,7 @@
                 </dynamic_texts>
                 <texts_groups/>
             </element>
-            <element freezeLabel="false" is_movable="1" orientation="0" prefix="" type="embed://import/cnc/gx24_spindle_4pin.elmt" uuid="{fad3aa63-55c7-47ab-b068-07ddfaaf6fa4}" x="110" y="560" z="10">
+            <element freezeLabel="false" is_movable="1" orientation="0" prefix="" type="embed://import/cnc/gx25_spindle_4pin.elmt" uuid="{d7aa64ac-8f27-4a84-bf37-95befa7b64c7}" x="110" y="560" z="10">
                 <terminals>
                     <terminal id="8" orientation="0" x="0" y="-6"/>
                     <terminal id="9" orientation="0" x="20" y="-6"/>
@@ -114,12 +114,12 @@
                 </terminals>
                 <inputs/>
                 <elementInformations>
-                    <elementInformation name="comment" show="1">GX24 spindle connector: 1 U, 2 V, 3 W, 4 PE</elementInformation>
+                    <elementInformation name="comment" show="1">GX25 spindle connector: 1 U, 2 V, 3 W, 4 PE (shield to PE at panel end)</elementInformation>
                     <elementInformation name="label" show="1">-X10</elementInformation>
                     <elementInformation name="location" show="1">+CAB</elementInformation>
                 </elementInformations>
                 <dynamic_texts>
-                    <dynamic_elmt_text Halignment="AlignLeft" Valignment="AlignTop" font="Liberation Sans,9,-1,0,50,0,0,0,0,0,Regular" frame="false" keep_visual_rotation="true" rotation="0" rotation_point_center="false" text_from="ElementInfo" text_width="-1" uuid="{2bd9962f-810a-409e-bb4f-3ab020d22455}" x="76" y="-16">
+                    <dynamic_elmt_text Halignment="AlignLeft" Valignment="AlignTop" font="Liberation Sans,9,-1,0,50,0,0,0,0,0,Regular" frame="false" keep_visual_rotation="true" rotation="0" rotation_point_center="false" text_from="ElementInfo" text_width="-1" uuid="{e9b062b3-0e4b-41bb-b780-6fbae74a20b5}" x="76" y="-16">
                         <text>-X10</text>
                         <info_name>label</info_name>
                     </dynamic_elmt_text>
@@ -135,7 +135,7 @@
                 </terminals>
                 <inputs/>
                 <elementInformations>
-                    <elementInformation name="comment" show="1">Spindle SQD80-2.2-24K 2.2 kW 220 V 3~ 10 A 400 Hz 24000 rpm</elementInformation>
+                    <elementInformation name="comment" show="1">Spindle SQD80-2.2-24K 2.2 kW 220 V 3~ 10 A 400 Hz 24000 rpm - body earthed, PE via GX25 pin 4</elementInformation>
                     <elementInformation name="label" show="1">-M1</elementInformation>
                     <elementInformation name="location" show="1">+MACH</elementInformation>
                     <elementInformation name="manufacturer_reference" show="1">SQD80-2.2-24K</elementInformation>
@@ -437,7 +437,7 @@
                 </dynamic_texts>
                 <texts_groups/>
             </element>
-            <element freezeLabel="false" is_movable="1" orientation="0" prefix="" type="embed://import/cnc/psu_48v_500w.elmt" uuid="{1092eb5c-2533-47cd-bafd-55cc464f3c6d}" x="630" y="430" z="10">
+            <element freezeLabel="false" is_movable="1" orientation="0" prefix="" type="embed://import/cnc/psu_42v_500w.elmt" uuid="{cd18b4a6-c572-4b25-941d-7b2c785f41dc}" x="630" y="430" z="10">
                 <terminals>
                     <terminal id="88" orientation="0" x="10" y="-6"/>
                     <terminal id="89" orientation="0" x="30" y="-6"/>
@@ -447,12 +447,12 @@
                 </terminals>
                 <inputs/>
                 <elementInformations>
-                    <elementInformation name="comment" show="1">PSU 48 V 500 W</elementInformation>
+                    <elementInformation name="comment" show="1">PSU 42 V 500 W (adjustable, set to 42 V)</elementInformation>
                     <elementInformation name="label" show="1">-G1</elementInformation>
                     <elementInformation name="location" show="1">+CAB</elementInformation>
                 </elementInformations>
                 <dynamic_texts>
-                    <dynamic_elmt_text Halignment="AlignLeft" Valignment="AlignTop" font="Liberation Sans,9,-1,0,50,0,0,0,0,0,Regular" frame="false" keep_visual_rotation="true" rotation="0" rotation_point_center="false" text_from="ElementInfo" text_width="-1" uuid="{6db53b7c-8e80-447b-a42c-6df0a4b27fa5}" x="86" y="20">
+                    <dynamic_elmt_text Halignment="AlignLeft" Valignment="AlignTop" font="Liberation Sans,9,-1,0,50,0,0,0,0,0,Regular" frame="false" keep_visual_rotation="true" rotation="0" rotation_point_center="false" text_from="ElementInfo" text_width="-1" uuid="{f73f89f4-b09b-44a9-9a19-5be9bff0b01b}" x="86" y="20">
                         <text>-G1</text>
                         <info_name>label</info_name>
                     </dynamic_elmt_text>
@@ -468,7 +468,7 @@
                 </terminals>
                 <inputs/>
                 <elementInformations>
-                    <elementInformation name="comment" show="1">MCB 2P 10 A curve C - 48 V PSUs</elementInformation>
+                    <elementInformation name="comment" show="1">MCB 2P 10 A curve C - 42 V PSUs</elementInformation>
                     <elementInformation name="label" show="1">-Q2</elementInformation>
                     <elementInformation name="location" show="1">+CAB</elementInformation>
                 </elementInformations>
@@ -876,7 +876,7 @@
                 </dynamic_texts>
                 <texts_groups/>
             </element>
-            <element freezeLabel="false" is_movable="1" orientation="0" prefix="" type="embed://import/cnc/psu_48v_500w.elmt" uuid="{b5ca4195-8cdb-45ff-812f-799a5d747d2d}" x="1030" y="430" z="10">
+            <element freezeLabel="false" is_movable="1" orientation="0" prefix="" type="embed://import/cnc/psu_42v_500w.elmt" uuid="{7bcd38f5-5c06-47ad-a56a-52d92dfb1cce}" x="1030" y="430" z="10">
                 <terminals>
                     <terminal id="161" orientation="0" x="10" y="-6"/>
                     <terminal id="162" orientation="0" x="30" y="-6"/>
@@ -886,12 +886,12 @@
                 </terminals>
                 <inputs/>
                 <elementInformations>
-                    <elementInformation name="comment" show="1">PSU 48 V 500 W</elementInformation>
+                    <elementInformation name="comment" show="1">PSU 42 V 500 W (adjustable, set to 42 V)</elementInformation>
                     <elementInformation name="label" show="1">-G2</elementInformation>
                     <elementInformation name="location" show="1">+CAB</elementInformation>
                 </elementInformations>
                 <dynamic_texts>
-                    <dynamic_elmt_text Halignment="AlignLeft" Valignment="AlignTop" font="Liberation Sans,9,-1,0,50,0,0,0,0,0,Regular" frame="false" keep_visual_rotation="true" rotation="0" rotation_point_center="false" text_from="ElementInfo" text_width="-1" uuid="{6713d091-f7e2-403f-9d28-b3d496eeaad0}" x="86" y="20">
+                    <dynamic_elmt_text Halignment="AlignLeft" Valignment="AlignTop" font="Liberation Sans,9,-1,0,50,0,0,0,0,0,Regular" frame="false" keep_visual_rotation="true" rotation="0" rotation_point_center="false" text_from="ElementInfo" text_width="-1" uuid="{b6d4590d-d6b3-4c90-8c21-c2cd851f0812}" x="86" y="20">
                         <text>-G2</text>
                         <info_name>label</info_name>
                     </dynamic_elmt_text>
@@ -1437,6 +1437,25 @@
                 </dynamic_texts>
                 <texts_groups/>
             </element>
+            <element freezeLabel="false" is_movable="1" orientation="0" prefix="" type="embed://import/10_electric/10_allpole/100_folio_referencing/02going_arrow.elmt" uuid="{cd0039ef-9d27-496d-b17a-12b2b28a56ab}" x="1613" y="730" z="10">
+                <terminals>
+                    <terminal id="226" orientation="3" x="-9" y="0"/>
+                </terminals>
+                <inputs/>
+                <links_uuids>
+                    <link_uuid uuid="{dd6579c4-b992-4ffd-be35-26d6bc740738}"/>
+                </links_uuids>
+                <elementInformations>
+                    <elementInformation name="comment" show="1">LINK:+12V-D</elementInformation>
+                </elementInformations>
+                <dynamic_texts>
+                    <dynamic_elmt_text Halignment="AlignLeft" Valignment="AlignTop" font="Liberation Sans,9,-1,5,50,0,0,0,0,0,Regular" frame="false" keep_visual_rotation="true" rotation="0" rotation_point_center="false" text_from="ElementInfo" text_width="-1" uuid="{9098ca77-5b2a-44d8-9333-90f36fcdf4d9}" x="6" y="-11.5">
+                        <text>/3.D13</text>
+                        <info_name>label</info_name>
+                    </dynamic_elmt_text>
+                </dynamic_texts>
+                <texts_groups/>
+            </element>
         </elements>
         <conductors>
             <conductor bicolor="false" bus="" cable="" color2="#000000" condsize="1" conductor_color="" conductor_section="" dash-size="1" displaytext="1" element1="{595c32d6-8e0d-4ffc-a3dd-aa533e7731ff}" element1_label="-X0:1" element1_name="Terminal block" element2="{43cff831-9e42-4bc7-a727-00e77847c15f}" element2_label="-Q0" element2_name="Differential switch" formula="" freezeLabel="false" function="" horizontal-alignment="AlignBottom" horizrotatetext="0" num="L1" numsize="9" onetextperfolio="0" tension_protocol="" terminal1="{ce25d169-cbfd-4df9-8f1a-b808b4167e9d}" terminal2="{a2841292-27f9-4e00-9f6e-8c2c65d4e0cd}" terminalname1="" terminalname2="" text_color="#000000" type="multi" uuid="{05301771-472a-4967-8e39-3cb81f99fcb1}" vertical-alignment="AlignRight" vertirotatetext="0" x="0" y="0">
@@ -1457,38 +1476,38 @@
                 <segment length="30" orientation="vertical"/>
                 <sequentialNumbers/>
             </conductor>
-            <conductor bicolor="false" bus="" cable="" color2="#000000" condsize="1" conductor_color="" conductor_section="" dash-size="1" displaytext="1" element1="{fad3aa63-55c7-47ab-b068-07ddfaaf6fa4}" element1_label="-X10" element1_name="GX24 spindle connector 4-pin (1 U, 2 V, 3 W, 4 PE)" element2="{8462a96a-b769-44e1-b4b6-a6db5d3139ff}" element2_label="-M1" element2_name="Three-phase engine" formula="" freezeLabel="false" function="" horizontal-alignment="AlignBottom" horizrotatetext="0" num="" numsize="9" onetextperfolio="0" tension_protocol="" terminal1="{8e2429c5-7354-4731-97c5-5e4fe7cac3f5}" terminal2="{9e2e1cd9-6747-4fa3-b38a-763e33fa6e02}" terminalname1="1 U field" terminalname2="U1" text_color="#000000" type="multi" uuid="{69060705-4b0e-4c73-996e-4631b8659a57}" vertical-alignment="AlignRight" vertirotatetext="0" x="0" y="0">
+            <conductor bicolor="false" bus="" cable="" color2="#000000" condsize="1" conductor_color="" conductor_section="" dash-size="1" displaytext="1" element1="{d7aa64ac-8f27-4a84-bf37-95befa7b64c7}" element1_label="-X10" element1_name="GX25 spindle connector 4-pin (1 U, 2 V, 3 W, 4 PE)" element2="{8462a96a-b769-44e1-b4b6-a6db5d3139ff}" element2_label="-M1" element2_name="Three-phase engine" formula="" freezeLabel="false" function="" horizontal-alignment="AlignBottom" horizrotatetext="0" num="" numsize="9" onetextperfolio="0" tension_protocol="" terminal1="{73c23c86-7277-4d7e-8442-50dd135698cc}" terminal2="{9e2e1cd9-6747-4fa3-b38a-763e33fa6e02}" terminalname1="1 U field" terminalname2="U1" text_color="#000000" type="multi" uuid="{8c54b671-1bf3-4d61-a3e1-866f73229880}" vertical-alignment="AlignRight" vertirotatetext="0" x="0" y="0">
                 <sequentialNumbers/>
             </conductor>
-            <conductor bicolor="false" bus="" cable="" color2="#000000" condsize="1" conductor_color="" conductor_section="" dash-size="1" displaytext="1" element1="{fad3aa63-55c7-47ab-b068-07ddfaaf6fa4}" element1_label="-X10" element1_name="GX24 spindle connector 4-pin (1 U, 2 V, 3 W, 4 PE)" element2="{8462a96a-b769-44e1-b4b6-a6db5d3139ff}" element2_label="-M1" element2_name="Three-phase engine" formula="" freezeLabel="false" function="" horizontal-alignment="AlignBottom" horizrotatetext="0" num="" numsize="9" onetextperfolio="0" tension_protocol="" terminal1="{1479fe0c-aae0-4778-874e-ffb540084aab}" terminal2="{cba84234-5c5e-4c46-84cb-3c0699486f55}" terminalname1="2 V field" terminalname2="V1" text_color="#000000" type="multi" uuid="{500752f9-ed52-4d04-b753-a2c1364d0e70}" vertical-alignment="AlignRight" vertirotatetext="0" x="0" y="0">
+            <conductor bicolor="false" bus="" cable="" color2="#000000" condsize="1" conductor_color="" conductor_section="" dash-size="1" displaytext="1" element1="{d7aa64ac-8f27-4a84-bf37-95befa7b64c7}" element1_label="-X10" element1_name="GX25 spindle connector 4-pin (1 U, 2 V, 3 W, 4 PE)" element2="{8462a96a-b769-44e1-b4b6-a6db5d3139ff}" element2_label="-M1" element2_name="Three-phase engine" formula="" freezeLabel="false" function="" horizontal-alignment="AlignBottom" horizrotatetext="0" num="" numsize="9" onetextperfolio="0" tension_protocol="" terminal1="{ede7cc38-79fd-4bb2-95bb-66234eca4a77}" terminal2="{cba84234-5c5e-4c46-84cb-3c0699486f55}" terminalname1="2 V field" terminalname2="V1" text_color="#000000" type="multi" uuid="{ea4172c3-6338-4f50-b9a5-8fecdb2b5575}" vertical-alignment="AlignRight" vertirotatetext="0" x="0" y="0">
                 <sequentialNumbers/>
             </conductor>
-            <conductor bicolor="false" bus="" cable="" color2="#000000" condsize="1" conductor_color="" conductor_section="" dash-size="1" displaytext="1" element1="{fad3aa63-55c7-47ab-b068-07ddfaaf6fa4}" element1_label="-X10" element1_name="GX24 spindle connector 4-pin (1 U, 2 V, 3 W, 4 PE)" element2="{8462a96a-b769-44e1-b4b6-a6db5d3139ff}" element2_label="-M1" element2_name="Three-phase engine" formula="" freezeLabel="false" function="" horizontal-alignment="AlignBottom" horizrotatetext="0" num="" numsize="9" onetextperfolio="0" tension_protocol="" terminal1="{25e14331-7944-466f-91ec-695e48ec0865}" terminal2="{cadfb1ad-c4a0-49b2-94e7-29a805149e94}" terminalname1="3 W field" terminalname2="W1" text_color="#000000" type="multi" uuid="{0e07ebe0-3bb8-4698-8fab-059164a01a8d}" vertical-alignment="AlignRight" vertirotatetext="0" x="0" y="0">
+            <conductor bicolor="false" bus="" cable="" color2="#000000" condsize="1" conductor_color="" conductor_section="" dash-size="1" displaytext="1" element1="{d7aa64ac-8f27-4a84-bf37-95befa7b64c7}" element1_label="-X10" element1_name="GX25 spindle connector 4-pin (1 U, 2 V, 3 W, 4 PE)" element2="{8462a96a-b769-44e1-b4b6-a6db5d3139ff}" element2_label="-M1" element2_name="Three-phase engine" formula="" freezeLabel="false" function="" horizontal-alignment="AlignBottom" horizrotatetext="0" num="" numsize="9" onetextperfolio="0" tension_protocol="" terminal1="{f3d7427d-bc76-4318-ad38-200269507b3c}" terminal2="{cadfb1ad-c4a0-49b2-94e7-29a805149e94}" terminalname1="3 W field" terminalname2="W1" text_color="#000000" type="multi" uuid="{1ec5b989-4646-44cc-a0df-615d5ad2ec19}" vertical-alignment="AlignRight" vertirotatetext="0" x="0" y="0">
                 <sequentialNumbers/>
             </conductor>
-            <conductor bicolor="false" bus="" cable="" color2="#000000" condsize="1" conductor_color="" conductor_section="" dash-size="1" displaytext="1" element1="{fad3aa63-55c7-47ab-b068-07ddfaaf6fa4}" element1_label="-X10" element1_name="GX24 spindle connector 4-pin (1 U, 2 V, 3 W, 4 PE)" element2="{8462a96a-b769-44e1-b4b6-a6db5d3139ff}" element2_label="-M1" element2_name="Three-phase engine" formula="" freezeLabel="false" function="" horizontal-alignment="AlignBottom" horizrotatetext="0" num="" numsize="9" onetextperfolio="0" tension_protocol="" terminal1="{097bfce3-848d-44d2-8b3f-b69c5edd9793}" terminal2="{a832a3b3-79c6-4756-8ad6-64b0845d3674}" terminalname1="4 PE field" terminalname2="PE" text_color="#000000" type="multi" uuid="{d917f4d2-5c2c-4bd0-8b3d-27028c3af2cd}" vertical-alignment="AlignRight" vertirotatetext="0" x="0" y="0">
+            <conductor bicolor="false" bus="" cable="" color2="#000000" condsize="1" conductor_color="" conductor_section="" dash-size="1" displaytext="1" element1="{d7aa64ac-8f27-4a84-bf37-95befa7b64c7}" element1_label="-X10" element1_name="GX25 spindle connector 4-pin (1 U, 2 V, 3 W, 4 PE)" element2="{8462a96a-b769-44e1-b4b6-a6db5d3139ff}" element2_label="-M1" element2_name="Three-phase engine" formula="" freezeLabel="false" function="" horizontal-alignment="AlignBottom" horizrotatetext="0" num="" numsize="9" onetextperfolio="0" tension_protocol="" terminal1="{b4ccbe17-5f41-4663-8f75-5789c90a1fb0}" terminal2="{a832a3b3-79c6-4756-8ad6-64b0845d3674}" terminalname1="4 PE field" terminalname2="PE" text_color="#000000" type="multi" uuid="{82058309-8b5c-4f15-adbe-79f3b9c3d805}" vertical-alignment="AlignRight" vertirotatetext="0" x="0" y="0">
                 <segment length="10" orientation="vertical"/>
                 <segment length="10" orientation="horizontal"/>
                 <segment length="40" orientation="vertical"/>
                 <segment length="-20" orientation="horizontal"/>
                 <sequentialNumbers/>
             </conductor>
-            <conductor bicolor="false" bus="" cable="" color2="#000000" condsize="1" conductor_color="" conductor_section="" dash-size="1" displaytext="1" element1="{fad3aa63-55c7-47ab-b068-07ddfaaf6fa4}" element1_label="-X10" element1_name="GX24 spindle connector 4-pin (1 U, 2 V, 3 W, 4 PE)" element2="{76b619f1-f090-46a8-b2f7-777a537a3173}" element2_label="-U1" element2_name="VFD Nflixin 9600 series 2.2 kW 220 V" formula="" freezeLabel="false" function="" horizontal-alignment="AlignBottom" horizrotatetext="0" num="U" numsize="9" onetextperfolio="0" tension_protocol="" terminal1="{5af15f33-0b2a-423d-91cb-77e395be3c29}" terminal2="{b3d76ea0-25de-406d-8ab7-9c516e76135f}" terminalname1="1 U panel" terminalname2="U" text_color="#000000" type="multi" uuid="{4a3ae960-8828-40a0-9ff4-494456c44167}" vertical-alignment="AlignRight" vertirotatetext="0" x="0" y="0">
+            <conductor bicolor="false" bus="" cable="" color2="#000000" condsize="1" conductor_color="" conductor_section="" dash-size="1" displaytext="1" element1="{d7aa64ac-8f27-4a84-bf37-95befa7b64c7}" element1_label="-X10" element1_name="GX25 spindle connector 4-pin (1 U, 2 V, 3 W, 4 PE)" element2="{76b619f1-f090-46a8-b2f7-777a537a3173}" element2_label="-U1" element2_name="VFD Nflixin 9600 series 2.2 kW 220 V" formula="" freezeLabel="false" function="" horizontal-alignment="AlignBottom" horizrotatetext="0" num="U" numsize="9" onetextperfolio="0" tension_protocol="" terminal1="{0964852a-4403-45c9-9878-2f03e6440a39}" terminal2="{b3d76ea0-25de-406d-8ab7-9c516e76135f}" terminalname1="1 U panel" terminalname2="U" text_color="#000000" type="multi" uuid="{75d00dc5-fae0-4ebe-ae44-f5095212f7c4}" vertical-alignment="AlignRight" vertirotatetext="0" x="0" y="0">
                 <segment length="-110" orientation="vertical"/>
                 <segment length="110" orientation="horizontal"/>
                 <sequentialNumbers/>
             </conductor>
-            <conductor bicolor="false" bus="" cable="" color2="#000000" condsize="1" conductor_color="" conductor_section="" dash-size="1" displaytext="1" element1="{fad3aa63-55c7-47ab-b068-07ddfaaf6fa4}" element1_label="-X10" element1_name="GX24 spindle connector 4-pin (1 U, 2 V, 3 W, 4 PE)" element2="{76b619f1-f090-46a8-b2f7-777a537a3173}" element2_label="-U1" element2_name="VFD Nflixin 9600 series 2.2 kW 220 V" formula="" freezeLabel="false" function="" horizontal-alignment="AlignBottom" horizrotatetext="0" num="V" numsize="9" onetextperfolio="0" tension_protocol="" terminal1="{15e77e98-b247-4433-bfb7-31e56c6abca1}" terminal2="{ca1aab12-cda9-4b2a-8c4c-50a4e00e3cee}" terminalname1="2 V panel" terminalname2="V" text_color="#000000" type="multi" uuid="{31714bad-49b0-4cc4-8a00-3ac8751412c1}" vertical-alignment="AlignRight" vertirotatetext="0" x="0" y="0">
+            <conductor bicolor="false" bus="" cable="" color2="#000000" condsize="1" conductor_color="" conductor_section="" dash-size="1" displaytext="1" element1="{d7aa64ac-8f27-4a84-bf37-95befa7b64c7}" element1_label="-X10" element1_name="GX25 spindle connector 4-pin (1 U, 2 V, 3 W, 4 PE)" element2="{76b619f1-f090-46a8-b2f7-777a537a3173}" element2_label="-U1" element2_name="VFD Nflixin 9600 series 2.2 kW 220 V" formula="" freezeLabel="false" function="" horizontal-alignment="AlignBottom" horizrotatetext="0" num="V" numsize="9" onetextperfolio="0" tension_protocol="" terminal1="{ff6f290e-157a-4a40-8a6c-bfc11b74a253}" terminal2="{ca1aab12-cda9-4b2a-8c4c-50a4e00e3cee}" terminalname1="2 V panel" terminalname2="V" text_color="#000000" type="multi" uuid="{c4697280-9d49-472e-ac0f-73012d3013dd}" vertical-alignment="AlignRight" vertirotatetext="0" x="0" y="0">
                 <segment length="-90" orientation="vertical"/>
                 <segment length="90" orientation="horizontal"/>
                 <sequentialNumbers/>
             </conductor>
-            <conductor bicolor="false" bus="" cable="" color2="#000000" condsize="1" conductor_color="" conductor_section="" dash-size="1" displaytext="1" element1="{fad3aa63-55c7-47ab-b068-07ddfaaf6fa4}" element1_label="-X10" element1_name="GX24 spindle connector 4-pin (1 U, 2 V, 3 W, 4 PE)" element2="{76b619f1-f090-46a8-b2f7-777a537a3173}" element2_label="-U1" element2_name="VFD Nflixin 9600 series 2.2 kW 220 V" formula="" freezeLabel="false" function="" horizontal-alignment="AlignBottom" horizrotatetext="0" num="W" numsize="9" onetextperfolio="0" tension_protocol="" terminal1="{26567c42-c703-4019-a73c-04f20f562269}" terminal2="{28f8a2f6-8dc1-44ec-94a0-c15918ff5893}" terminalname1="3 W panel" terminalname2="W" text_color="#000000" type="multi" uuid="{71eb9cab-e45c-43df-8d4e-8f1ad85d6909}" vertical-alignment="AlignRight" vertirotatetext="0" x="0" y="0">
+            <conductor bicolor="false" bus="" cable="" color2="#000000" condsize="1" conductor_color="" conductor_section="" dash-size="1" displaytext="1" element1="{d7aa64ac-8f27-4a84-bf37-95befa7b64c7}" element1_label="-X10" element1_name="GX25 spindle connector 4-pin (1 U, 2 V, 3 W, 4 PE)" element2="{76b619f1-f090-46a8-b2f7-777a537a3173}" element2_label="-U1" element2_name="VFD Nflixin 9600 series 2.2 kW 220 V" formula="" freezeLabel="false" function="" horizontal-alignment="AlignBottom" horizrotatetext="0" num="W" numsize="9" onetextperfolio="0" tension_protocol="" terminal1="{b465b3f3-7a1f-4cdc-846d-6edf45037979}" terminal2="{28f8a2f6-8dc1-44ec-94a0-c15918ff5893}" terminalname1="3 W panel" terminalname2="W" text_color="#000000" type="multi" uuid="{3df4327a-f2ab-4426-840a-752942d23c97}" vertical-alignment="AlignRight" vertirotatetext="0" x="0" y="0">
                 <segment length="-70" orientation="vertical"/>
                 <segment length="70" orientation="horizontal"/>
                 <sequentialNumbers/>
             </conductor>
-            <conductor bicolor="false" bus="" cable="" color2="#000000" condsize="1" conductor_color="" conductor_section="" dash-size="1" displaytext="1" element1="{fad3aa63-55c7-47ab-b068-07ddfaaf6fa4}" element1_label="-X10" element1_name="GX24 spindle connector 4-pin (1 U, 2 V, 3 W, 4 PE)" element2="{76b619f1-f090-46a8-b2f7-777a537a3173}" element2_label="-U1" element2_name="VFD Nflixin 9600 series 2.2 kW 220 V" formula="" freezeLabel="false" function="" horizontal-alignment="AlignBottom" horizrotatetext="0" num="PE" numsize="9" onetextperfolio="0" tension_protocol="" terminal1="{7ded816b-1303-4b37-8dca-7877f8fcc40c}" terminal2="{13014c6e-d2b6-49f2-adde-329368b3a891}" terminalname1="4 PE panel" terminalname2="E" text_color="#000000" type="multi" uuid="{83fa79ca-f127-4773-8071-dc73f0e94d0a}" vertical-alignment="AlignRight" vertirotatetext="0" x="0" y="0">
+            <conductor bicolor="false" bus="" cable="" color2="#000000" condsize="1" conductor_color="" conductor_section="" dash-size="1" displaytext="1" element1="{d7aa64ac-8f27-4a84-bf37-95befa7b64c7}" element1_label="-X10" element1_name="GX25 spindle connector 4-pin (1 U, 2 V, 3 W, 4 PE)" element2="{76b619f1-f090-46a8-b2f7-777a537a3173}" element2_label="-U1" element2_name="VFD Nflixin 9600 series 2.2 kW 220 V" formula="" freezeLabel="false" function="" horizontal-alignment="AlignBottom" horizrotatetext="0" num="PE" numsize="9" onetextperfolio="0" tension_protocol="" terminal1="{f5406dd1-971c-461f-8760-f0c60636826a}" terminal2="{13014c6e-d2b6-49f2-adde-329368b3a891}" terminalname1="4 PE panel" terminalname2="E" text_color="#000000" type="multi" uuid="{7c7c1dc9-7454-4365-85f0-3e2cb5dc2160}" vertical-alignment="AlignRight" vertirotatetext="0" x="0" y="0">
                 <segment length="-10" orientation="vertical"/>
                 <segment length="10" orientation="horizontal"/>
                 <segment length="-140" orientation="vertical"/>
@@ -1534,7 +1553,7 @@
                 <segment length="-70" orientation="horizontal"/>
                 <sequentialNumbers/>
             </conductor>
-            <conductor bicolor="false" bus="" cable="" color2="#000000" condsize="1" conductor_color="" conductor_section="" dash-size="1" displaytext="1" element1="{76b619f1-f090-46a8-b2f7-777a537a3173}" element1_label="-U1" element1_name="VFD Nflixin 9600 series 2.2 kW 220 V" element2="{1092eb5c-2533-47cd-bafd-55cc464f3c6d}" element2_label="-G1" element2_name="Power supply AC/DC 48 V 500 W" formula="" freezeLabel="false" function="" horizontal-alignment="AlignBottom" horizrotatetext="0" num="PE" numsize="9" onetextperfolio="0" tension_protocol="" terminal1="{13014c6e-d2b6-49f2-adde-329368b3a891}" terminal2="{94f742db-e01a-436d-9970-a8135672f9fd}" terminalname1="E" terminalname2="PE" text_color="#000000" type="multi" uuid="{92c7e99a-bdbb-43d8-9aa7-ea023dd6af54}" vertical-alignment="AlignRight" vertirotatetext="0" x="0" y="0">
+            <conductor bicolor="false" bus="" cable="" color2="#000000" condsize="1" conductor_color="" conductor_section="" dash-size="1" displaytext="1" element1="{76b619f1-f090-46a8-b2f7-777a537a3173}" element1_label="-U1" element1_name="VFD Nflixin 9600 series 2.2 kW 220 V" element2="{cd18b4a6-c572-4b25-941d-7b2c785f41dc}" element2_label="-G1" element2_name="Power supply AC/DC 42 V 500 W (adjustable)" formula="" freezeLabel="false" function="" horizontal-alignment="AlignBottom" horizrotatetext="0" num="PE" numsize="9" onetextperfolio="0" tension_protocol="" terminal1="{13014c6e-d2b6-49f2-adde-329368b3a891}" terminal2="{498e8728-90c1-4168-831f-1a40443cf866}" terminalname1="E" terminalname2="PE" text_color="#000000" type="multi" uuid="{f4fe25bc-0ed9-401b-9c3c-ad12c582380f}" vertical-alignment="AlignRight" vertirotatetext="0" x="0" y="0">
                 <segment length="-50" orientation="vertical"/>
                 <segment length="380" orientation="horizontal"/>
                 <segment length="50" orientation="vertical"/>
@@ -1564,13 +1583,13 @@
             <conductor bicolor="false" bus="" cable="" color2="#000000" condsize="1" conductor_color="" conductor_section="" dash-size="1" displaytext="1" element1="{67b2a1cc-91ba-451c-b6b9-d74ce729fd05}" element1_label="-U2" element1_name="Stepper driver DM556" element2="{93745dc1-7c9c-462f-a7de-7545eaa64feb}" element2_label="-X11" element2_name="GX20 aviation connector 5-pin (1 A+, 2 A-, 3 B+, 4 B-, 5 PE)" formula="" freezeLabel="false" function="" horizontal-alignment="AlignBottom" horizrotatetext="0" num="" numsize="9" onetextperfolio="0" tension_protocol="" terminal1="{f16b5fe1-71ab-4478-89a4-b49d796b8fa7}" terminal2="{fed8536b-7be7-4974-a8ba-6683e740f920}" terminalname1="B-" terminalname2="4 B- panel" text_color="#000000" type="multi" uuid="{d864c447-50aa-45a7-9587-e239a0328fad}" vertical-alignment="AlignRight" vertirotatetext="0" x="0" y="0">
                 <sequentialNumbers/>
             </conductor>
-            <conductor bicolor="false" bus="" cable="" color2="#000000" condsize="1" conductor_color="" conductor_section="" dash-size="1" displaytext="1" element1="{67b2a1cc-91ba-451c-b6b9-d74ce729fd05}" element1_label="-U2" element1_name="Stepper driver DM556" element2="{1092eb5c-2533-47cd-bafd-55cc464f3c6d}" element2_label="-G1" element2_name="Power supply AC/DC 48 V 500 W" formula="" freezeLabel="false" function="" horizontal-alignment="AlignBottom" horizrotatetext="0" num="+48V-1" numsize="9" onetextperfolio="0" tension_protocol="" terminal1="{6823af12-2dbd-4e90-8ed9-c1e008dbb740}" terminal2="{a8555f06-e4b2-49f8-9d27-4cf7a4f68f2a}" terminalname1="+V" terminalname2="V+" text_color="#000000" type="multi" uuid="{5c293bcb-5e6d-4ab6-acd6-0da042e9c16f}" vertical-alignment="AlignRight" vertirotatetext="0" x="0" y="0">
+            <conductor bicolor="false" bus="" cable="" color2="#000000" condsize="1" conductor_color="" conductor_section="" dash-size="1" displaytext="1" element1="{67b2a1cc-91ba-451c-b6b9-d74ce729fd05}" element1_label="-U2" element1_name="Stepper driver DM556" element2="{cd18b4a6-c572-4b25-941d-7b2c785f41dc}" element2_label="-G1" element2_name="Power supply AC/DC 42 V 500 W (adjustable)" formula="" freezeLabel="false" function="" horizontal-alignment="AlignBottom" horizrotatetext="0" num="+42V-1" numsize="9" onetextperfolio="0" tension_protocol="" terminal1="{6823af12-2dbd-4e90-8ed9-c1e008dbb740}" terminal2="{c0e8fd78-49cd-4a31-9a28-b2bea738ebdc}" terminalname1="+V" terminalname2="V+" text_color="#000000" type="multi" uuid="{c383d443-7419-4201-8188-a26f38796478}" vertical-alignment="AlignRight" vertirotatetext="0" x="0" y="0">
                 <segment length="-40" orientation="vertical"/>
                 <segment length="70" orientation="horizontal"/>
                 <segment length="-30" orientation="vertical"/>
                 <sequentialNumbers/>
             </conductor>
-            <conductor bicolor="false" bus="" cable="" color2="#000000" condsize="1" conductor_color="" conductor_section="" dash-size="1" displaytext="1" element1="{67b2a1cc-91ba-451c-b6b9-d74ce729fd05}" element1_label="-U2" element1_name="Stepper driver DM556" element2="{1092eb5c-2533-47cd-bafd-55cc464f3c6d}" element2_label="-G1" element2_name="Power supply AC/DC 48 V 500 W" formula="" freezeLabel="false" function="" horizontal-alignment="AlignBottom" horizrotatetext="0" num="0V-1" numsize="9" onetextperfolio="0" tension_protocol="" terminal1="{cd167c20-ab37-4d33-96dc-69f28607bc69}" terminal2="{0faae173-86d7-4036-b500-934a7f329de9}" terminalname1="GND" terminalname2="V-" text_color="#000000" type="multi" uuid="{44efc3a2-180a-4c2b-8d8c-4399aa153c39}" vertical-alignment="AlignRight" vertirotatetext="0" x="0" y="0">
+            <conductor bicolor="false" bus="" cable="" color2="#000000" condsize="1" conductor_color="" conductor_section="" dash-size="1" displaytext="1" element1="{67b2a1cc-91ba-451c-b6b9-d74ce729fd05}" element1_label="-U2" element1_name="Stepper driver DM556" element2="{cd18b4a6-c572-4b25-941d-7b2c785f41dc}" element2_label="-G1" element2_name="Power supply AC/DC 42 V 500 W (adjustable)" formula="" freezeLabel="false" function="" horizontal-alignment="AlignBottom" horizrotatetext="0" num="0V-1" numsize="9" onetextperfolio="0" tension_protocol="" terminal1="{cd167c20-ab37-4d33-96dc-69f28607bc69}" terminal2="{326e9ab4-d3fb-4a3a-9abf-cd9f7526c52b}" terminalname1="GND" terminalname2="V-" text_color="#000000" type="multi" uuid="{89e49f4a-7523-47a3-8cda-9b18786a43a2}" vertical-alignment="AlignRight" vertirotatetext="0" x="0" y="0">
                 <segment length="-20" orientation="vertical"/>
                 <segment length="70" orientation="horizontal"/>
                 <segment length="-50" orientation="vertical"/>
@@ -1622,37 +1641,37 @@
             <conductor bicolor="false" bus="" cable="" color2="#000000" condsize="1" conductor_color="" conductor_section="" dash-size="1" displaytext="1" element1="{93745dc1-7c9c-462f-a7de-7545eaa64feb}" element1_label="-X11" element1_name="GX20 aviation connector 5-pin (1 A+, 2 A-, 3 B+, 4 B-, 5 PE)" element2="{f04fefbe-3b27-446a-bbe4-f89b4d76ef85}" element2_label="" element2_name="Ground" formula="" freezeLabel="false" function="" horizontal-alignment="AlignBottom" horizrotatetext="0" num="" numsize="9" onetextperfolio="0" tension_protocol="" terminal1="{7e2ad2e4-c8bf-42b7-87f9-10bc9e0fa3a5}" terminal2="{f52570dd-b18e-012e-919f-8d749298ae42}" terminalname1="5 PE panel" terminalname2="PE" text_color="#000000" type="multi" uuid="{099f2af3-0fd5-4656-8fb1-07bfc133a175}" vertical-alignment="AlignRight" vertirotatetext="0" x="0" y="0">
                 <sequentialNumbers/>
             </conductor>
-            <conductor bicolor="false" bus="" cable="" color2="#000000" condsize="1" conductor_color="" conductor_section="" dash-size="1" displaytext="1" element1="{1092eb5c-2533-47cd-bafd-55cc464f3c6d}" element1_label="-G1" element1_name="Power supply AC/DC 48 V 500 W" element2="{c82d069a-5849-40c6-85a0-3df1ed3b8730}" element2_label="-Q2" element2_name="Circuit-breaker" formula="" freezeLabel="false" function="" horizontal-alignment="AlignBottom" horizrotatetext="0" num="2L1" numsize="9" onetextperfolio="0" tension_protocol="" terminal1="{1eae69e5-f419-421b-87a8-86d52f3e9bcc}" terminal2="{e986f7b9-0ded-41a5-b082-44a9ba172c49}" terminalname1="L" terminalname2="OUT.2" text_color="#000000" type="multi" uuid="{eae8e4b2-1d4d-4d21-ac6b-41c48e12ab71}" vertical-alignment="AlignRight" vertirotatetext="0" x="0" y="0">
+            <conductor bicolor="false" bus="" cable="" color2="#000000" condsize="1" conductor_color="" conductor_section="" dash-size="1" displaytext="1" element1="{cd18b4a6-c572-4b25-941d-7b2c785f41dc}" element1_label="-G1" element1_name="Power supply AC/DC 42 V 500 W (adjustable)" element2="{c82d069a-5849-40c6-85a0-3df1ed3b8730}" element2_label="-Q2" element2_name="Circuit-breaker" formula="" freezeLabel="false" function="" horizontal-alignment="AlignBottom" horizrotatetext="0" num="2L1" numsize="9" onetextperfolio="0" tension_protocol="" terminal1="{61661072-2c80-4e00-97da-bab16a1f97d1}" terminal2="{e986f7b9-0ded-41a5-b082-44a9ba172c49}" terminalname1="L" terminalname2="OUT.2" text_color="#000000" type="multi" uuid="{ccfff2a7-6e78-4c37-ba22-8ddd2761d00b}" vertical-alignment="AlignRight" vertirotatetext="0" x="0" y="0">
                 <sequentialNumbers/>
             </conductor>
-            <conductor bicolor="false" bus="" cable="" color2="#000000" condsize="1" conductor_color="" conductor_section="" dash-size="1" displaytext="1" element1="{1092eb5c-2533-47cd-bafd-55cc464f3c6d}" element1_label="-G1" element1_name="Power supply AC/DC 48 V 500 W" element2="{c82d069a-5849-40c6-85a0-3df1ed3b8730}" element2_label="-Q2" element2_name="Circuit-breaker" formula="" freezeLabel="false" function="" horizontal-alignment="AlignBottom" horizrotatetext="0" num="2L2" numsize="9" onetextperfolio="0" tension_protocol="" terminal1="{87efc4b5-77e7-4609-a388-3631580c6070}" terminal2="{9b7978ca-7f82-4d53-bf76-fe82ff01200c}" terminalname1="N" terminalname2="OUT.4" text_color="#000000" type="multi" uuid="{cd086ba8-e81e-4161-aa8f-1dff076ea8ad}" vertical-alignment="AlignRight" vertirotatetext="0" x="0" y="0">
+            <conductor bicolor="false" bus="" cable="" color2="#000000" condsize="1" conductor_color="" conductor_section="" dash-size="1" displaytext="1" element1="{cd18b4a6-c572-4b25-941d-7b2c785f41dc}" element1_label="-G1" element1_name="Power supply AC/DC 42 V 500 W (adjustable)" element2="{c82d069a-5849-40c6-85a0-3df1ed3b8730}" element2_label="-Q2" element2_name="Circuit-breaker" formula="" freezeLabel="false" function="" horizontal-alignment="AlignBottom" horizrotatetext="0" num="2L2" numsize="9" onetextperfolio="0" tension_protocol="" terminal1="{935f6c5f-7a65-4050-9774-c8305876e6a0}" terminal2="{9b7978ca-7f82-4d53-bf76-fe82ff01200c}" terminalname1="N" terminalname2="OUT.4" text_color="#000000" type="multi" uuid="{56232d3d-ecff-45da-8835-301e4d7b8356}" vertical-alignment="AlignRight" vertirotatetext="0" x="0" y="0">
                 <sequentialNumbers/>
             </conductor>
-            <conductor bicolor="false" bus="" cable="" color2="#000000" condsize="1" conductor_color="" conductor_section="" dash-size="1" displaytext="1" element1="{1092eb5c-2533-47cd-bafd-55cc464f3c6d}" element1_label="-G1" element1_name="Power supply AC/DC 48 V 500 W" element2="{8f95d2c0-4a39-48c3-97f6-3e9b9eaed3fa}" element2_label="-U3" element2_name="Stepper driver DM556" formula="" freezeLabel="false" function="" horizontal-alignment="AlignBottom" horizrotatetext="0" num="+48V-1" numsize="9" onetextperfolio="0" tension_protocol="" terminal1="{a8555f06-e4b2-49f8-9d27-4cf7a4f68f2a}" terminal2="{6823af12-2dbd-4e90-8ed9-c1e008dbb740}" terminalname1="V+" terminalname2="+V" text_color="#000000" type="multi" uuid="{c2bf11bd-35b1-448b-9db3-e82ec6d8e58a}" vertical-alignment="AlignRight" vertirotatetext="0" x="0" y="0">
+            <conductor bicolor="false" bus="" cable="" color2="#000000" condsize="1" conductor_color="" conductor_section="" dash-size="1" displaytext="1" element1="{cd18b4a6-c572-4b25-941d-7b2c785f41dc}" element1_label="-G1" element1_name="Power supply AC/DC 42 V 500 W (adjustable)" element2="{8f95d2c0-4a39-48c3-97f6-3e9b9eaed3fa}" element2_label="-U3" element2_name="Stepper driver DM556" formula="" freezeLabel="false" function="" horizontal-alignment="AlignBottom" horizrotatetext="0" num="+42V-1" numsize="9" onetextperfolio="0" tension_protocol="" terminal1="{c0e8fd78-49cd-4a31-9a28-b2bea738ebdc}" terminal2="{6823af12-2dbd-4e90-8ed9-c1e008dbb740}" terminalname1="V+" terminalname2="+V" text_color="#000000" type="multi" uuid="{061f2021-38f3-4b66-a34c-52c4ff778c79}" vertical-alignment="AlignRight" vertirotatetext="0" x="0" y="0">
                 <segment length="30" orientation="vertical"/>
                 <segment length="130" orientation="horizontal"/>
                 <segment length="40" orientation="vertical"/>
                 <sequentialNumbers/>
             </conductor>
-            <conductor bicolor="false" bus="" cable="" color2="#000000" condsize="1" conductor_color="" conductor_section="" dash-size="1" displaytext="1" element1="{1092eb5c-2533-47cd-bafd-55cc464f3c6d}" element1_label="-G1" element1_name="Power supply AC/DC 48 V 500 W" element2="{8f95d2c0-4a39-48c3-97f6-3e9b9eaed3fa}" element2_label="-U3" element2_name="Stepper driver DM556" formula="" freezeLabel="false" function="" horizontal-alignment="AlignBottom" horizrotatetext="0" num="0V-1" numsize="9" onetextperfolio="0" tension_protocol="" terminal1="{0faae173-86d7-4036-b500-934a7f329de9}" terminal2="{cd167c20-ab37-4d33-96dc-69f28607bc69}" terminalname1="V-" terminalname2="GND" text_color="#000000" type="multi" uuid="{40fb7a36-6ca6-4752-8b2d-215ed989a658}" vertical-alignment="AlignRight" vertirotatetext="0" x="0" y="0">
+            <conductor bicolor="false" bus="" cable="" color2="#000000" condsize="1" conductor_color="" conductor_section="" dash-size="1" displaytext="1" element1="{cd18b4a6-c572-4b25-941d-7b2c785f41dc}" element1_label="-G1" element1_name="Power supply AC/DC 42 V 500 W (adjustable)" element2="{8f95d2c0-4a39-48c3-97f6-3e9b9eaed3fa}" element2_label="-U3" element2_name="Stepper driver DM556" formula="" freezeLabel="false" function="" horizontal-alignment="AlignBottom" horizrotatetext="0" num="0V-1" numsize="9" onetextperfolio="0" tension_protocol="" terminal1="{326e9ab4-d3fb-4a3a-9abf-cd9f7526c52b}" terminal2="{cd167c20-ab37-4d33-96dc-69f28607bc69}" terminalname1="V-" terminalname2="GND" text_color="#000000" type="multi" uuid="{cb9fd4e1-84b6-4159-80d1-45c0b6086755}" vertical-alignment="AlignRight" vertirotatetext="0" x="0" y="0">
                 <segment length="50" orientation="vertical"/>
                 <segment length="130" orientation="horizontal"/>
                 <segment length="20" orientation="vertical"/>
                 <sequentialNumbers/>
             </conductor>
-            <conductor bicolor="false" bus="" cable="" color2="#000000" condsize="1" conductor_color="" conductor_section="" dash-size="1" displaytext="1" element1="{1092eb5c-2533-47cd-bafd-55cc464f3c6d}" element1_label="-G1" element1_name="Power supply AC/DC 48 V 500 W" element2="{b5ca4195-8cdb-45ff-812f-799a5d747d2d}" element2_label="-G2" element2_name="Power supply AC/DC 48 V 500 W" formula="" freezeLabel="false" function="" horizontal-alignment="AlignBottom" horizrotatetext="0" num="2L1" numsize="9" onetextperfolio="0" tension_protocol="" terminal1="{1eae69e5-f419-421b-87a8-86d52f3e9bcc}" terminal2="{1eae69e5-f419-421b-87a8-86d52f3e9bcc}" terminalname1="L" terminalname2="L" text_color="#000000" type="multi" uuid="{1adbd799-d0e6-4f9a-992d-efd75da95fe9}" vertical-alignment="AlignRight" vertirotatetext="0" x="0" y="0">
+            <conductor bicolor="false" bus="" cable="" color2="#000000" condsize="1" conductor_color="" conductor_section="" dash-size="1" displaytext="1" element1="{cd18b4a6-c572-4b25-941d-7b2c785f41dc}" element1_label="-G1" element1_name="Power supply AC/DC 42 V 500 W (adjustable)" element2="{7bcd38f5-5c06-47ad-a56a-52d92dfb1cce}" element2_label="-G2" element2_name="Power supply AC/DC 42 V 500 W (adjustable)" formula="" freezeLabel="false" function="" horizontal-alignment="AlignBottom" horizrotatetext="0" num="2L1" numsize="9" onetextperfolio="0" tension_protocol="" terminal1="{61661072-2c80-4e00-97da-bab16a1f97d1}" terminal2="{61661072-2c80-4e00-97da-bab16a1f97d1}" terminalname1="L" terminalname2="L" text_color="#000000" type="multi" uuid="{b8e118f9-fe4c-4391-8c49-d8fec1520600}" vertical-alignment="AlignRight" vertirotatetext="0" x="0" y="0">
                 <segment length="-30" orientation="vertical"/>
                 <segment length="400" orientation="horizontal"/>
                 <segment length="30" orientation="vertical"/>
                 <sequentialNumbers/>
             </conductor>
-            <conductor bicolor="false" bus="" cable="" color2="#000000" condsize="1" conductor_color="" conductor_section="" dash-size="1" displaytext="1" element1="{1092eb5c-2533-47cd-bafd-55cc464f3c6d}" element1_label="-G1" element1_name="Power supply AC/DC 48 V 500 W" element2="{b5ca4195-8cdb-45ff-812f-799a5d747d2d}" element2_label="-G2" element2_name="Power supply AC/DC 48 V 500 W" formula="" freezeLabel="false" function="" horizontal-alignment="AlignBottom" horizrotatetext="0" num="2L2" numsize="9" onetextperfolio="0" tension_protocol="" terminal1="{87efc4b5-77e7-4609-a388-3631580c6070}" terminal2="{87efc4b5-77e7-4609-a388-3631580c6070}" terminalname1="N" terminalname2="N" text_color="#000000" type="multi" uuid="{8149ec2f-e55d-48fc-8d5f-4b03a98fd18d}" vertical-alignment="AlignRight" vertirotatetext="0" x="0" y="0">
+            <conductor bicolor="false" bus="" cable="" color2="#000000" condsize="1" conductor_color="" conductor_section="" dash-size="1" displaytext="1" element1="{cd18b4a6-c572-4b25-941d-7b2c785f41dc}" element1_label="-G1" element1_name="Power supply AC/DC 42 V 500 W (adjustable)" element2="{7bcd38f5-5c06-47ad-a56a-52d92dfb1cce}" element2_label="-G2" element2_name="Power supply AC/DC 42 V 500 W (adjustable)" formula="" freezeLabel="false" function="" horizontal-alignment="AlignBottom" horizrotatetext="0" num="2L2" numsize="9" onetextperfolio="0" tension_protocol="" terminal1="{935f6c5f-7a65-4050-9774-c8305876e6a0}" terminal2="{935f6c5f-7a65-4050-9774-c8305876e6a0}" terminalname1="N" terminalname2="N" text_color="#000000" type="multi" uuid="{9f4effb3-1ca6-4408-9838-7ee9854a3501}" vertical-alignment="AlignRight" vertirotatetext="0" x="0" y="0">
                 <segment length="-20" orientation="vertical"/>
                 <segment length="400" orientation="horizontal"/>
                 <segment length="20" orientation="vertical"/>
                 <sequentialNumbers/>
             </conductor>
-            <conductor bicolor="false" bus="" cable="" color2="#000000" condsize="1" conductor_color="" conductor_section="" dash-size="1" displaytext="1" element1="{1092eb5c-2533-47cd-bafd-55cc464f3c6d}" element1_label="-G1" element1_name="Power supply AC/DC 48 V 500 W" element2="{b5ca4195-8cdb-45ff-812f-799a5d747d2d}" element2_label="-G2" element2_name="Power supply AC/DC 48 V 500 W" formula="" freezeLabel="false" function="" horizontal-alignment="AlignBottom" horizrotatetext="0" num="PE" numsize="9" onetextperfolio="0" tension_protocol="" terminal1="{94f742db-e01a-436d-9970-a8135672f9fd}" terminal2="{94f742db-e01a-436d-9970-a8135672f9fd}" terminalname1="PE" terminalname2="PE" text_color="#000000" type="multi" uuid="{c5c4f06b-89bc-47cd-bce7-b9326cc18135}" vertical-alignment="AlignRight" vertirotatetext="0" x="0" y="0">
+            <conductor bicolor="false" bus="" cable="" color2="#000000" condsize="1" conductor_color="" conductor_section="" dash-size="1" displaytext="1" element1="{cd18b4a6-c572-4b25-941d-7b2c785f41dc}" element1_label="-G1" element1_name="Power supply AC/DC 42 V 500 W (adjustable)" element2="{7bcd38f5-5c06-47ad-a56a-52d92dfb1cce}" element2_label="-G2" element2_name="Power supply AC/DC 42 V 500 W (adjustable)" formula="" freezeLabel="false" function="" horizontal-alignment="AlignBottom" horizrotatetext="0" num="PE" numsize="9" onetextperfolio="0" tension_protocol="" terminal1="{498e8728-90c1-4168-831f-1a40443cf866}" terminal2="{498e8728-90c1-4168-831f-1a40443cf866}" terminalname1="PE" terminalname2="PE" text_color="#000000" type="multi" uuid="{91cd9556-56a4-4d19-97f8-7c4019e5b3ca}" vertical-alignment="AlignRight" vertirotatetext="0" x="0" y="0">
                 <segment length="-50" orientation="vertical"/>
                 <segment length="400" orientation="horizontal"/>
                 <segment length="50" orientation="vertical"/>
@@ -1740,13 +1759,13 @@
             <conductor bicolor="false" bus="" cable="" color2="#000000" condsize="1" conductor_color="" conductor_section="" dash-size="1" displaytext="1" element1="{07c9cb3c-3caf-40db-91e0-d99929e8ada0}" element1_label="-U4" element1_name="Stepper driver DM556" element2="{447ed43b-66cb-4ff6-9cb0-58de68c5c2b4}" element2_label="-X13" element2_name="GX20 aviation connector 5-pin (1 A+, 2 A-, 3 B+, 4 B-, 5 PE)" formula="" freezeLabel="false" function="" horizontal-alignment="AlignBottom" horizrotatetext="0" num="" numsize="9" onetextperfolio="0" tension_protocol="" terminal1="{f16b5fe1-71ab-4478-89a4-b49d796b8fa7}" terminal2="{fed8536b-7be7-4974-a8ba-6683e740f920}" terminalname1="B-" terminalname2="4 B- panel" text_color="#000000" type="multi" uuid="{a14e7d0e-c095-45e8-8f05-5d72d1851873}" vertical-alignment="AlignRight" vertirotatetext="0" x="0" y="0">
                 <sequentialNumbers/>
             </conductor>
-            <conductor bicolor="false" bus="" cable="" color2="#000000" condsize="1" conductor_color="" conductor_section="" dash-size="1" displaytext="1" element1="{07c9cb3c-3caf-40db-91e0-d99929e8ada0}" element1_label="-U4" element1_name="Stepper driver DM556" element2="{b5ca4195-8cdb-45ff-812f-799a5d747d2d}" element2_label="-G2" element2_name="Power supply AC/DC 48 V 500 W" formula="" freezeLabel="false" function="" horizontal-alignment="AlignBottom" horizrotatetext="0" num="+48V-2" numsize="9" onetextperfolio="0" tension_protocol="" terminal1="{6823af12-2dbd-4e90-8ed9-c1e008dbb740}" terminal2="{a8555f06-e4b2-49f8-9d27-4cf7a4f68f2a}" terminalname1="+V" terminalname2="V+" text_color="#000000" type="multi" uuid="{065ad5d3-39b0-4cd6-9c69-2313663b1f39}" vertical-alignment="AlignRight" vertirotatetext="0" x="0" y="0">
+            <conductor bicolor="false" bus="" cable="" color2="#000000" condsize="1" conductor_color="" conductor_section="" dash-size="1" displaytext="1" element1="{07c9cb3c-3caf-40db-91e0-d99929e8ada0}" element1_label="-U4" element1_name="Stepper driver DM556" element2="{7bcd38f5-5c06-47ad-a56a-52d92dfb1cce}" element2_label="-G2" element2_name="Power supply AC/DC 42 V 500 W (adjustable)" formula="" freezeLabel="false" function="" horizontal-alignment="AlignBottom" horizrotatetext="0" num="+42V-2" numsize="9" onetextperfolio="0" tension_protocol="" terminal1="{6823af12-2dbd-4e90-8ed9-c1e008dbb740}" terminal2="{c0e8fd78-49cd-4a31-9a28-b2bea738ebdc}" terminalname1="+V" terminalname2="V+" text_color="#000000" type="multi" uuid="{8cbdf037-a37c-401c-a2cb-1a8f9afd03f3}" vertical-alignment="AlignRight" vertirotatetext="0" x="0" y="0">
                 <segment length="-40" orientation="vertical"/>
                 <segment length="70" orientation="horizontal"/>
                 <segment length="-30" orientation="vertical"/>
                 <sequentialNumbers/>
             </conductor>
-            <conductor bicolor="false" bus="" cable="" color2="#000000" condsize="1" conductor_color="" conductor_section="" dash-size="1" displaytext="1" element1="{07c9cb3c-3caf-40db-91e0-d99929e8ada0}" element1_label="-U4" element1_name="Stepper driver DM556" element2="{b5ca4195-8cdb-45ff-812f-799a5d747d2d}" element2_label="-G2" element2_name="Power supply AC/DC 48 V 500 W" formula="" freezeLabel="false" function="" horizontal-alignment="AlignBottom" horizrotatetext="0" num="0V-2" numsize="9" onetextperfolio="0" tension_protocol="" terminal1="{cd167c20-ab37-4d33-96dc-69f28607bc69}" terminal2="{0faae173-86d7-4036-b500-934a7f329de9}" terminalname1="GND" terminalname2="V-" text_color="#000000" type="multi" uuid="{ec67dc8f-a028-4b59-af8c-c6f0229061c8}" vertical-alignment="AlignRight" vertirotatetext="0" x="0" y="0">
+            <conductor bicolor="false" bus="" cable="" color2="#000000" condsize="1" conductor_color="" conductor_section="" dash-size="1" displaytext="1" element1="{07c9cb3c-3caf-40db-91e0-d99929e8ada0}" element1_label="-U4" element1_name="Stepper driver DM556" element2="{7bcd38f5-5c06-47ad-a56a-52d92dfb1cce}" element2_label="-G2" element2_name="Power supply AC/DC 42 V 500 W (adjustable)" formula="" freezeLabel="false" function="" horizontal-alignment="AlignBottom" horizrotatetext="0" num="0V-2" numsize="9" onetextperfolio="0" tension_protocol="" terminal1="{cd167c20-ab37-4d33-96dc-69f28607bc69}" terminal2="{326e9ab4-d3fb-4a3a-9abf-cd9f7526c52b}" terminalname1="GND" terminalname2="V-" text_color="#000000" type="multi" uuid="{41355021-034f-4d9c-a3f0-a1825e4380da}" vertical-alignment="AlignRight" vertirotatetext="0" x="0" y="0">
                 <segment length="-20" orientation="vertical"/>
                 <segment length="70" orientation="horizontal"/>
                 <segment length="-50" orientation="vertical"/>
@@ -1798,19 +1817,19 @@
             <conductor bicolor="false" bus="" cable="" color2="#000000" condsize="1" conductor_color="" conductor_section="" dash-size="1" displaytext="1" element1="{447ed43b-66cb-4ff6-9cb0-58de68c5c2b4}" element1_label="-X13" element1_name="GX20 aviation connector 5-pin (1 A+, 2 A-, 3 B+, 4 B-, 5 PE)" element2="{b0a89002-1eb1-4301-a464-d5f654895d24}" element2_label="" element2_name="Ground" formula="" freezeLabel="false" function="" horizontal-alignment="AlignBottom" horizrotatetext="0" num="" numsize="9" onetextperfolio="0" tension_protocol="" terminal1="{7e2ad2e4-c8bf-42b7-87f9-10bc9e0fa3a5}" terminal2="{f52570dd-b18e-012e-919f-8d749298ae42}" terminalname1="5 PE panel" terminalname2="PE" text_color="#000000" type="multi" uuid="{563809db-5e2c-4eca-b340-a711204951b4}" vertical-alignment="AlignRight" vertirotatetext="0" x="0" y="0">
                 <sequentialNumbers/>
             </conductor>
-            <conductor bicolor="false" bus="" cable="" color2="#000000" condsize="1" conductor_color="" conductor_section="" dash-size="1" displaytext="1" element1="{b5ca4195-8cdb-45ff-812f-799a5d747d2d}" element1_label="-G2" element1_name="Power supply AC/DC 48 V 500 W" element2="{1ead9477-c305-4352-965e-d645b51d8d82}" element2_label="-U5" element2_name="Stepper driver DM556" formula="" freezeLabel="false" function="" horizontal-alignment="AlignBottom" horizrotatetext="0" num="+48V-2" numsize="9" onetextperfolio="0" tension_protocol="" terminal1="{a8555f06-e4b2-49f8-9d27-4cf7a4f68f2a}" terminal2="{6823af12-2dbd-4e90-8ed9-c1e008dbb740}" terminalname1="V+" terminalname2="+V" text_color="#000000" type="multi" uuid="{23ab8596-17f0-4315-8311-89fbcb8ba5d2}" vertical-alignment="AlignRight" vertirotatetext="0" x="0" y="0">
+            <conductor bicolor="false" bus="" cable="" color2="#000000" condsize="1" conductor_color="" conductor_section="" dash-size="1" displaytext="1" element1="{7bcd38f5-5c06-47ad-a56a-52d92dfb1cce}" element1_label="-G2" element1_name="Power supply AC/DC 42 V 500 W (adjustable)" element2="{1ead9477-c305-4352-965e-d645b51d8d82}" element2_label="-U5" element2_name="Stepper driver DM556" formula="" freezeLabel="false" function="" horizontal-alignment="AlignBottom" horizrotatetext="0" num="+42V-2" numsize="9" onetextperfolio="0" tension_protocol="" terminal1="{c0e8fd78-49cd-4a31-9a28-b2bea738ebdc}" terminal2="{6823af12-2dbd-4e90-8ed9-c1e008dbb740}" terminalname1="V+" terminalname2="+V" text_color="#000000" type="multi" uuid="{f6e62f98-7e81-4f08-997a-00c7ddbbe957}" vertical-alignment="AlignRight" vertirotatetext="0" x="0" y="0">
                 <segment length="30" orientation="vertical"/>
                 <segment length="130" orientation="horizontal"/>
                 <segment length="40" orientation="vertical"/>
                 <sequentialNumbers/>
             </conductor>
-            <conductor bicolor="false" bus="" cable="" color2="#000000" condsize="1" conductor_color="" conductor_section="" dash-size="1" displaytext="1" element1="{b5ca4195-8cdb-45ff-812f-799a5d747d2d}" element1_label="-G2" element1_name="Power supply AC/DC 48 V 500 W" element2="{1ead9477-c305-4352-965e-d645b51d8d82}" element2_label="-U5" element2_name="Stepper driver DM556" formula="" freezeLabel="false" function="" horizontal-alignment="AlignBottom" horizrotatetext="0" num="0V-2" numsize="9" onetextperfolio="0" tension_protocol="" terminal1="{0faae173-86d7-4036-b500-934a7f329de9}" terminal2="{cd167c20-ab37-4d33-96dc-69f28607bc69}" terminalname1="V-" terminalname2="GND" text_color="#000000" type="multi" uuid="{7b24fbd5-2fca-4cc3-af1e-95844e22dc98}" vertical-alignment="AlignRight" vertirotatetext="0" x="0" y="0">
+            <conductor bicolor="false" bus="" cable="" color2="#000000" condsize="1" conductor_color="" conductor_section="" dash-size="1" displaytext="1" element1="{7bcd38f5-5c06-47ad-a56a-52d92dfb1cce}" element1_label="-G2" element1_name="Power supply AC/DC 42 V 500 W (adjustable)" element2="{1ead9477-c305-4352-965e-d645b51d8d82}" element2_label="-U5" element2_name="Stepper driver DM556" formula="" freezeLabel="false" function="" horizontal-alignment="AlignBottom" horizrotatetext="0" num="0V-2" numsize="9" onetextperfolio="0" tension_protocol="" terminal1="{326e9ab4-d3fb-4a3a-9abf-cd9f7526c52b}" terminal2="{cd167c20-ab37-4d33-96dc-69f28607bc69}" terminalname1="V-" terminalname2="GND" text_color="#000000" type="multi" uuid="{ce83bca3-1c9b-4a38-b5c6-9f29dcc936ec}" vertical-alignment="AlignRight" vertirotatetext="0" x="0" y="0">
                 <segment length="50" orientation="vertical"/>
                 <segment length="130" orientation="horizontal"/>
                 <segment length="20" orientation="vertical"/>
                 <sequentialNumbers/>
             </conductor>
-            <conductor bicolor="false" bus="" cable="" color2="#000000" condsize="1" conductor_color="" conductor_section="" dash-size="1" displaytext="1" element1="{b5ca4195-8cdb-45ff-812f-799a5d747d2d}" element1_label="-G2" element1_name="Power supply AC/DC 48 V 500 W" element2="{ef646f2a-9420-4c4c-8491-1960e6dbaa13}" element2_label="-G3" element2_name="ATX power supply" formula="" freezeLabel="false" function="" horizontal-alignment="AlignBottom" horizrotatetext="0" num="PE" numsize="9" onetextperfolio="0" tension_protocol="" terminal1="{94f742db-e01a-436d-9970-a8135672f9fd}" terminal2="{0042cc6a-5f3f-4ae5-8162-e97bc8ad16e5}" terminalname1="PE" terminalname2="PE" text_color="#000000" type="multi" uuid="{ec73e802-cccb-46ea-b71c-b2332bedf846}" vertical-alignment="AlignRight" vertirotatetext="0" x="0" y="0">
+            <conductor bicolor="false" bus="" cable="" color2="#000000" condsize="1" conductor_color="" conductor_section="" dash-size="1" displaytext="1" element1="{7bcd38f5-5c06-47ad-a56a-52d92dfb1cce}" element1_label="-G2" element1_name="Power supply AC/DC 42 V 500 W (adjustable)" element2="{ef646f2a-9420-4c4c-8491-1960e6dbaa13}" element2_label="-G3" element2_name="ATX power supply" formula="" freezeLabel="false" function="" horizontal-alignment="AlignBottom" horizrotatetext="0" num="PE" numsize="9" onetextperfolio="0" tension_protocol="" terminal1="{498e8728-90c1-4168-831f-1a40443cf866}" terminal2="{0042cc6a-5f3f-4ae5-8162-e97bc8ad16e5}" terminalname1="PE" terminalname2="PE" text_color="#000000" type="multi" uuid="{58698493-f68c-4593-8a30-359ab25c055b}" vertical-alignment="AlignRight" vertirotatetext="0" x="0" y="0">
                 <segment length="-50" orientation="vertical"/>
                 <segment length="400" orientation="horizontal"/>
                 <segment length="50" orientation="vertical"/>
@@ -1876,7 +1895,7 @@
             <conductor bicolor="false" bus="" cable="" color2="#000000" condsize="1" conductor_color="" conductor_section="" dash-size="1" displaytext="1" element1="{ef646f2a-9420-4c4c-8491-1960e6dbaa13}" element1_label="-G3" element1_name="ATX power supply" element2="{a0b14512-b04d-4d6b-86f0-cab2228163c5}" element2_label="-Q3" element2_name="Circuit-breaker" formula="" freezeLabel="false" function="" horizontal-alignment="AlignBottom" horizrotatetext="0" num="3L2" numsize="9" onetextperfolio="0" tension_protocol="" terminal1="{a15fefba-d354-4e2a-8854-0291cfa93dba}" terminal2="{9b7978ca-7f82-4d53-bf76-fe82ff01200c}" terminalname1="N" terminalname2="OUT.4" text_color="#000000" type="multi" uuid="{f4e74ecf-f548-4575-a175-cc29beaf4639}" vertical-alignment="AlignRight" vertirotatetext="0" x="0" y="0">
                 <sequentialNumbers/>
             </conductor>
-            <conductor bicolor="false" bus="" cable="" color2="#000000" condsize="1" conductor_color="" conductor_section="" dash-size="1" displaytext="1" element1="{ef646f2a-9420-4c4c-8491-1960e6dbaa13}" element1_label="-G3" element1_name="ATX power supply" element2="{5f284412-1a5c-4d0e-95c3-49b8739564c0}" element2_label="" element2_linked="" element2_name="Going arrow" formula="" freezeLabel="false" function="" horizontal-alignment="AlignBottom" horizrotatetext="0" num="PE" numsize="9" onetextperfolio="0" tension_protocol="" terminal1="{0042cc6a-5f3f-4ae5-8162-e97bc8ad16e5}" terminal2="{975add6f-4ba5-44af-a4c0-e1f1c2024601}" terminalname1="PE" terminalname2="1" text_color="#000000" type="multi" uuid="{920cb1dd-bdd2-4ed8-b3bc-4eb6ccfbeb53}" vertical-alignment="AlignRight" vertirotatetext="0" x="0" y="0">
+            <conductor bicolor="false" bus="" cable="" color2="#000000" condsize="1" conductor_color="" conductor_section="" dash-size="1" displaytext="1" element1="{ef646f2a-9420-4c4c-8491-1960e6dbaa13}" element1_label="-G3" element1_name="ATX power supply" element2="{5f284412-1a5c-4d0e-95c3-49b8739564c0}" element2_label="" element2_linked="" element2_name="Going arrow" formula="" freezeLabel="false" function="" horizontal-alignment="AlignBottom" horizrotatetext="0" num="PE" numsize="9" onetextperfolio="0" tension_protocol="" terminal1="{0042cc6a-5f3f-4ae5-8162-e97bc8ad16e5}" terminal2="{975add6f-4ba5-44af-a4c0-e1f1c2024601}" terminalname1="PE" terminalname2="1" text_color="#000000" type="multi" uuid="{81569f12-a120-4c36-8a54-efc785fbba32}" vertical-alignment="AlignRight" vertirotatetext="0" x="0" y="0">
                 <segment length="-20" orientation="vertical"/>
                 <segment length="40" orientation="horizontal"/>
                 <sequentialNumbers/>
@@ -1911,6 +1930,11 @@
                 <segment length="160" orientation="horizontal"/>
                 <sequentialNumbers/>
             </conductor>
+            <conductor bicolor="false" bus="" cable="" color2="#000000" condsize="1" conductor_color="" conductor_section="" dash-size="1" displaytext="1" element1="{ef646f2a-9420-4c4c-8491-1960e6dbaa13}" element1_label="-G3" element1_name="ATX power supply" element2="{cd0039ef-9d27-496d-b17a-12b2b28a56ab}" element2_label="" element2_linked="" element2_name="Going arrow" formula="" freezeLabel="false" function="" horizontal-alignment="AlignBottom" horizrotatetext="0" num="+12V" numsize="9" onetextperfolio="0" tension_protocol="" terminal1="{8c64f8b5-aef0-4786-b0bd-d9a8d9cbc377}" terminal2="{975add6f-4ba5-44af-a4c0-e1f1c2024601}" terminalname1="+12V" terminalname2="1" text_color="#000000" type="multi" uuid="{39f00ebd-ff87-4b62-af16-1b3d5cc44105}" vertical-alignment="AlignRight" vertirotatetext="0" x="0" y="0">
+                <segment length="220" orientation="vertical"/>
+                <segment length="140" orientation="horizontal"/>
+                <sequentialNumbers/>
+            </conductor>
             <conductor bicolor="false" bus="" cable="" color2="#000000" condsize="1" conductor_color="" conductor_section="" dash-size="1" displaytext="1" element1="{01967c45-56ea-4af3-a904-6d86db628e91}" element1_label="-F1" element1_name="Fuse 1p" element2="{dd8627d7-2445-47c2-9842-92833a295730}" element2_label="" element2_linked="" element2_name="Going arrow" formula="" freezeLabel="false" function="" horizontal-alignment="AlignBottom" horizrotatetext="0" num="+12V-F1" numsize="9" onetextperfolio="0" tension_protocol="" terminal1="{67931c05-57c6-40dd-8607-3e2bb47feaa8}" terminal2="{975add6f-4ba5-44af-a4c0-e1f1c2024601}" terminalname1="1" terminalname2="1" text_color="#000000" type="multi" uuid="{ea6f165e-f306-4eba-84a8-be8de2ec275e}" vertical-alignment="AlignRight" vertirotatetext="0" x="0" y="0">
                 <sequentialNumbers/>
             </conductor>
@@ -1920,14 +1944,14 @@
             <input font="Liberation Sans,9,-1,0,50,0,0,0,0,0,Regular" layer="50" rotation="0" text="&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;>&#xa;&lt;html>&lt;head>&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; />&lt;meta charset=&quot;utf-8&quot; />&lt;style type=&quot;text/css&quot;>&#xa;p, li { white-space: pre-wrap; }&#xa;hr { height: 1px; border-width: 0; }&#xa;li.unchecked::marker { content: &quot;\2610&quot;; }&#xa;li.checked::marker { content: &quot;\2612&quot;; }&#xa;&lt;/style>&lt;/head>&lt;body style=&quot; font-family:'Liberation Sans'; font-size:9pt; font-weight:400; font-style:normal;&quot;>&#xa;&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;>10 A  D&lt;/p>&lt;/body>&lt;/html>" uuid="{975cf49d-c7e0-4cae-821e-e9e2b40c761c}" x="268" y="318"/>
             <input font="Liberation Sans,9,-1,0,50,0,0,0,0,0,Regular" layer="50" rotation="0" text="&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;>&#xa;&lt;html>&lt;head>&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; />&lt;meta charset=&quot;utf-8&quot; />&lt;style type=&quot;text/css&quot;>&#xa;p, li { white-space: pre-wrap; }&#xa;hr { height: 1px; border-width: 0; }&#xa;li.unchecked::marker { content: &quot;\2610&quot;; }&#xa;li.checked::marker { content: &quot;\2612&quot;; }&#xa;&lt;/style>&lt;/head>&lt;body style=&quot; font-family:'Liberation Sans'; font-size:9pt; font-weight:400; font-style:normal;&quot;>&#xa;&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;>10 A  C&lt;/p>&lt;/body>&lt;/html>" uuid="{c493d5ac-09bb-4502-812e-639472f4651c}" x="668" y="318"/>
             <input font="Liberation Sans,9,-1,0,50,0,0,0,0,0,Regular" layer="50" rotation="0" text="&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;>&#xa;&lt;html>&lt;head>&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; />&lt;meta charset=&quot;utf-8&quot; />&lt;style type=&quot;text/css&quot;>&#xa;p, li { white-space: pre-wrap; }&#xa;hr { height: 1px; border-width: 0; }&#xa;li.unchecked::marker { content: &quot;\2610&quot;; }&#xa;li.checked::marker { content: &quot;\2612&quot;; }&#xa;&lt;/style>&lt;/head>&lt;body style=&quot; font-family:'Liberation Sans'; font-size:9pt; font-weight:400; font-style:normal;&quot;>&#xa;&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;>6 A&lt;/p>&lt;/body>&lt;/html>" uuid="{c9565c83-f5a0-4c57-9092-09a127bddc57}" x="1468" y="318"/>
-            <input font="Liberation Sans,9,-1,0,50,0,0,0,0,0,Regular" layer="50" rotation="0" text="&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;>&#xa;&lt;html>&lt;head>&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; />&lt;meta charset=&quot;utf-8&quot; />&lt;style type=&quot;text/css&quot;>&#xa;p, li { white-space: pre-wrap; }&#xa;hr { height: 1px; border-width: 0; }&#xa;li.unchecked::marker { content: &quot;\2610&quot;; }&#xa;li.checked::marker { content: &quot;\2612&quot;; }&#xa;&lt;/style>&lt;/head>&lt;body style=&quot; font-family:'Liberation Sans'; font-size:9pt; font-weight:400; font-style:normal;&quot;>&#xa;&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;>SPINDLE SQD80-2.2-24K&lt;/p>&#xa;&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;>2.2 kW  220 V 3~  10 A&lt;/p>&#xa;&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;>400 Hz  24 000 rpm&lt;/p>&#xa;&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;>via GX24 -X10: 1 U 2 V 3 W 4 PE&lt;/p>&lt;/body>&lt;/html>" uuid="{6a2b547b-ac9b-42fc-a681-87f9867b26eb}" x="60" y="690"/>
+            <input font="Liberation Sans,9,-1,0,50,0,0,0,0,0,Regular" layer="50" rotation="0" text="&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;>&#xa;&lt;html>&lt;head>&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; />&lt;meta charset=&quot;utf-8&quot; />&lt;style type=&quot;text/css&quot;>&#xa;p, li { white-space: pre-wrap; }&#xa;hr { height: 1px; border-width: 0; }&#xa;li.unchecked::marker { content: &quot;\2610&quot;; }&#xa;li.checked::marker { content: &quot;\2612&quot;; }&#xa;&lt;/style>&lt;/head>&lt;body style=&quot; font-family:'Liberation Sans'; font-size:9pt; font-weight:400; font-style:normal;&quot;>&#xa;&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;>SPINDLE SQD80-2.2-24K (body earthed)&lt;/p>&#xa;&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;>2.2 kW  220 V 3~  10 A&lt;/p>&#xa;&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;>400 Hz  24 000 rpm&lt;/p>&#xa;&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;>via GX25 -X10: 1 U 2 V 3 W 4 PE&lt;/p>&#xa;&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;>shielded VFD cable: shield bonded BOTH ends&lt;/p>&#xa;&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;>(panel PE via pin 4 + spindle body)&lt;/p>&lt;/body>&lt;/html>" uuid="{6a2b547b-ac9b-42fc-a681-87f9867b26eb}" x="60" y="690"/>
             <input font="Liberation Sans,9,-1,0,50,0,0,0,0,0,Regular" layer="50" rotation="0" text="&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;>&#xa;&lt;html>&lt;head>&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; />&lt;meta charset=&quot;utf-8&quot; />&lt;style type=&quot;text/css&quot;>&#xa;p, li { white-space: pre-wrap; }&#xa;hr { height: 1px; border-width: 0; }&#xa;li.unchecked::marker { content: &quot;\2610&quot;; }&#xa;li.checked::marker { content: &quot;\2612&quot;; }&#xa;&lt;/style>&lt;/head>&lt;body style=&quot; font-family:'Liberation Sans'; font-size:9pt; font-weight:400; font-style:normal;&quot;>&#xa;&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;>PS_ON bridged to GND&lt;/p>&#xa;&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;>(ATX always on)&lt;/p>&lt;/body>&lt;/html>" uuid="{4e31df5f-59c1-43e3-bb8a-b4e0dabfd4eb}" x="1530" y="545"/>
             <input font="Liberation Sans,9,-1,0,50,0,0,0,0,0,Regular" layer="50" rotation="0" text="&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;>&#xa;&lt;html>&lt;head>&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; />&lt;meta charset=&quot;utf-8&quot; />&lt;style type=&quot;text/css&quot;>&#xa;p, li { white-space: pre-wrap; }&#xa;hr { height: 1px; border-width: 0; }&#xa;li.unchecked::marker { content: &quot;\2610&quot;; }&#xa;li.checked::marker { content: &quot;\2612&quot;; }&#xa;&lt;/style>&lt;/head>&lt;body style=&quot; font-family:'Liberation Sans'; font-size:9pt; font-weight:400; font-style:normal;&quot;>&#xa;&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;>AXIS X1&lt;/p>&lt;/body>&lt;/html>" uuid="{820534ba-8843-4a73-9d51-9ac2598be8be}" x="582" y="865"/>
             <input font="Liberation Sans,9,-1,0,50,0,0,0,0,0,Regular" layer="50" rotation="0" text="&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;>&#xa;&lt;html>&lt;head>&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; />&lt;meta charset=&quot;utf-8&quot; />&lt;style type=&quot;text/css&quot;>&#xa;p, li { white-space: pre-wrap; }&#xa;hr { height: 1px; border-width: 0; }&#xa;li.unchecked::marker { content: &quot;\2610&quot;; }&#xa;li.checked::marker { content: &quot;\2612&quot;; }&#xa;&lt;/style>&lt;/head>&lt;body style=&quot; font-family:'Liberation Sans'; font-size:9pt; font-weight:400; font-style:normal;&quot;>&#xa;&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;>AXIS X2&lt;/p>&lt;/body>&lt;/html>" uuid="{a29c5253-39e1-4258-ba92-a4ba1c146f23}" x="782" y="865"/>
             <input font="Liberation Sans,9,-1,0,50,0,0,0,0,0,Regular" layer="50" rotation="0" text="&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;>&#xa;&lt;html>&lt;head>&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; />&lt;meta charset=&quot;utf-8&quot; />&lt;style type=&quot;text/css&quot;>&#xa;p, li { white-space: pre-wrap; }&#xa;hr { height: 1px; border-width: 0; }&#xa;li.unchecked::marker { content: &quot;\2610&quot;; }&#xa;li.checked::marker { content: &quot;\2612&quot;; }&#xa;&lt;/style>&lt;/head>&lt;body style=&quot; font-family:'Liberation Sans'; font-size:9pt; font-weight:400; font-style:normal;&quot;>&#xa;&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;>AXIS Y&lt;/p>&lt;/body>&lt;/html>" uuid="{581fe825-6071-4fdd-99d7-a7e45ce00f29}" x="982" y="865"/>
             <input font="Liberation Sans,9,-1,0,50,0,0,0,0,0,Regular" layer="50" rotation="0" text="&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;>&#xa;&lt;html>&lt;head>&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; />&lt;meta charset=&quot;utf-8&quot; />&lt;style type=&quot;text/css&quot;>&#xa;p, li { white-space: pre-wrap; }&#xa;hr { height: 1px; border-width: 0; }&#xa;li.unchecked::marker { content: &quot;\2610&quot;; }&#xa;li.checked::marker { content: &quot;\2612&quot;; }&#xa;&lt;/style>&lt;/head>&lt;body style=&quot; font-family:'Liberation Sans'; font-size:9pt; font-weight:400; font-style:normal;&quot;>&#xa;&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;>AXIS Z&lt;/p>&lt;/body>&lt;/html>" uuid="{b2b77678-0628-49cc-bb21-e355cf6279ca}" x="1182" y="865"/>
             <input font="Liberation Sans,9,-1,0,50,0,0,0,0,0,Regular" layer="50" rotation="0" text="&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;>&#xa;&lt;html>&lt;head>&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; />&lt;meta charset=&quot;utf-8&quot; />&lt;style type=&quot;text/css&quot;>&#xa;p, li { white-space: pre-wrap; }&#xa;hr { height: 1px; border-width: 0; }&#xa;li.unchecked::marker { content: &quot;\2610&quot;; }&#xa;li.checked::marker { content: &quot;\2612&quot;; }&#xa;&lt;/style>&lt;/head>&lt;body style=&quot; font-family:'Liberation Sans'; font-size:9pt; font-weight:400; font-style:normal;&quot;>&#xa;&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;>DM556 ENABLE: VFD 24V -&amp;gt; ENA+ (all drivers)&lt;/p>&#xa;&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;>ENA- -&amp;gt; K4 NC (sheet 2). K4 off = drives disabled&lt;/p>&lt;/body>&lt;/html>" uuid="{04b13d3e-f176-4d19-b349-86d9a134c654}" x="700" y="922"/>
-            <input font="Liberation Sans,9,-1,0,50,0,0,0,0,0,Regular" layer="50" rotation="0" text="&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;>&#xa;&lt;html>&lt;head>&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; />&lt;meta charset=&quot;utf-8&quot; />&lt;style type=&quot;text/css&quot;>&#xa;p, li { white-space: pre-wrap; }&#xa;hr { height: 1px; border-width: 0; }&#xa;li.unchecked::marker { content: &quot;\2610&quot;; }&#xa;li.checked::marker { content: &quot;\2612&quot;; }&#xa;&lt;/style>&lt;/head>&lt;body style=&quot; font-family:'Liberation Sans'; font-size:9pt; font-weight:400; font-style:normal;&quot;>&#xa;&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;>Stepper cables via GX20 5-pin&lt;/p>&#xa;&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;>1 A+  2 A-  3 B+  4 B-  5 PE&lt;/p>&#xa;&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;>PE: panel earth / motor body + shield&lt;/p>&lt;/body>&lt;/html>" uuid="{85ba05ce-17a8-4686-b978-87a20cea4f16}" x="1300" y="780"/>
+            <input font="Liberation Sans,9,-1,0,50,0,0,0,0,0,Regular" layer="50" rotation="0" text="&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;>&#xa;&lt;html>&lt;head>&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; />&lt;meta charset=&quot;utf-8&quot; />&lt;style type=&quot;text/css&quot;>&#xa;p, li { white-space: pre-wrap; }&#xa;hr { height: 1px; border-width: 0; }&#xa;li.unchecked::marker { content: &quot;\2610&quot;; }&#xa;li.checked::marker { content: &quot;\2612&quot;; }&#xa;&lt;/style>&lt;/head>&lt;body style=&quot; font-family:'Liberation Sans'; font-size:9pt; font-weight:400; font-style:normal;&quot;>&#xa;&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;>Stepper cables via GX20 5-pin, shielded&lt;/p>&#xa;&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;>1 A+  2 A-  3 B+  4 B-  5 PE&lt;/p>&#xa;&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;>shield -&amp;gt; pin 5 (PE) at panel end&lt;/p>&#xa;&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;>(motor-end bond optional if motor frame earthed)&lt;/p>&lt;/body>&lt;/html>" uuid="{85ba05ce-17a8-4686-b978-87a20cea4f16}" x="1300" y="780"/>
         </inputs>
     </diagram>
     <diagram author="" auto_page_num="" cols="35" colsize="60" date="null" displayAt="bottom" displaycols="true" displayrows="true" filename="" folio="%id/%total" freezeNewConductor="false" freezeNewElement="false" height="980" indexrev="" locmach="" order="2" plant="CNC Machine - Control &amp; Distribution Panel" rows="12" rowsize="80" title="Control: Raspberry Pi, Mesa &amp; Sensors" uuid="{8a29e185-8c9c-4830-94d4-f7b30d31c817}" version="0.200.1-dev">
@@ -2375,7 +2399,7 @@
                 </dynamic_texts>
                 <texts_groups/>
             </element>
-            <element freezeLabel="false" is_movable="1" orientation="0" prefix="" type="embed://import/cnc/mesa_7i96s_frame_ground.elmt" uuid="{66a43621-9524-4c6a-97b6-7a80f58f9ca2}" x="460" y="230" z="10">
+            <element freezeLabel="false" is_movable="1" orientation="0" prefix="" type="embed://import/cnc/mesa_7i96s_frame_ground.elmt" uuid="{66a43621-9524-4c6a-97b6-7a80f58f9ca2}" x="480" y="230" z="10">
                 <terminals>
                     <terminal id="49" orientation="1" x="16" y="0"/>
                 </terminals>
@@ -2546,10 +2570,48 @@
                 </dynamic_texts>
                 <texts_groups/>
             </element>
+            <element freezeLabel="false" is_movable="1" orientation="2" prefix="" type="embed://import/10_electric/10_allpole/100_folio_referencing/01coming_arrow.elmt" uuid="{a537bf6e-efa3-4307-8b79-5d7b313b839c}" x="1193" y="430" z="10">
+                <terminals>
+                    <terminal id="102" orientation="1" x="9" y="0"/>
+                </terminals>
+                <inputs/>
+                <links_uuids>
+                    <link_uuid uuid="{0d475e5a-5839-4eb2-b58d-72085723541f}"/>
+                </links_uuids>
+                <elementInformations>
+                    <elementInformation name="comment" show="1">LINK:FLOW</elementInformation>
+                </elementInformations>
+                <dynamic_texts>
+                    <dynamic_elmt_text Halignment="AlignRight" Valignment="AlignTop" font="Liberation Sans,9,-1,5,50,0,0,0,0,0,Regular" frame="false" keep_visual_rotation="true" rotation="180" rotation_point_center="false" text_from="ElementInfo" text_width="-1" uuid="{442a3a86-8bf1-4435-8c56-d83092670656}" x="14.4844" y="4">
+                        <text>/3.D13</text>
+                        <info_name>label</info_name>
+                    </dynamic_elmt_text>
+                </dynamic_texts>
+                <texts_groups/>
+            </element>
+            <element freezeLabel="false" is_movable="1" orientation="2" prefix="" type="embed://import/10_electric/10_allpole/100_folio_referencing/01coming_arrow.elmt" uuid="{a56ef5cd-8eec-4f0a-ae4c-dd6ae757f345}" x="1193" y="450" z="10">
+                <terminals>
+                    <terminal id="103" orientation="1" x="9" y="0"/>
+                </terminals>
+                <inputs/>
+                <links_uuids>
+                    <link_uuid uuid="{3deccf1b-b1d4-4177-8ea9-1678ebb82661}"/>
+                </links_uuids>
+                <elementInformations>
+                    <elementInformation name="comment" show="1">LINK:LEVEL</elementInformation>
+                </elementInformations>
+                <dynamic_texts>
+                    <dynamic_elmt_text Halignment="AlignRight" Valignment="AlignTop" font="Liberation Sans,9,-1,5,50,0,0,0,0,0,Regular" frame="false" keep_visual_rotation="true" rotation="180" rotation_point_center="false" text_from="ElementInfo" text_width="-1" uuid="{dd84714a-3260-400f-bffa-85f04349dc3b}" x="14" y="4">
+                        <text>/3.E13</text>
+                        <info_name>label</info_name>
+                    </dynamic_elmt_text>
+                </dynamic_texts>
+                <texts_groups/>
+            </element>
             <element freezeLabel="false" is_movable="1" orientation="0" prefix="" type="embed://import/cnc/estop_nc_pole2.elmt" uuid="{9d7e7a79-a3e5-413e-82eb-723c6d1819b8}" x="1200" y="670" z="10">
                 <terminals>
-                    <terminal id="102" orientation="3" x="-6" y="0"/>
-                    <terminal id="103" orientation="1" x="46" y="0"/>
+                    <terminal id="104" orientation="3" x="-6" y="0"/>
+                    <terminal id="105" orientation="1" x="46" y="0"/>
                 </terminals>
                 <inputs/>
                 <elementInformations>
@@ -2567,8 +2629,8 @@
             </element>
             <element freezeLabel="false" is_movable="1" orientation="1" prefix="F" type="embed://import/10_electric/10_allpole/200_fuses_protective_gears/10_fuses/pojistka1p.elmt" uuid="{aefef9ee-9cbf-4af2-81d7-7d2b57d9a2ae}" x="1200" y="710" z="10">
                 <terminals>
-                    <terminal id="104" orientation="0" x="0" y="-16"/>
-                    <terminal id="105" orientation="2" x="0" y="16"/>
+                    <terminal id="106" orientation="0" x="0" y="-16"/>
+                    <terminal id="107" orientation="2" x="0" y="16"/>
                 </terminals>
                 <inputs/>
                 <elementInformations>
@@ -2596,7 +2658,7 @@
             </element>
             <element freezeLabel="false" is_movable="1" orientation="2" prefix="" type="embed://import/10_electric/10_allpole/100_folio_referencing/01coming_arrow.elmt" uuid="{9f79ac8a-034d-47ff-9252-026cda68c2c4}" x="1213" y="800" z="10">
                 <terminals>
-                    <terminal id="106" orientation="1" x="9" y="0"/>
+                    <terminal id="108" orientation="1" x="9" y="0"/>
                 </terminals>
                 <inputs/>
                 <links_uuids>
@@ -2615,24 +2677,24 @@
             </element>
             <element freezeLabel="false" is_movable="1" orientation="0" prefix="" type="embed://import/cnc/db9_sensor_connector.elmt" uuid="{70736afe-3c03-47a3-965e-6a5a5fe0b944}" x="1230" y="250" z="10">
                 <terminals>
-                    <terminal id="107" orientation="0" x="0" y="-6"/>
-                    <terminal id="108" orientation="0" x="20" y="-6"/>
-                    <terminal id="109" orientation="0" x="60" y="-6"/>
-                    <terminal id="110" orientation="0" x="100" y="-6"/>
-                    <terminal id="111" orientation="0" x="140" y="-6"/>
-                    <terminal id="112" orientation="0" x="180" y="-6"/>
-                    <terminal id="113" orientation="0" x="220" y="-6"/>
-                    <terminal id="114" orientation="0" x="260" y="-6"/>
-                    <terminal id="115" orientation="0" x="300" y="-6"/>
-                    <terminal id="116" orientation="2" x="0" y="26"/>
-                    <terminal id="117" orientation="2" x="20" y="26"/>
-                    <terminal id="118" orientation="2" x="60" y="26"/>
-                    <terminal id="119" orientation="2" x="100" y="26"/>
-                    <terminal id="120" orientation="2" x="140" y="26"/>
-                    <terminal id="121" orientation="2" x="180" y="26"/>
-                    <terminal id="122" orientation="2" x="220" y="26"/>
-                    <terminal id="123" orientation="2" x="260" y="26"/>
-                    <terminal id="124" orientation="2" x="300" y="26"/>
+                    <terminal id="109" orientation="0" x="0" y="-6"/>
+                    <terminal id="110" orientation="0" x="20" y="-6"/>
+                    <terminal id="111" orientation="0" x="60" y="-6"/>
+                    <terminal id="112" orientation="0" x="100" y="-6"/>
+                    <terminal id="113" orientation="0" x="140" y="-6"/>
+                    <terminal id="114" orientation="0" x="180" y="-6"/>
+                    <terminal id="115" orientation="0" x="220" y="-6"/>
+                    <terminal id="116" orientation="0" x="260" y="-6"/>
+                    <terminal id="117" orientation="0" x="300" y="-6"/>
+                    <terminal id="118" orientation="2" x="0" y="26"/>
+                    <terminal id="119" orientation="2" x="20" y="26"/>
+                    <terminal id="120" orientation="2" x="60" y="26"/>
+                    <terminal id="121" orientation="2" x="100" y="26"/>
+                    <terminal id="122" orientation="2" x="140" y="26"/>
+                    <terminal id="123" orientation="2" x="180" y="26"/>
+                    <terminal id="124" orientation="2" x="220" y="26"/>
+                    <terminal id="125" orientation="2" x="260" y="26"/>
+                    <terminal id="126" orientation="2" x="300" y="26"/>
                 </terminals>
                 <inputs/>
                 <elementInformations>
@@ -2650,9 +2712,9 @@
             </element>
             <element freezeLabel="false" is_movable="1" orientation="0" prefix="" type="embed://import/cnc/sensor_lj12a3_cable.elmt" uuid="{9fcd81ce-1fce-477a-aa33-c1d6dce14c65}" x="1260" y="140" z="10">
                 <terminals>
-                    <terminal id="125" orientation="2" x="10" y="66"/>
-                    <terminal id="126" orientation="2" x="30" y="66"/>
-                    <terminal id="127" orientation="2" x="50" y="66"/>
+                    <terminal id="127" orientation="2" x="10" y="66"/>
+                    <terminal id="128" orientation="2" x="30" y="66"/>
+                    <terminal id="129" orientation="2" x="50" y="66"/>
                 </terminals>
                 <inputs/>
                 <elementInformations>
@@ -2670,7 +2732,7 @@
             </element>
             <element freezeLabel="false" is_movable="1" orientation="2" prefix="" type="embed://import/10_electric/10_allpole/100_folio_referencing/01coming_arrow.elmt" uuid="{69e3be5e-6d02-43ee-bc21-7f9e580825b0}" x="1270" y="710" z="10">
                 <terminals>
-                    <terminal id="128" orientation="1" x="9" y="0"/>
+                    <terminal id="130" orientation="1" x="9" y="0"/>
                 </terminals>
                 <inputs/>
                 <links_uuids>
@@ -2689,24 +2751,24 @@
             </element>
             <element freezeLabel="false" is_movable="1" orientation="0" prefix="" type="embed://import/cnc/relay_board_4ch.elmt" uuid="{400ab0e7-f7d8-47ac-8b15-b399a27220dc}" x="1300" y="540" z="10">
                 <terminals>
-                    <terminal id="129" orientation="3" x="-6" y="10"/>
-                    <terminal id="130" orientation="1" x="136" y="10"/>
-                    <terminal id="131" orientation="1" x="136" y="30"/>
-                    <terminal id="132" orientation="3" x="-6" y="50"/>
-                    <terminal id="133" orientation="1" x="136" y="50"/>
-                    <terminal id="134" orientation="1" x="136" y="70"/>
-                    <terminal id="135" orientation="3" x="-6" y="90"/>
-                    <terminal id="136" orientation="1" x="136" y="90"/>
-                    <terminal id="137" orientation="1" x="136" y="110"/>
-                    <terminal id="138" orientation="3" x="-6" y="130"/>
-                    <terminal id="139" orientation="1" x="136" y="130"/>
-                    <terminal id="140" orientation="1" x="136" y="150"/>
-                    <terminal id="141" orientation="1" x="136" y="170"/>
-                    <terminal id="142" orientation="1" x="136" y="190"/>
-                    <terminal id="143" orientation="1" x="136" y="210"/>
-                    <terminal id="144" orientation="1" x="136" y="230"/>
-                    <terminal id="145" orientation="2" x="10" y="246"/>
-                    <terminal id="146" orientation="2" x="30" y="246"/>
+                    <terminal id="131" orientation="3" x="-6" y="10"/>
+                    <terminal id="132" orientation="1" x="136" y="10"/>
+                    <terminal id="133" orientation="1" x="136" y="30"/>
+                    <terminal id="134" orientation="3" x="-6" y="50"/>
+                    <terminal id="135" orientation="1" x="136" y="50"/>
+                    <terminal id="136" orientation="1" x="136" y="70"/>
+                    <terminal id="137" orientation="3" x="-6" y="90"/>
+                    <terminal id="138" orientation="1" x="136" y="90"/>
+                    <terminal id="139" orientation="1" x="136" y="110"/>
+                    <terminal id="140" orientation="3" x="-6" y="130"/>
+                    <terminal id="141" orientation="1" x="136" y="130"/>
+                    <terminal id="142" orientation="1" x="136" y="150"/>
+                    <terminal id="143" orientation="1" x="136" y="170"/>
+                    <terminal id="144" orientation="1" x="136" y="190"/>
+                    <terminal id="145" orientation="1" x="136" y="210"/>
+                    <terminal id="146" orientation="1" x="136" y="230"/>
+                    <terminal id="147" orientation="2" x="10" y="246"/>
+                    <terminal id="148" orientation="2" x="30" y="246"/>
                 </terminals>
                 <inputs/>
                 <elementInformations>
@@ -2724,9 +2786,9 @@
             </element>
             <element freezeLabel="false" is_movable="1" orientation="0" prefix="" type="embed://import/cnc/sensor_lj12a3_cable.elmt" uuid="{a0c50269-9b81-41f6-8eb9-e8473c1b1b1a}" x="1340" y="140" z="10">
                 <terminals>
-                    <terminal id="147" orientation="2" x="10" y="66"/>
-                    <terminal id="148" orientation="2" x="30" y="66"/>
-                    <terminal id="149" orientation="2" x="50" y="66"/>
+                    <terminal id="149" orientation="2" x="10" y="66"/>
+                    <terminal id="150" orientation="2" x="30" y="66"/>
+                    <terminal id="151" orientation="2" x="50" y="66"/>
                 </terminals>
                 <inputs/>
                 <elementInformations>
@@ -2744,9 +2806,9 @@
             </element>
             <element freezeLabel="false" is_movable="1" orientation="0" prefix="" type="embed://import/cnc/sensor_lj12a3_cable.elmt" uuid="{4803a227-583b-4a04-bf46-8300323832d5}" x="1420" y="140" z="10">
                 <terminals>
-                    <terminal id="150" orientation="2" x="10" y="66"/>
-                    <terminal id="151" orientation="2" x="30" y="66"/>
-                    <terminal id="152" orientation="2" x="50" y="66"/>
+                    <terminal id="152" orientation="2" x="10" y="66"/>
+                    <terminal id="153" orientation="2" x="30" y="66"/>
+                    <terminal id="154" orientation="2" x="50" y="66"/>
                 </terminals>
                 <inputs/>
                 <elementInformations>
@@ -2764,9 +2826,9 @@
             </element>
             <element freezeLabel="false" is_movable="1" orientation="0" prefix="" type="embed://import/cnc/sensor_lj12a3_cable.elmt" uuid="{a791472a-dbe4-4e74-80fd-6b43b9a08dce}" x="1500" y="140" z="10">
                 <terminals>
-                    <terminal id="153" orientation="2" x="10" y="66"/>
-                    <terminal id="154" orientation="2" x="30" y="66"/>
-                    <terminal id="155" orientation="2" x="50" y="66"/>
+                    <terminal id="155" orientation="2" x="10" y="66"/>
+                    <terminal id="156" orientation="2" x="30" y="66"/>
+                    <terminal id="157" orientation="2" x="50" y="66"/>
                 </terminals>
                 <inputs/>
                 <elementInformations>
@@ -2784,7 +2846,7 @@
             </element>
             <element freezeLabel="false" is_movable="1" orientation="2" prefix="" type="embed://import/10_electric/10_allpole/100_folio_referencing/01coming_arrow.elmt" uuid="{373fc556-11fb-4629-ae80-00ceb450df89}" x="1513" y="750" z="10">
                 <terminals>
-                    <terminal id="156" orientation="1" x="9" y="0"/>
+                    <terminal id="158" orientation="1" x="9" y="0"/>
                 </terminals>
                 <inputs/>
                 <links_uuids>
@@ -2803,7 +2865,7 @@
             </element>
             <element freezeLabel="false" is_movable="1" orientation="2" prefix="" type="embed://import/10_electric/10_allpole/100_folio_referencing/01coming_arrow.elmt" uuid="{23591701-0257-4521-9bb2-fb5eed5bbd1c}" x="1513" y="770" z="10">
                 <terminals>
-                    <terminal id="157" orientation="1" x="9" y="0"/>
+                    <terminal id="159" orientation="1" x="9" y="0"/>
                 </terminals>
                 <inputs/>
                 <links_uuids>
@@ -2822,7 +2884,7 @@
             </element>
             <element freezeLabel="false" is_movable="1" orientation="0" prefix="" type="embed://import/10_electric/10_allpole/100_folio_referencing/01coming_arrow.elmt" uuid="{76377ff2-5c96-4c67-aab4-4a12ce0f6b1f}" x="1567" y="690" z="10">
                 <terminals>
-                    <terminal id="158" orientation="1" x="9" y="0"/>
+                    <terminal id="160" orientation="1" x="9" y="0"/>
                 </terminals>
                 <inputs/>
                 <links_uuids>
@@ -2841,8 +2903,8 @@
             </element>
             <element freezeLabel="false" is_movable="1" orientation="0" prefix="" type="embed://import/cnc/estop_nc_pole1.elmt" uuid="{005ef000-9902-459e-872d-c510bfdcae9c}" x="1620" y="150" z="10">
                 <terminals>
-                    <terminal id="159" orientation="0" x="0" y="-6"/>
-                    <terminal id="160" orientation="2" x="0" y="46"/>
+                    <terminal id="161" orientation="0" x="0" y="-6"/>
+                    <terminal id="162" orientation="2" x="0" y="46"/>
                 </terminals>
                 <inputs/>
                 <elementInformations>
@@ -2860,8 +2922,8 @@
             </element>
             <element freezeLabel="false" is_movable="1" orientation="0" prefix="R" type="embed://import/10_electric/10_allpole/395_electronics_semiconductors/01_resistors/resistance.elmt" uuid="{ba16f335-5106-49f0-9879-fbecbff38957}" x="1620" y="720" z="10">
                 <terminals>
-                    <terminal id="161" orientation="0" x="0" y="-16"/>
-                    <terminal id="162" orientation="2" x="0" y="16"/>
+                    <terminal id="163" orientation="0" x="0" y="-16"/>
+                    <terminal id="164" orientation="2" x="0" y="16"/>
                 </terminals>
                 <inputs/>
                 <elementInformations>
@@ -2879,8 +2941,8 @@
             </element>
             <element freezeLabel="false" is_movable="1" orientation="0" prefix="" type="embed://import/cnc/fan_12v.elmt" uuid="{55c36230-0f3e-4f6d-986e-81b3e1df7c1e}" x="1620" y="770" z="10">
                 <terminals>
-                    <terminal id="163" orientation="0" x="0" y="-6"/>
-                    <terminal id="164" orientation="2" x="0" y="46"/>
+                    <terminal id="165" orientation="0" x="0" y="-6"/>
+                    <terminal id="166" orientation="2" x="0" y="46"/>
                 </terminals>
                 <inputs/>
                 <elementInformations>
@@ -2898,8 +2960,8 @@
             </element>
             <element freezeLabel="false" is_movable="1" orientation="0" prefix="S" type="embed://import/10_electric/10_allpole/380_signaling_operating/20_push_buttons/poussoir.elmt" uuid="{510cba98-e99b-4825-8d08-e79f7971a553}" x="1660" y="171" z="10">
                 <terminals>
-                    <terminal id="165" orientation="0" x="0" y="-17"/>
-                    <terminal id="166" orientation="2" x="0" y="17"/>
+                    <terminal id="167" orientation="0" x="0" y="-17"/>
+                    <terminal id="168" orientation="2" x="0" y="17"/>
                 </terminals>
                 <inputs/>
                 <elementInformations>
@@ -2917,8 +2979,8 @@
             </element>
             <element freezeLabel="false" is_movable="1" orientation="0" prefix="R" type="embed://import/10_electric/10_allpole/395_electronics_semiconductors/01_resistors/resistance.elmt" uuid="{6f640a93-7021-4877-a1b7-d6c439db3d16}" x="1700" y="720" z="10">
                 <terminals>
-                    <terminal id="167" orientation="0" x="0" y="-16"/>
-                    <terminal id="168" orientation="2" x="0" y="16"/>
+                    <terminal id="169" orientation="0" x="0" y="-16"/>
+                    <terminal id="170" orientation="2" x="0" y="16"/>
                 </terminals>
                 <inputs/>
                 <elementInformations>
@@ -2936,8 +2998,8 @@
             </element>
             <element freezeLabel="false" is_movable="1" orientation="0" prefix="" type="embed://import/cnc/fan_12v.elmt" uuid="{9eb139d8-7245-4a1e-8f26-0873d35db368}" x="1700" y="770" z="10">
                 <terminals>
-                    <terminal id="169" orientation="0" x="0" y="-6"/>
-                    <terminal id="170" orientation="2" x="0" y="46"/>
+                    <terminal id="171" orientation="0" x="0" y="-6"/>
+                    <terminal id="172" orientation="2" x="0" y="46"/>
                 </terminals>
                 <inputs/>
                 <elementInformations>
@@ -2955,8 +3017,8 @@
             </element>
             <element freezeLabel="false" is_movable="1" orientation="0" prefix="R" type="embed://import/10_electric/10_allpole/395_electronics_semiconductors/01_resistors/resistance.elmt" uuid="{38c09c2d-b302-487a-8d79-49f0f7ff759b}" x="1800" y="720" z="10">
                 <terminals>
-                    <terminal id="171" orientation="0" x="0" y="-16"/>
-                    <terminal id="172" orientation="2" x="0" y="16"/>
+                    <terminal id="173" orientation="0" x="0" y="-16"/>
+                    <terminal id="174" orientation="2" x="0" y="16"/>
                 </terminals>
                 <inputs/>
                 <elementInformations>
@@ -2974,8 +3036,8 @@
             </element>
             <element freezeLabel="false" is_movable="1" orientation="0" prefix="" type="embed://import/cnc/fan_12v.elmt" uuid="{a321da9f-7484-4895-b2cf-c64eb63e0552}" x="1800" y="770" z="10">
                 <terminals>
-                    <terminal id="173" orientation="0" x="0" y="-6"/>
-                    <terminal id="174" orientation="2" x="0" y="46"/>
+                    <terminal id="175" orientation="0" x="0" y="-6"/>
+                    <terminal id="176" orientation="2" x="0" y="46"/>
                 </terminals>
                 <inputs/>
                 <elementInformations>
@@ -2993,8 +3055,8 @@
             </element>
             <element freezeLabel="false" is_movable="1" orientation="0" prefix="R" type="embed://import/10_electric/10_allpole/395_electronics_semiconductors/01_resistors/resistance.elmt" uuid="{d940325c-8edc-4892-bcd2-d8be7924a2c2}" x="1880" y="720" z="10">
                 <terminals>
-                    <terminal id="175" orientation="0" x="0" y="-16"/>
-                    <terminal id="176" orientation="2" x="0" y="16"/>
+                    <terminal id="177" orientation="0" x="0" y="-16"/>
+                    <terminal id="178" orientation="2" x="0" y="16"/>
                 </terminals>
                 <inputs/>
                 <elementInformations>
@@ -3012,8 +3074,8 @@
             </element>
             <element freezeLabel="false" is_movable="1" orientation="0" prefix="" type="embed://import/cnc/fan_12v.elmt" uuid="{b0887b4d-d5fa-4307-98e5-c5421689cec3}" x="1880" y="770" z="10">
                 <terminals>
-                    <terminal id="177" orientation="0" x="0" y="-6"/>
-                    <terminal id="178" orientation="2" x="0" y="46"/>
+                    <terminal id="179" orientation="0" x="0" y="-6"/>
+                    <terminal id="180" orientation="2" x="0" y="46"/>
                 </terminals>
                 <inputs/>
                 <elementInformations>
@@ -3031,8 +3093,8 @@
             </element>
             <element freezeLabel="false" is_movable="1" orientation="0" prefix="M" type="embed://import/10_electric/10_allpole/391_consumers_actuators/10_engines/moteur_dc.elmt" uuid="{3fc03aa8-9ddd-43d3-a032-8bfcc9206b0b}" x="1980" y="790" z="10">
                 <terminals>
-                    <terminal id="179" orientation="0" x="0" y="-26"/>
-                    <terminal id="180" orientation="2" x="0" y="26"/>
+                    <terminal id="181" orientation="0" x="0" y="-26"/>
+                    <terminal id="182" orientation="2" x="0" y="26"/>
                 </terminals>
                 <inputs/>
                 <elementInformations>
@@ -3050,7 +3112,7 @@
             </element>
             <element freezeLabel="false" is_movable="1" orientation="2" prefix="" type="embed://import/10_electric/10_allpole/100_folio_referencing/01coming_arrow.elmt" uuid="{6e42085e-b011-4af1-a4ee-20cdf03d125b}" x="2073" y="860" z="10">
                 <terminals>
-                    <terminal id="181" orientation="1" x="9" y="0"/>
+                    <terminal id="183" orientation="1" x="9" y="0"/>
                 </terminals>
                 <inputs/>
                 <links_uuids>
@@ -3197,6 +3259,12 @@
                 <segment length="20" orientation="horizontal"/>
                 <segment length="40" orientation="vertical"/>
                 <segment length="-20" orientation="horizontal"/>
+                <sequentialNumbers/>
+            </conductor>
+            <conductor bicolor="false" bus="" cable="" color2="#000000" condsize="1" conductor_color="" conductor_section="" dash-size="1" displaytext="1" element1="{7839a0b8-870e-4ea9-a5b7-47046ecd30da}" element1_label="-A2.TB3" element1_name="Mesa 7I96S TB3 isolated I/O connector" element2="{a537bf6e-efa3-4307-8b79-5d7b313b839c}" element2_label="" element2_linked="" element2_name="Coming arrow" formula="" freezeLabel="false" function="" horizontal-alignment="AlignBottom" horizrotatetext="0" num="FLOW" numsize="9" onetextperfolio="0" tension_protocol="" terminal1="{4afd208a-a41c-47eb-98fc-4a233ee6e7de}" terminal2="{d7fd0bec-9f05-4651-a50b-29d7ffabeb41}" terminalname1="TB3.7" terminalname2="1" text_color="#000000" type="multi" uuid="{14b00531-4bb0-40f8-a623-4e95d93ebdc1}" vertical-alignment="AlignRight" vertirotatetext="0" x="0" y="0">
+                <sequentialNumbers/>
+            </conductor>
+            <conductor bicolor="false" bus="" cable="" color2="#000000" condsize="1" conductor_color="" conductor_section="" dash-size="1" displaytext="1" element1="{7839a0b8-870e-4ea9-a5b7-47046ecd30da}" element1_label="-A2.TB3" element1_name="Mesa 7I96S TB3 isolated I/O connector" element2="{a56ef5cd-8eec-4f0a-ae4c-dd6ae757f345}" element2_label="" element2_linked="" element2_name="Coming arrow" formula="" freezeLabel="false" function="" horizontal-alignment="AlignBottom" horizrotatetext="0" num="LEVEL" numsize="9" onetextperfolio="0" tension_protocol="" terminal1="{5d16789f-14ff-48bc-9681-d181d643abb4}" terminal2="{d7fd0bec-9f05-4651-a50b-29d7ffabeb41}" terminalname1="TB3.8" terminalname2="1" text_color="#000000" type="multi" uuid="{efb80198-fac2-45fa-80c0-7ebcdd678bab}" vertical-alignment="AlignRight" vertirotatetext="0" x="0" y="0">
                 <sequentialNumbers/>
             </conductor>
             <conductor bicolor="false" bus="" cable="" color2="#000000" condsize="1" conductor_color="" conductor_section="" dash-size="1" displaytext="1" element1="{7839a0b8-870e-4ea9-a5b7-47046ecd30da}" element1_label="-A2.TB3" element1_name="Mesa 7I96S TB3 isolated I/O connector" element2="{9d7e7a79-a3e5-413e-82eb-723c6d1819b8}" element2_label="-S0" element2_name="Emergency stop, second NC contact 21-22 (horizontal)" formula="" freezeLabel="false" function="" horizontal-alignment="AlignBottom" horizrotatetext="0" num="" numsize="9" onetextperfolio="0" tension_protocol="" terminal1="{5b008966-c6df-4929-91dd-17e567eb1902}" terminal2="{b7318fd9-6f4f-46ab-ae76-66494e8a4e4f}" terminalname1="TB3.19" terminalname2="21" text_color="#000000" type="multi" uuid="{ec8f6034-5b71-4bda-952f-28df9c23ef11}" vertical-alignment="AlignRight" vertirotatetext="0" x="0" y="0">
@@ -3439,7 +3507,7 @@
         </conductors>
         <inputs>
             <input font="Liberation Sans,9,-1,0,50,0,0,0,0,0,Regular" layer="50" rotation="0" text="&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;>&#xa;&lt;html>&lt;head>&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; />&lt;meta charset=&quot;utf-8&quot; />&lt;style type=&quot;text/css&quot;>&#xa;p, li { white-space: pre-wrap; }&#xa;hr { height: 1px; border-width: 0; }&#xa;li.unchecked::marker { content: &quot;\2610&quot;; }&#xa;li.checked::marker { content: &quot;\2612&quot;; }&#xa;&lt;/style>&lt;/head>&lt;body style=&quot; font-family:'Liberation Sans'; font-size:9pt; font-weight:400; font-style:normal;&quot;>&#xa;&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;>IN_COMMON = +12 V&lt;/p>&#xa;&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;>(NPN sensors)&lt;/p>&lt;/body>&lt;/html>" uuid="{e36bc662-fef1-4a5c-8fbf-043e523a66b5}" x="1180" y="520"/>
-            <input font="Liberation Sans,9,-1,0,50,0,0,0,0,0,Regular" layer="50" rotation="0" text="&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;>&#xa;&lt;html>&lt;head>&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; />&lt;meta charset=&quot;utf-8&quot; />&lt;style type=&quot;text/css&quot;>&#xa;p, li { white-space: pre-wrap; }&#xa;hr { height: 1px; border-width: 0; }&#xa;li.unchecked::marker { content: &quot;\2610&quot;; }&#xa;li.checked::marker { content: &quot;\2612&quot;; }&#xa;&lt;/style>&lt;/head>&lt;body style=&quot; font-family:'Liberation Sans'; font-size:9pt; font-weight:400; font-style:normal;&quot;>&#xa;&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;>HOME SENSORS LJ12A3-4-Z/BX (NPN NO) via DB9 -X20&lt;/p>&#xa;&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;>DB9: 1 0V  2 +12V  3 X1  4 X2  5 Y  6 Z  7-9 spare&lt;/p>&#xa;&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;>BN/BU of all sensors joined on the machine side&lt;/p>&lt;/body>&lt;/html>" uuid="{3ba0d1f9-6981-4696-aeb2-c96454079d99}" x="1700" y="130"/>
+            <input font="Liberation Sans,9,-1,0,50,0,0,0,0,0,Regular" layer="50" rotation="0" text="&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;>&#xa;&lt;html>&lt;head>&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; />&lt;meta charset=&quot;utf-8&quot; />&lt;style type=&quot;text/css&quot;>&#xa;p, li { white-space: pre-wrap; }&#xa;hr { height: 1px; border-width: 0; }&#xa;li.unchecked::marker { content: &quot;\2610&quot;; }&#xa;li.checked::marker { content: &quot;\2612&quot;; }&#xa;&lt;/style>&lt;/head>&lt;body style=&quot; font-family:'Liberation Sans'; font-size:9pt; font-weight:400; font-style:normal;&quot;>&#xa;&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;>HOME SENSORS LJ12A3-4-Z/BX (NPN NO) via DB9 -X20&lt;/p>&#xa;&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;>DB9: 1 0V  2 +12V  3 X1  4 X2  5 Y  6 Z  7-9 spare&lt;/p>&#xa;&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;>BN/BU of all sensors joined on the machine side&lt;/p>&#xa;&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;>Shielded cable: shield -&amp;gt; DB9 shell -&amp;gt; PE (box end only)&lt;/p>&lt;/body>&lt;/html>" uuid="{3ba0d1f9-6981-4696-aeb2-c96454079d99}" x="1700" y="130"/>
             <input font="Liberation Sans,9,-1,0,50,0,0,0,0,0,Regular" layer="50" rotation="0" text="&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;>&#xa;&lt;html>&lt;head>&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; />&lt;meta charset=&quot;utf-8&quot; />&lt;style type=&quot;text/css&quot;>&#xa;p, li { white-space: pre-wrap; }&#xa;hr { height: 1px; border-width: 0; }&#xa;li.unchecked::marker { content: &quot;\2610&quot;; }&#xa;li.checked::marker { content: &quot;\2612&quot;; }&#xa;&lt;/style>&lt;/head>&lt;body style=&quot; font-family:'Liberation Sans'; font-size:9pt; font-weight:400; font-style:normal;&quot;>&#xa;&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;>K1 PUMP   K2 RADIATOR FANS&lt;/p>&#xa;&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;>K3 spare   K4 ENABLE&lt;/p>&lt;/body>&lt;/html>" uuid="{d84f3f67-18fe-4612-93e1-7b68d3a88bca}" x="1480" y="505"/>
             <input font="Liberation Sans,9,-1,0,50,0,0,0,0,0,Regular" layer="50" rotation="0" text="&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;>&#xa;&lt;html>&lt;head>&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; />&lt;meta charset=&quot;utf-8&quot; />&lt;style type=&quot;text/css&quot;>&#xa;p, li { white-space: pre-wrap; }&#xa;hr { height: 1px; border-width: 0; }&#xa;li.unchecked::marker { content: &quot;\2610&quot;; }&#xa;li.checked::marker { content: &quot;\2612&quot;; }&#xa;&lt;/style>&lt;/head>&lt;body style=&quot; font-family:'Liberation Sans'; font-size:9pt; font-weight:400; font-style:normal;&quot;>&#xa;&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;>K4 ENABLE relay = OUT3 (machine on) AND E-stop released&lt;/p>&#xa;&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;>NO: closes spindle run loop FWD_X5-DCOM&lt;/p>&#xa;&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;>NC: DM556 ENA current -&amp;gt; drives disabled&lt;/p>&#xa;&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;>Relay board jumper: HIGH-level trigger&lt;/p>&lt;/body>&lt;/html>" uuid="{2bf7bd53-c4b3-4a8c-8a1f-d7de48f4ff10}" x="1180" y="880"/>
             <input font="Liberation Sans,9,-1,0,50,0,0,0,0,0,Regular" layer="50" rotation="0" text="&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;>&#xa;&lt;html>&lt;head>&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; />&lt;meta charset=&quot;utf-8&quot; />&lt;style type=&quot;text/css&quot;>&#xa;p, li { white-space: pre-wrap; }&#xa;hr { height: 1px; border-width: 0; }&#xa;li.unchecked::marker { content: &quot;\2610&quot;; }&#xa;li.checked::marker { content: &quot;\2612&quot;; }&#xa;&lt;/style>&lt;/head>&lt;body style=&quot; font-family:'Liberation Sans'; font-size:9pt; font-weight:400; font-style:normal;&quot;>&#xa;&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;>ENCLOSURE FANS (always on)&lt;/p>&#xa;&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;>E1 intake / E2 exhaust&lt;/p>&lt;/body>&lt;/html>" uuid="{ddd92a73-fefb-40ca-9311-0050f7a70ecd}" x="1600" y="890"/>
@@ -3455,6 +3523,399 @@
             <shape closed="0" is_movable="1" layer="50" rx="0" ry="0" type="Rectangle" uuid="{5aaf8388-5b7e-441a-9ca9-496d71964b08}" x1="110" x2="1150" y1="140" y2="800" z="0">
                 <pen color="#000000" style="DashLine" widthF="1"/>
                 <brush color="#000000" style="NoBrush"/>
+            </shape>
+        </shapes>
+    </diagram>
+    <diagram author="" auto_page_num="" cols="22" colsize="60" date="null" displayAt="bottom" displaycols="true" displayrows="true" filename="" folio="%id/%total" freezeNewConductor="false" freezeNewElement="false" height="820" indexrev="" locmach="" order="3" plant="" rows="10" rowsize="80" title="Coolant loop: pump, radiator, flow / level / temperature" uuid="{dc926879-bb4c-47ec-8846-1ab384e9f4f6}" version="0.200.1-dev">
+        <defaultconductor bicolor="false" bus="" cable="" color2="#000000" condsize="1" conductor_color="" conductor_section="" dash-size="1" displaytext="1" formula="" function="" horizontal-alignment="AlignBottom" horizrotatetext="0" num="" numsize="9" onetextperfolio="0" tension_protocol="" text_color="#000000" type="multi" vertical-alignment="AlignRight" vertirotatetext="0"/>
+        <elements>
+            <element freezeLabel="false" is_movable="1" orientation="0" prefix="" type="embed://import/10_electric/10_allpole/100_folio_referencing/01coming_arrow.elmt" uuid="{dd6579c4-b992-4ffd-be35-26d6bc740738}" x="787" y="310" z="10">
+                <terminals>
+                    <terminal id="0" orientation="1" x="9" y="0"/>
+                </terminals>
+                <inputs/>
+                <links_uuids>
+                    <link_uuid uuid="{cd0039ef-9d27-496d-b17a-12b2b28a56ab}"/>
+                </links_uuids>
+                <elementInformations>
+                    <elementInformation name="comment" show="1">LINK:+12V-D</elementInformation>
+                </elementInformations>
+                <dynamic_texts>
+                    <dynamic_elmt_text Halignment="AlignRight" Valignment="AlignTop" font="Liberation Sans,9,-1,5,50,0,0,0,0,0,Regular" frame="false" keep_visual_rotation="true" rotation="0" rotation_point_center="false" text_from="ElementInfo" text_width="-1" uuid="{0e34b800-867e-4bc2-944e-1c5f3c59062e}" x="-34.5" y="-11.5">
+                        <text>/1.I27</text>
+                        <info_name>label</info_name>
+                    </dynamic_elmt_text>
+                </dynamic_texts>
+                <texts_groups/>
+            </element>
+            <element freezeLabel="false" is_movable="1" orientation="2" prefix="" type="embed://import/10_electric/10_allpole/100_folio_referencing/02going_arrow.elmt" uuid="{0d475e5a-5839-4eb2-b58d-72085723541f}" x="787" y="330" z="10">
+                <terminals>
+                    <terminal id="1" orientation="3" x="-9" y="0"/>
+                </terminals>
+                <inputs/>
+                <links_uuids>
+                    <link_uuid uuid="{a537bf6e-efa3-4307-8b79-5d7b313b839c}"/>
+                </links_uuids>
+                <elementInformations>
+                    <elementInformation name="comment" show="1">LINK:FLOW</elementInformation>
+                </elementInformations>
+                <dynamic_texts>
+                    <dynamic_elmt_text Halignment="AlignLeft" Valignment="AlignTop" font="Liberation Sans,9,-1,5,50,0,0,0,0,0,Regular" frame="false" keep_visual_rotation="true" rotation="180" rotation_point_center="false" text_from="ElementInfo" text_width="-1" uuid="{15011d1f-b93d-45c1-860d-aa770dbaf513}" x="20" y="4">
+                        <text>/2.F20</text>
+                        <info_name>label</info_name>
+                    </dynamic_elmt_text>
+                </dynamic_texts>
+                <texts_groups/>
+            </element>
+            <element freezeLabel="false" is_movable="1" orientation="2" prefix="" type="embed://import/10_electric/10_allpole/100_folio_referencing/02going_arrow.elmt" uuid="{3deccf1b-b1d4-4177-8ea9-1678ebb82661}" x="787" y="350" z="10">
+                <terminals>
+                    <terminal id="2" orientation="3" x="-9" y="0"/>
+                </terminals>
+                <inputs/>
+                <links_uuids>
+                    <link_uuid uuid="{a56ef5cd-8eec-4f0a-ae4c-dd6ae757f345}"/>
+                </links_uuids>
+                <elementInformations>
+                    <elementInformation name="comment" show="1">LINK:LEVEL</elementInformation>
+                </elementInformations>
+                <dynamic_texts>
+                    <dynamic_elmt_text Halignment="AlignLeft" Valignment="AlignTop" font="Liberation Sans,9,-1,5,50,0,0,0,0,0,Regular" frame="false" keep_visual_rotation="true" rotation="180" rotation_point_center="false" text_from="ElementInfo" text_width="-1" uuid="{bf7402b6-97c8-4cc0-a13f-a14f87132a5e}" x="20" y="4">
+                        <text>/2.F20</text>
+                        <info_name>label</info_name>
+                    </dynamic_elmt_text>
+                </dynamic_texts>
+                <texts_groups/>
+            </element>
+            <element freezeLabel="false" is_movable="1" orientation="0" prefix="" type="embed://import/cnc/flow_sensor_pulse.elmt" uuid="{b9e94700-cf48-442b-a43a-2392c65b2d91}" x="850" y="100" z="10">
+                <terminals>
+                    <terminal id="3" orientation="2" x="10" y="66"/>
+                    <terminal id="4" orientation="2" x="30" y="66"/>
+                    <terminal id="5" orientation="2" x="50" y="66"/>
+                </terminals>
+                <inputs/>
+                <elementInformations>
+                    <elementInformation name="comment" show="1">Water flow sensor YF-S201 type, Hall pulse, 12 V</elementInformation>
+                    <elementInformation name="label" show="1">-B5</elementInformation>
+                    <elementInformation name="location" show="1">+MACH</elementInformation>
+                </elementInformations>
+                <dynamic_texts>
+                    <dynamic_elmt_text Halignment="AlignLeft" Valignment="AlignTop" font="Liberation Sans,9,-1,0,50,0,0,0,0,0,Regular" frame="false" keep_visual_rotation="true" rotation="0" rotation_point_center="false" text_from="ElementInfo" text_width="-1" uuid="{8754e2de-5009-4d01-b4d8-7f31f4ac5c57}" x="0" y="-14">
+                        <text>-B5</text>
+                        <info_name>label</info_name>
+                    </dynamic_elmt_text>
+                </dynamic_texts>
+                <texts_groups/>
+            </element>
+            <element freezeLabel="false" is_movable="1" orientation="0" prefix="" type="embed://import/cnc/db9_sensor_connector.elmt" uuid="{1c354108-dfd2-4e41-8f3b-028deffc6d97}" x="860" y="260" z="10">
+                <terminals>
+                    <terminal id="6" orientation="0" x="0" y="-6"/>
+                    <terminal id="7" orientation="0" x="20" y="-6"/>
+                    <terminal id="8" orientation="0" x="60" y="-6"/>
+                    <terminal id="9" orientation="0" x="100" y="-6"/>
+                    <terminal id="10" orientation="0" x="140" y="-6"/>
+                    <terminal id="11" orientation="0" x="180" y="-6"/>
+                    <terminal id="12" orientation="0" x="220" y="-6"/>
+                    <terminal id="13" orientation="0" x="260" y="-6"/>
+                    <terminal id="14" orientation="0" x="300" y="-6"/>
+                    <terminal id="15" orientation="2" x="0" y="26"/>
+                    <terminal id="16" orientation="2" x="20" y="26"/>
+                    <terminal id="17" orientation="2" x="60" y="26"/>
+                    <terminal id="18" orientation="2" x="100" y="26"/>
+                    <terminal id="19" orientation="2" x="140" y="26"/>
+                    <terminal id="20" orientation="2" x="180" y="26"/>
+                    <terminal id="21" orientation="2" x="220" y="26"/>
+                    <terminal id="22" orientation="2" x="260" y="26"/>
+                    <terminal id="23" orientation="2" x="300" y="26"/>
+                </terminals>
+                <inputs/>
+                <elementInformations>
+                    <elementInformation name="comment" show="1">DB9 coolant sensors: 1 +12V, 2 FLOW, 3 LEVEL, 4 0V, 5 TEMP (1-Wire), 6 3V3, 7-9 spare</elementInformation>
+                    <elementInformation name="label" show="1">-X21</elementInformation>
+                    <elementInformation name="location" show="1">+BOX</elementInformation>
+                </elementInformations>
+                <dynamic_texts>
+                    <dynamic_elmt_text Halignment="AlignLeft" Valignment="AlignTop" font="Liberation Sans,9,-1,0,50,0,0,0,0,0,Regular" frame="false" keep_visual_rotation="true" rotation="0" rotation_point_center="false" text_from="ElementInfo" text_width="-1" uuid="{90ea17ed-548b-4202-8dbc-f96462e832b8}" x="325" y="-4">
+                        <text>-X21</text>
+                        <info_name>label</info_name>
+                    </dynamic_elmt_text>
+                </dynamic_texts>
+                <texts_groups/>
+            </element>
+            <element freezeLabel="false" is_movable="1" orientation="0" prefix="" type="embed://import/cnc/level_float_switch.elmt" uuid="{afaed683-5c91-45e4-a418-4fb6663e9695}" x="970" y="100" z="10">
+                <terminals>
+                    <terminal id="24" orientation="2" x="10" y="66"/>
+                    <terminal id="25" orientation="2" x="30" y="66"/>
+                </terminals>
+                <inputs/>
+                <elementInformations>
+                    <elementInformation name="comment" show="1">Water level float switch (reservoir)</elementInformation>
+                    <elementInformation name="label" show="1">-B6</elementInformation>
+                    <elementInformation name="location" show="1">+MACH</elementInformation>
+                </elementInformations>
+                <dynamic_texts>
+                    <dynamic_elmt_text Halignment="AlignLeft" Valignment="AlignTop" font="Liberation Sans,9,-1,0,50,0,0,0,0,0,Regular" frame="false" keep_visual_rotation="true" rotation="0" rotation_point_center="false" text_from="ElementInfo" text_width="-1" uuid="{16b9dbbd-2a59-485a-b2a1-c756d0b7ea14}" x="0" y="-14">
+                        <text>-B6</text>
+                        <info_name>label</info_name>
+                    </dynamic_elmt_text>
+                </dynamic_texts>
+                <texts_groups/>
+            </element>
+            <element freezeLabel="false" is_movable="1" orientation="0" prefix="" type="embed://import/cnc/pi_gpio_header.elmt" uuid="{d09057a3-0daa-42e1-9b0f-6e5a377c7dd3}" x="1000" y="410" z="10">
+                <terminals>
+                    <terminal id="26" orientation="0" x="0" y="-6"/>
+                    <terminal id="27" orientation="0" x="80" y="-6"/>
+                    <terminal id="28" orientation="0" x="160" y="-6"/>
+                </terminals>
+                <inputs/>
+                <elementInformations>
+                    <elementInformation name="comment" show="1">Raspberry Pi GPIO: pin 1 3V3, pin 7 GPIO4 (1-Wire), pin 9 GND</elementInformation>
+                    <elementInformation name="label" show="1">-A1.GPIO</elementInformation>
+                    <elementInformation name="location" show="1">+BOX</elementInformation>
+                </elementInformations>
+                <dynamic_texts>
+                    <dynamic_elmt_text Halignment="AlignLeft" Valignment="AlignTop" font="Liberation Sans,9,-1,0,50,0,0,0,0,0,Regular" frame="false" keep_visual_rotation="true" rotation="0" rotation_point_center="false" text_from="ElementInfo" text_width="-1" uuid="{7dc38f91-69d6-4360-b23e-e0ec1ff3549f}" x="175" y="30">
+                        <text>-A1.GPIO</text>
+                        <info_name>label</info_name>
+                    </dynamic_elmt_text>
+                </dynamic_texts>
+                <texts_groups/>
+            </element>
+            <element freezeLabel="false" is_movable="1" orientation="0" prefix="" type="embed://import/cnc/ds18b20_probe.elmt" uuid="{531e1e76-03be-4421-a71a-590972a2b923}" x="1110" y="100" z="10">
+                <terminals>
+                    <terminal id="29" orientation="2" x="10" y="66"/>
+                    <terminal id="30" orientation="2" x="30" y="66"/>
+                    <terminal id="31" orientation="2" x="50" y="66"/>
+                </terminals>
+                <inputs/>
+                <elementInformations>
+                    <elementInformation name="comment" show="1">DS18B20 waterproof probe, spindle outlet / reservoir</elementInformation>
+                    <elementInformation name="label" show="1">-B7</elementInformation>
+                    <elementInformation name="location" show="1">+MACH</elementInformation>
+                </elementInformations>
+                <dynamic_texts>
+                    <dynamic_elmt_text Halignment="AlignLeft" Valignment="AlignTop" font="Liberation Sans,9,-1,0,50,0,0,0,0,0,Regular" frame="false" keep_visual_rotation="true" rotation="0" rotation_point_center="false" text_from="ElementInfo" text_width="-1" uuid="{3cdf0f5e-047c-4575-b9b5-0229b22564dd}" x="0" y="-14">
+                        <text>-B7</text>
+                        <info_name>label</info_name>
+                    </dynamic_elmt_text>
+                </dynamic_texts>
+                <texts_groups/>
+            </element>
+            <element freezeLabel="false" is_movable="1" orientation="1" prefix="R" type="embed://import/10_electric/10_allpole/395_electronics_semiconductors/01_resistors/resistance.elmt" uuid="{2479456c-ea36-4f85-8696-ed6514237051}" x="1120" y="350" z="10">
+                <terminals>
+                    <terminal id="32" orientation="0" x="0" y="-16"/>
+                    <terminal id="33" orientation="2" x="0" y="16"/>
+                </terminals>
+                <inputs/>
+                <elementInformations>
+                    <elementInformation name="comment" show="1">4.7 kohm 1-Wire pull-up (DQ to 3V3)</elementInformation>
+                    <elementInformation name="label" show="1">-R5</elementInformation>
+                    <elementInformation name="location" show="1">+BOX</elementInformation>
+                </elementInformations>
+                <dynamic_texts>
+                    <dynamic_elmt_text Halignment="AlignLeft" Valignment="AlignTop" font="Liberation Sans,9,-1,5,50,0,0,0,0,0,Regular" frame="false" keep_visual_rotation="false" rotation="0" rotation_point_center="false" text_from="ElementInfo" text_width="-1" uuid="{6bb3254d-e378-4efc-9ce7-d6a3362b9640}" x="6" y="-11.5">
+                        <text>-R5</text>
+                        <info_name>label</info_name>
+                    </dynamic_elmt_text>
+                </dynamic_texts>
+                <texts_groups/>
+            </element>
+        </elements>
+        <conductors>
+            <conductor bicolor="false" bus="" cable="" color2="#000000" condsize="1" conductor_color="" conductor_section="" dash-size="1" displaytext="1" element1="{dd6579c4-b992-4ffd-be35-26d6bc740738}" element1_label="" element1_linked="" element1_name="Coming arrow" element2="{1c354108-dfd2-4e41-8f3b-028deffc6d97}" element2_label="-X21" element2_name="DB9 connector - home sensors (1 0V, 2 +12V, 3 X1, 4 X2, 5 Y, 6 Z, 7-9 spare)" formula="" freezeLabel="false" function="" horizontal-alignment="AlignBottom" horizrotatetext="0" num="+12V" numsize="9" onetextperfolio="0" tension_protocol="" terminal1="{d7fd0bec-9f05-4651-a50b-29d7ffabeb41}" terminal2="{a747a6ef-766d-466d-9774-9568b99819fc}" terminalname1="1" terminalname2="1 panel" text_color="#000000" type="multi" uuid="{01a13944-121d-4994-846a-a32fe98f6f00}" vertical-alignment="AlignRight" vertirotatetext="0" x="0" y="0">
+                <segment length="60" orientation="horizontal"/>
+                <segment length="-20" orientation="vertical"/>
+                <sequentialNumbers/>
+            </conductor>
+            <conductor bicolor="false" bus="" cable="" color2="#000000" condsize="1" conductor_color="" conductor_section="" dash-size="1" displaytext="1" element1="{0d475e5a-5839-4eb2-b58d-72085723541f}" element1_label="" element1_linked="" element1_name="Going arrow" element2="{1c354108-dfd2-4e41-8f3b-028deffc6d97}" element2_label="-X21" element2_name="DB9 connector - home sensors (1 0V, 2 +12V, 3 X1, 4 X2, 5 Y, 6 Z, 7-9 spare)" formula="" freezeLabel="false" function="" horizontal-alignment="AlignBottom" horizrotatetext="0" num="FLOW" numsize="9" onetextperfolio="0" tension_protocol="" terminal1="{975add6f-4ba5-44af-a4c0-e1f1c2024601}" terminal2="{6176ec38-9a66-4fcc-8ab8-b2a0d82f440e}" terminalname1="1" terminalname2="2 panel" text_color="#000000" type="multi" uuid="{6a7629bc-65a9-4c4e-811d-c4e53b049f50}" vertical-alignment="AlignRight" vertirotatetext="0" x="0" y="0">
+                <segment length="80" orientation="horizontal"/>
+                <segment length="-40" orientation="vertical"/>
+                <sequentialNumbers/>
+            </conductor>
+            <conductor bicolor="false" bus="" cable="" color2="#000000" condsize="1" conductor_color="" conductor_section="" dash-size="1" displaytext="1" element1="{3deccf1b-b1d4-4177-8ea9-1678ebb82661}" element1_label="" element1_linked="" element1_name="Going arrow" element2="{1c354108-dfd2-4e41-8f3b-028deffc6d97}" element2_label="-X21" element2_name="DB9 connector - home sensors (1 0V, 2 +12V, 3 X1, 4 X2, 5 Y, 6 Z, 7-9 spare)" formula="" freezeLabel="false" function="" horizontal-alignment="AlignBottom" horizrotatetext="0" num="LEVEL" numsize="9" onetextperfolio="0" tension_protocol="" terminal1="{975add6f-4ba5-44af-a4c0-e1f1c2024601}" terminal2="{f4390dad-a58f-47f1-9c32-574b667dc573}" terminalname1="1" terminalname2="3 panel" text_color="#000000" type="multi" uuid="{cc1df9e6-f8b6-4620-8b5d-cb1cc0d347ff}" vertical-alignment="AlignRight" vertirotatetext="0" x="0" y="0">
+                <segment length="120" orientation="horizontal"/>
+                <segment length="-60" orientation="vertical"/>
+                <sequentialNumbers/>
+            </conductor>
+            <conductor bicolor="false" bus="" cable="" color2="#000000" condsize="1" conductor_color="" conductor_section="" dash-size="1" displaytext="1" element1="{b9e94700-cf48-442b-a43a-2392c65b2d91}" element1_label="-B5" element1_name="Water flow sensor, Hall pulse output (YF-S201 type, 5-24 VDC)" element2="{1c354108-dfd2-4e41-8f3b-028deffc6d97}" element2_label="-X21" element2_name="DB9 connector - home sensors (1 0V, 2 +12V, 3 X1, 4 X2, 5 Y, 6 Z, 7-9 spare)" formula="" freezeLabel="false" function="" horizontal-alignment="AlignBottom" horizrotatetext="0" num="" numsize="9" onetextperfolio="0" tension_protocol="" terminal1="{01ee52de-a83d-49f0-880a-01a77bb57ed5}" terminal2="{d13314df-c46e-4d1a-bf54-5bd4369cadc7}" terminalname1="RD +V" terminalname2="1 field" text_color="#000000" type="multi" uuid="{ef7fe8f0-2f5c-4b64-ae87-ee01a03c39ec}" vertical-alignment="AlignRight" vertirotatetext="0" x="0" y="0">
+                <segment length="10" orientation="vertical"/>
+                <segment length="60" orientation="vertical"/>
+                <segment length="10" orientation="vertical"/>
+                <sequentialNumbers/>
+            </conductor>
+            <conductor bicolor="false" bus="" cable="" color2="#000000" condsize="1" conductor_color="" conductor_section="" dash-size="1" displaytext="1" element1="{b9e94700-cf48-442b-a43a-2392c65b2d91}" element1_label="-B5" element1_name="Water flow sensor, Hall pulse output (YF-S201 type, 5-24 VDC)" element2="{1c354108-dfd2-4e41-8f3b-028deffc6d97}" element2_label="-X21" element2_name="DB9 connector - home sensors (1 0V, 2 +12V, 3 X1, 4 X2, 5 Y, 6 Z, 7-9 spare)" formula="" freezeLabel="false" function="" horizontal-alignment="AlignBottom" horizrotatetext="0" num="" numsize="9" onetextperfolio="0" tension_protocol="" terminal1="{ee356019-20be-4a41-8af5-1c94564a2e76}" terminal2="{25da87bc-ce44-483c-9ea1-5d2fb11a24a4}" terminalname1="YE pulse" terminalname2="2 field" text_color="#000000" type="multi" uuid="{a5bb6532-1a43-467a-846d-37d964dc8ffd}" vertical-alignment="AlignRight" vertirotatetext="0" x="0" y="0">
+                <segment length="10" orientation="vertical"/>
+                <segment length="60" orientation="vertical"/>
+                <segment length="10" orientation="vertical"/>
+                <sequentialNumbers/>
+            </conductor>
+            <conductor bicolor="false" bus="" cable="" color2="#000000" condsize="1" conductor_color="" conductor_section="" dash-size="1" displaytext="1" element1="{b9e94700-cf48-442b-a43a-2392c65b2d91}" element1_label="-B5" element1_name="Water flow sensor, Hall pulse output (YF-S201 type, 5-24 VDC)" element2="{1c354108-dfd2-4e41-8f3b-028deffc6d97}" element2_label="-X21" element2_name="DB9 connector - home sensors (1 0V, 2 +12V, 3 X1, 4 X2, 5 Y, 6 Z, 7-9 spare)" formula="" freezeLabel="false" function="" horizontal-alignment="AlignBottom" horizrotatetext="0" num="" numsize="9" onetextperfolio="0" tension_protocol="" terminal1="{5af36ed9-fb2e-48b1-9a32-9adbb358fafe}" terminal2="{04c09381-b0d1-47d0-9324-2830af918e7f}" terminalname1="BK 0V" terminalname2="4 field" text_color="#000000" type="multi" uuid="{9f0704b9-74f1-4ac3-9bff-37fb8d101968}" vertical-alignment="AlignRight" vertirotatetext="0" x="0" y="0">
+                <segment length="60" orientation="vertical"/>
+                <segment length="100" orientation="horizontal"/>
+                <segment length="20" orientation="vertical"/>
+                <sequentialNumbers/>
+            </conductor>
+            <conductor bicolor="false" bus="" cable="" color2="#000000" condsize="1" conductor_color="" conductor_section="" dash-size="1" displaytext="1" element1="{1c354108-dfd2-4e41-8f3b-028deffc6d97}" element1_label="-X21" element1_name="DB9 connector - home sensors (1 0V, 2 +12V, 3 X1, 4 X2, 5 Y, 6 Z, 7-9 spare)" element2="{afaed683-5c91-45e4-a418-4fb6663e9695}" element2_label="-B6" element2_name="Water level float switch (reed, 2-wire)" formula="" freezeLabel="false" function="" horizontal-alignment="AlignBottom" horizrotatetext="0" num="" numsize="9" onetextperfolio="0" tension_protocol="" terminal1="{2a245f26-dac0-4d5a-b0f2-3bb0ed0392bd}" terminal2="{7a8071fc-c6f4-45a5-ac43-1b0cef9b5d8a}" terminalname1="3 field" terminalname2="1 signal" text_color="#000000" type="multi" uuid="{84ed1aac-0635-46a1-af33-229982a98a08}" vertical-alignment="AlignRight" vertirotatetext="0" x="0" y="0">
+                <segment length="-30" orientation="vertical"/>
+                <segment length="60" orientation="horizontal"/>
+                <segment length="-50" orientation="vertical"/>
+                <sequentialNumbers/>
+            </conductor>
+            <conductor bicolor="false" bus="" cable="" color2="#000000" condsize="1" conductor_color="" conductor_section="" dash-size="1" displaytext="1" element1="{1c354108-dfd2-4e41-8f3b-028deffc6d97}" element1_label="-X21" element1_name="DB9 connector - home sensors (1 0V, 2 +12V, 3 X1, 4 X2, 5 Y, 6 Z, 7-9 spare)" element2="{afaed683-5c91-45e4-a418-4fb6663e9695}" element2_label="-B6" element2_name="Water level float switch (reed, 2-wire)" formula="" freezeLabel="false" function="" horizontal-alignment="AlignBottom" horizrotatetext="0" num="" numsize="9" onetextperfolio="0" tension_protocol="" terminal1="{04c09381-b0d1-47d0-9324-2830af918e7f}" terminal2="{e723ec60-b069-4ad9-a830-3be67a7f63f4}" terminalname1="4 field" terminalname2="2 common" text_color="#000000" type="multi" uuid="{3c8c567c-9b27-4c87-93dc-ed8cdb5a2c06}" vertical-alignment="AlignRight" vertirotatetext="0" x="0" y="0">
+                <segment length="-20" orientation="vertical"/>
+                <segment length="-40" orientation="vertical"/>
+                <segment length="-20" orientation="vertical"/>
+                <sequentialNumbers/>
+            </conductor>
+            <conductor bicolor="false" bus="" cable="" color2="#000000" condsize="1" conductor_color="" conductor_section="" dash-size="1" displaytext="1" element1="{1c354108-dfd2-4e41-8f3b-028deffc6d97}" element1_label="-X21" element1_name="DB9 connector - home sensors (1 0V, 2 +12V, 3 X1, 4 X2, 5 Y, 6 Z, 7-9 spare)" element2="{d09057a3-0daa-42e1-9b0f-6e5a377c7dd3}" element2_label="-A1.GPIO" element2_name="Raspberry Pi 40-pin GPIO header (pins used: 1 3V3, 7 GPIO4, 9 GND)" formula="" freezeLabel="false" function="" horizontal-alignment="AlignBottom" horizrotatetext="0" num="0V" numsize="9" onetextperfolio="0" tension_protocol="" terminal1="{64f45e5c-4b41-4c3d-a8d9-69396f4245ab}" terminal2="{05ce1e4c-6db2-49bb-8f05-dfb8b5d05a49}" terminalname1="4 panel" terminalname2="pin 9 GND" text_color="#000000" type="multi" uuid="{e428b846-d80c-4350-8c7f-cb7826c1f394}" vertical-alignment="AlignRight" vertirotatetext="0" x="0" y="0">
+                <sequentialNumbers/>
+            </conductor>
+            <conductor bicolor="false" bus="" cable="" color2="#000000" condsize="1" conductor_color="" conductor_section="" dash-size="1" displaytext="1" element1="{1c354108-dfd2-4e41-8f3b-028deffc6d97}" element1_label="-X21" element1_name="DB9 connector - home sensors (1 0V, 2 +12V, 3 X1, 4 X2, 5 Y, 6 Z, 7-9 spare)" element2="{d09057a3-0daa-42e1-9b0f-6e5a377c7dd3}" element2_label="-A1.GPIO" element2_name="Raspberry Pi 40-pin GPIO header (pins used: 1 3V3, 7 GPIO4, 9 GND)" formula="" freezeLabel="false" function="" horizontal-alignment="AlignBottom" horizrotatetext="0" num="1W-DQ" numsize="9" onetextperfolio="0" tension_protocol="" terminal1="{d9c253dd-3415-41dd-8ea0-30d934f11601}" terminal2="{f9aa9935-d2f4-4dff-ba75-8fb7cc57f36c}" terminalname1="5 panel" terminalname2="pin 7 GPIO4" text_color="#000000" type="multi" uuid="{61e6bb97-fd11-450f-b870-a041924f2ef9}" vertical-alignment="AlignRight" vertirotatetext="0" x="0" y="0">
+                <sequentialNumbers/>
+            </conductor>
+            <conductor bicolor="false" bus="" cable="" color2="#000000" condsize="1" conductor_color="" conductor_section="" dash-size="1" displaytext="1" element1="{1c354108-dfd2-4e41-8f3b-028deffc6d97}" element1_label="-X21" element1_name="DB9 connector - home sensors (1 0V, 2 +12V, 3 X1, 4 X2, 5 Y, 6 Z, 7-9 spare)" element2="{d09057a3-0daa-42e1-9b0f-6e5a377c7dd3}" element2_label="-A1.GPIO" element2_name="Raspberry Pi 40-pin GPIO header (pins used: 1 3V3, 7 GPIO4, 9 GND)" formula="" freezeLabel="false" function="" horizontal-alignment="AlignBottom" horizrotatetext="0" num="3V3" numsize="9" onetextperfolio="0" tension_protocol="" terminal1="{21e276ac-7e1a-4fcf-89fa-311b42f0693e}" terminal2="{716eca4e-e2b1-47ec-92e4-8cd5e38d9218}" terminalname1="6 panel" terminalname2="pin 1 3V3" text_color="#000000" type="multi" uuid="{608b70a3-828c-4956-9fa6-2bfdfe7a9139}" vertical-alignment="AlignRight" vertirotatetext="0" x="0" y="0">
+                <sequentialNumbers/>
+            </conductor>
+            <conductor bicolor="false" bus="" cable="" color2="#000000" condsize="1" conductor_color="" conductor_section="" dash-size="1" displaytext="1" element1="{1c354108-dfd2-4e41-8f3b-028deffc6d97}" element1_label="-X21" element1_name="DB9 connector - home sensors (1 0V, 2 +12V, 3 X1, 4 X2, 5 Y, 6 Z, 7-9 spare)" element2="{531e1e76-03be-4421-a71a-590972a2b923}" element2_label="-B7" element2_name="Temperature probe DS18B20 waterproof (1-Wire, 3.0-5.5 V)" formula="" freezeLabel="false" function="" horizontal-alignment="AlignBottom" horizrotatetext="0" num="" numsize="9" onetextperfolio="0" tension_protocol="" terminal1="{04c09381-b0d1-47d0-9324-2830af918e7f}" terminal2="{8528a5db-685c-43c2-98b3-ba4cebd702b1}" terminalname1="4 field" terminalname2="BK GND" text_color="#000000" type="multi" uuid="{b422c207-21bb-4440-8470-99d3d07c7720}" vertical-alignment="AlignRight" vertirotatetext="0" x="0" y="0">
+                <segment length="-20" orientation="vertical"/>
+                <segment length="120" orientation="horizontal"/>
+                <segment length="-60" orientation="vertical"/>
+                <sequentialNumbers/>
+            </conductor>
+            <conductor bicolor="false" bus="" cable="" color2="#000000" condsize="1" conductor_color="" conductor_section="" dash-size="1" displaytext="1" element1="{1c354108-dfd2-4e41-8f3b-028deffc6d97}" element1_label="-X21" element1_name="DB9 connector - home sensors (1 0V, 2 +12V, 3 X1, 4 X2, 5 Y, 6 Z, 7-9 spare)" element2="{531e1e76-03be-4421-a71a-590972a2b923}" element2_label="-B7" element2_name="Temperature probe DS18B20 waterproof (1-Wire, 3.0-5.5 V)" formula="" freezeLabel="false" function="" horizontal-alignment="AlignBottom" horizrotatetext="0" num="" numsize="9" onetextperfolio="0" tension_protocol="" terminal1="{cd517d8f-b596-44de-b909-2139138b82b4}" terminal2="{b11461b4-bb83-47e6-b074-2ef2f613ffb3}" terminalname1="5 field" terminalname2="YE DQ" text_color="#000000" type="multi" uuid="{a58305bb-60eb-40e4-8cf4-be0daa3a060e}" vertical-alignment="AlignRight" vertirotatetext="0" x="0" y="0">
+                <segment length="-10" orientation="vertical"/>
+                <segment length="60" orientation="horizontal"/>
+                <segment length="-70" orientation="vertical"/>
+                <sequentialNumbers/>
+            </conductor>
+            <conductor bicolor="false" bus="" cable="" color2="#000000" condsize="1" conductor_color="" conductor_section="" dash-size="1" displaytext="1" element1="{1c354108-dfd2-4e41-8f3b-028deffc6d97}" element1_label="-X21" element1_name="DB9 connector - home sensors (1 0V, 2 +12V, 3 X1, 4 X2, 5 Y, 6 Z, 7-9 spare)" element2="{531e1e76-03be-4421-a71a-590972a2b923}" element2_label="-B7" element2_name="Temperature probe DS18B20 waterproof (1-Wire, 3.0-5.5 V)" formula="" freezeLabel="false" function="" horizontal-alignment="AlignBottom" horizrotatetext="0" num="" numsize="9" onetextperfolio="0" tension_protocol="" terminal1="{c17d9fa3-188f-4e37-b90b-0adaff41e3ce}" terminal2="{ba16d9d7-fa81-4868-b700-cb2df391466f}" terminalname1="6 field" terminalname2="RD VDD" text_color="#000000" type="multi" uuid="{7c6fd663-774a-4943-b7a9-e61c46c88879}" vertical-alignment="AlignRight" vertirotatetext="0" x="0" y="0">
+                <segment length="-10" orientation="vertical"/>
+                <segment length="-60" orientation="vertical"/>
+                <segment length="-10" orientation="vertical"/>
+                <sequentialNumbers/>
+            </conductor>
+            <conductor bicolor="false" bus="" cable="" color2="#000000" condsize="1" conductor_color="" conductor_section="" dash-size="1" displaytext="1" element1="{1c354108-dfd2-4e41-8f3b-028deffc6d97}" element1_label="-X21" element1_name="DB9 connector - home sensors (1 0V, 2 +12V, 3 X1, 4 X2, 5 Y, 6 Z, 7-9 spare)" element2="{2479456c-ea36-4f85-8696-ed6514237051}" element2_label="-R5" element2_name="Resistor" formula="" freezeLabel="false" function="" horizontal-alignment="AlignBottom" horizrotatetext="0" num="1W-DQ" numsize="9" onetextperfolio="0" tension_protocol="" terminal1="{d9c253dd-3415-41dd-8ea0-30d934f11601}" terminal2="{09a3060b-a0fd-41ad-b605-f5c0ae63901e}" terminalname1="5 panel" terminalname2="A2" text_color="#000000" type="multi" uuid="{3787f030-c2d0-4e5f-8a26-9ba03811fa82}" vertical-alignment="AlignRight" vertirotatetext="0" x="0" y="0">
+                <segment length="60" orientation="vertical"/>
+                <segment length="20" orientation="horizontal"/>
+                <sequentialNumbers/>
+            </conductor>
+            <conductor bicolor="false" bus="" cable="" color2="#000000" condsize="1" conductor_color="" conductor_section="" dash-size="1" displaytext="1" element1="{1c354108-dfd2-4e41-8f3b-028deffc6d97}" element1_label="-X21" element1_name="DB9 connector - home sensors (1 0V, 2 +12V, 3 X1, 4 X2, 5 Y, 6 Z, 7-9 spare)" element2="{2479456c-ea36-4f85-8696-ed6514237051}" element2_label="-R5" element2_name="Resistor" formula="" freezeLabel="false" function="" horizontal-alignment="AlignBottom" horizrotatetext="0" num="3V3" numsize="9" onetextperfolio="0" tension_protocol="" terminal1="{21e276ac-7e1a-4fcf-89fa-311b42f0693e}" terminal2="{4410c57c-3796-4696-b63b-d8d5a0c9b788}" terminalname1="6 panel" terminalname2="A1" text_color="#000000" type="multi" uuid="{740a2e36-4f4f-41bd-b0d2-9cca7eba954f}" vertical-alignment="AlignRight" vertirotatetext="0" x="0" y="0">
+                <segment length="60" orientation="vertical"/>
+                <segment length="-20" orientation="horizontal"/>
+                <sequentialNumbers/>
+            </conductor>
+        </conductors>
+        <inputs>
+            <input font="Liberation Sans,9,-1,0,50,0,0,0,0,0,Regular" layer="50" rotation="0" text="&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;>&#xa;&lt;html>&lt;head>&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; />&lt;meta charset=&quot;utf-8&quot; />&lt;style type=&quot;text/css&quot;>&#xa;p, li { white-space: pre-wrap; }&#xa;hr { height: 1px; border-width: 0; }&#xa;li.unchecked::marker { content: &quot;\2610&quot;; }&#xa;li.checked::marker { content: &quot;\2612&quot;; }&#xa;&lt;/style>&lt;/head>&lt;body style=&quot; font-family:'Liberation Sans'; font-size:9pt; font-weight:400; font-style:normal;&quot;>&#xa;&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;>COOLANT LOOP (water)&lt;/p>&lt;/body>&lt;/html>" uuid="{773206c6-baf8-4d05-ae2e-b142ab29a5dd}" x="100" y="50"/>
+            <input font="Liberation Sans,9,-1,0,50,0,0,0,0,0,Regular" layer="50" rotation="0" text="&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;>&#xa;&lt;html>&lt;head>&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; />&lt;meta charset=&quot;utf-8&quot; />&lt;style type=&quot;text/css&quot;>&#xa;p, li { white-space: pre-wrap; }&#xa;hr { height: 1px; border-width: 0; }&#xa;li.unchecked::marker { content: &quot;\2610&quot;; }&#xa;li.checked::marker { content: &quot;\2612&quot;; }&#xa;&lt;/style>&lt;/head>&lt;body style=&quot; font-family:'Liberation Sans'; font-size:9pt; font-weight:400; font-style:normal;&quot;>&#xa;&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;>PUMP -M6&lt;/p>&#xa;&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;>12 V DC&lt;/p>&#xa;&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;>(relay K1, sheet 2)&lt;/p>&lt;/body>&lt;/html>" uuid="{2a0a4128-53c4-4509-976e-1bea71b713ac}" x="110" y="190"/>
+            <input font="Liberation Sans,9,-1,0,50,0,0,0,0,0,Regular" layer="50" rotation="0" text="&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;>&#xa;&lt;html>&lt;head>&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; />&lt;meta charset=&quot;utf-8&quot; />&lt;style type=&quot;text/css&quot;>&#xa;p, li { white-space: pre-wrap; }&#xa;hr { height: 1px; border-width: 0; }&#xa;li.unchecked::marker { content: &quot;\2610&quot;; }&#xa;li.checked::marker { content: &quot;\2612&quot;; }&#xa;&lt;/style>&lt;/head>&lt;body style=&quot; font-family:'Liberation Sans'; font-size:9pt; font-weight:400; font-style:normal;&quot;>&#xa;&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;>RESERVOIR&lt;/p>&#xa;&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;>level float -B6&lt;/p>&lt;/body>&lt;/html>" uuid="{79e2def3-1f87-4108-ab1d-5afc067d8cc6}" x="110" y="410"/>
+            <input font="Liberation Sans,9,-1,0,50,0,0,0,0,0,Regular" layer="50" rotation="0" text="&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;>&#xa;&lt;html>&lt;head>&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; />&lt;meta charset=&quot;utf-8&quot; />&lt;style type=&quot;text/css&quot;>&#xa;p, li { white-space: pre-wrap; }&#xa;hr { height: 1px; border-width: 0; }&#xa;li.unchecked::marker { content: &quot;\2610&quot;; }&#xa;li.checked::marker { content: &quot;\2612&quot;; }&#xa;&lt;/style>&lt;/head>&lt;body style=&quot; font-family:'Liberation Sans'; font-size:9pt; font-weight:400; font-style:normal;&quot;>&#xa;&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;>SPINDLE -M1 water jacket&lt;/p>&#xa;&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;>SQD80-2.2-24K (sheet 1)&lt;/p>&lt;/body>&lt;/html>" uuid="{1a981189-d5e7-47e8-adf0-73ce0a11703a}" x="410" y="140"/>
+            <input font="Liberation Sans,9,-1,0,50,0,0,0,0,0,Regular" layer="50" rotation="0" text="&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;>&#xa;&lt;html>&lt;head>&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; />&lt;meta charset=&quot;utf-8&quot; />&lt;style type=&quot;text/css&quot;>&#xa;p, li { white-space: pre-wrap; }&#xa;hr { height: 1px; border-width: 0; }&#xa;li.unchecked::marker { content: &quot;\2610&quot;; }&#xa;li.checked::marker { content: &quot;\2612&quot;; }&#xa;&lt;/style>&lt;/head>&lt;body style=&quot; font-family:'Liberation Sans'; font-size:9pt; font-weight:400; font-style:normal;&quot;>&#xa;&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;>TEMP -B7 DS18B20&lt;/p>&lt;/body>&lt;/html>" uuid="{91f00343-c8de-460b-b8d1-751f12a419b0}" x="470" y="252"/>
+            <input font="Liberation Sans,9,-1,0,50,0,0,0,0,0,Regular" layer="50" rotation="0" text="&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;>&#xa;&lt;html>&lt;head>&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; />&lt;meta charset=&quot;utf-8&quot; />&lt;style type=&quot;text/css&quot;>&#xa;p, li { white-space: pre-wrap; }&#xa;hr { height: 1px; border-width: 0; }&#xa;li.unchecked::marker { content: &quot;\2610&quot;; }&#xa;li.checked::marker { content: &quot;\2612&quot;; }&#xa;&lt;/style>&lt;/head>&lt;body style=&quot; font-family:'Liberation Sans'; font-size:9pt; font-weight:400; font-style:normal;&quot;>&#xa;&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;>FLOW -B5&lt;/p>&lt;/body>&lt;/html>" uuid="{cca88fd3-5cbb-46c7-b5f7-5734c48db702}" x="470" y="322"/>
+            <input font="Liberation Sans,9,-1,0,50,0,0,0,0,0,Regular" layer="50" rotation="0" text="&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;>&#xa;&lt;html>&lt;head>&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; />&lt;meta charset=&quot;utf-8&quot; />&lt;style type=&quot;text/css&quot;>&#xa;p, li { white-space: pre-wrap; }&#xa;hr { height: 1px; border-width: 0; }&#xa;li.unchecked::marker { content: &quot;\2610&quot;; }&#xa;li.checked::marker { content: &quot;\2612&quot;; }&#xa;&lt;/style>&lt;/head>&lt;body style=&quot; font-family:'Liberation Sans'; font-size:9pt; font-weight:400; font-style:normal;&quot;>&#xa;&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;>RADIATOR 120 mm&lt;/p>&#xa;&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;>fans -E3 / -E4&lt;/p>&#xa;&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;>(relay K2, sheet 2)&lt;/p>&lt;/body>&lt;/html>" uuid="{4443da63-dd4f-498e-a70e-63ec2466e471}" x="410" y="420"/>
+            <input font="Liberation Sans,9,-1,0,50,0,0,0,0,0,Regular" layer="50" rotation="0" text="&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;>&#xa;&lt;html>&lt;head>&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; />&lt;meta charset=&quot;utf-8&quot; />&lt;style type=&quot;text/css&quot;>&#xa;p, li { white-space: pre-wrap; }&#xa;hr { height: 1px; border-width: 0; }&#xa;li.unchecked::marker { content: &quot;\2610&quot;; }&#xa;li.checked::marker { content: &quot;\2612&quot;; }&#xa;&lt;/style>&lt;/head>&lt;body style=&quot; font-family:'Liberation Sans'; font-size:9pt; font-weight:400; font-style:normal;&quot;>&#xa;&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;>DB9 -X21 coolant sensors (on electronics box)&lt;/p>&#xa;&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;>1 +12V  2 FLOW  3 LEVEL  4 0V  5 TEMP  6 3V3  7-9 spare&lt;/p>&lt;/body>&lt;/html>" uuid="{b4cae47c-b2a0-43e4-b44d-3ccb341cb766}" x="860" y="470"/>
+            <input font="Liberation Sans,9,-1,0,50,0,0,0,0,0,Regular" layer="50" rotation="0" text="&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;>&#xa;&lt;html>&lt;head>&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; />&lt;meta charset=&quot;utf-8&quot; />&lt;style type=&quot;text/css&quot;>&#xa;p, li { white-space: pre-wrap; }&#xa;hr { height: 1px; border-width: 0; }&#xa;li.unchecked::marker { content: &quot;\2610&quot;; }&#xa;li.checked::marker { content: &quot;\2612&quot;; }&#xa;&lt;/style>&lt;/head>&lt;body style=&quot; font-family:'Liberation Sans'; font-size:9pt; font-weight:400; font-style:normal;&quot;>&#xa;&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;>LinuxCNC / Pi:&lt;/p>&#xa;&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;>FLOW -&amp;gt; Mesa INPUT6: count pulses in HAL, no flow = stop spindle / e-stop&lt;/p>&#xa;&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;>LEVEL -&amp;gt; Mesa INPUT7: low-level alarm (input active when switch closes to 0V)&lt;/p>&#xa;&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;>TEMP DS18B20 -&amp;gt; Pi GPIO4 1-Wire (dtoverlay=w1-gpio), 4.7k pull-up -R5 to 3V3,&lt;/p>&#xa;&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;>         read by a user-space HAL component&lt;/p>&lt;/body>&lt;/html>" uuid="{64f286da-eca0-4312-8aba-78da4e33a226}" x="860" y="520"/>
+        </inputs>
+        <shapes>
+            <shape closed="0" is_movable="1" layer="50" rx="0" ry="0" type="Rectangle" uuid="{1e73651c-11c2-46ea-9f46-43f4862d9515}" x1="100" x2="260" y1="180" y2="250" z="0">
+                <pen color="#000000" style="SolidLine" widthF="1"/>
+                <brush color="#000000" style="NoBrush"/>
+            </shape>
+            <shape closed="0" is_movable="1" layer="50" rx="0" ry="0" type="Rectangle" uuid="{23952bb4-74e3-4e2a-8043-ebd1181fd9ed}" x1="100" x2="260" y1="380" y2="500" z="0">
+                <pen color="#000000" style="SolidLine" widthF="1"/>
+                <brush color="#000000" style="NoBrush"/>
+            </shape>
+            <shape closed="0" is_movable="1" layer="50" rx="0" ry="0" type="Rectangle" uuid="{4e8e329a-9bda-4398-b623-0fa94d11827f}" x1="400" x2="660" y1="120" y2="200" z="0">
+                <pen color="#000000" style="SolidLine" widthF="1"/>
+                <brush color="#000000" style="NoBrush"/>
+            </shape>
+            <shape closed="0" is_movable="1" layer="50" rx="0" ry="0" type="Rectangle" uuid="{3908ee7b-3a81-4ab8-b8e3-f7ce957dd908}" x1="460" x2="600" y1="240" y2="280" z="0">
+                <pen color="#000000" style="SolidLine" widthF="1"/>
+                <brush color="#000000" style="NoBrush"/>
+            </shape>
+            <shape closed="0" is_movable="1" layer="50" rx="0" ry="0" type="Rectangle" uuid="{955861a8-015f-4447-931b-205235c8aa84}" x1="460" x2="600" y1="310" y2="350" z="0">
+                <pen color="#000000" style="SolidLine" widthF="1"/>
+                <brush color="#000000" style="NoBrush"/>
+            </shape>
+            <shape closed="0" is_movable="1" layer="50" rx="0" ry="0" type="Rectangle" uuid="{faedb933-14cd-4dcd-a247-27dba4c2a8d5}" x1="400" x2="660" y1="400" y2="500" z="0">
+                <pen color="#000000" style="SolidLine" widthF="1"/>
+                <brush color="#000000" style="NoBrush"/>
+            </shape>
+            <shape closed="0" is_movable="1" layer="50" type="Line" uuid="{c33cb7dd-b855-4e0c-8ea8-c09077ba3adc}" x1="180" x2="180" y1="380" y2="250" z="0">
+                <pen color="#000000" style="SolidLine" widthF="1"/>
+                <brush color="#000000" style="NoBrush"/>
+            </shape>
+            <shape closed="1" is_movable="1" layer="50" type="Polygon" uuid="{b01e4f2d-2cb1-4af4-b6b0-b73a09649847}" z="0">
+                <pen color="#000000" style="SolidLine" widthF="1"/>
+                <brush color="#000000" style="SolidPattern"/>
+                <points>
+                    <point x="180" y="305"/>
+                    <point x="174" y="317"/>
+                    <point x="186" y="317"/>
+                </points>
+            </shape>
+            <shape closed="0" is_movable="1" layer="50" type="Line" uuid="{582f4bc2-6a9f-45fc-aa09-92a4c0907029}" x1="180" x2="180" y1="180" y2="90" z="0">
+                <pen color="#000000" style="SolidLine" widthF="1"/>
+                <brush color="#000000" style="NoBrush"/>
+            </shape>
+            <shape closed="0" is_movable="1" layer="50" type="Line" uuid="{095cea84-826e-4647-b442-d29277986a09}" x1="180" x2="530" y1="90" y2="90" z="0">
+                <pen color="#000000" style="SolidLine" widthF="1"/>
+                <brush color="#000000" style="NoBrush"/>
+            </shape>
+            <shape closed="0" is_movable="1" layer="50" type="Line" uuid="{fa57e787-be0a-4dae-b8b7-a2b20bd43a02}" x1="530" x2="530" y1="90" y2="120" z="0">
+                <pen color="#000000" style="SolidLine" widthF="1"/>
+                <brush color="#000000" style="NoBrush"/>
+            </shape>
+            <shape closed="1" is_movable="1" layer="50" type="Polygon" uuid="{6b9d6c0f-dca7-4e08-a3be-5616b60defa7}" z="0">
+                <pen color="#000000" style="SolidLine" widthF="1"/>
+                <brush color="#000000" style="SolidPattern"/>
+                <points>
+                    <point x="370" y="90"/>
+                    <point x="358" y="84"/>
+                    <point x="358" y="96"/>
+                </points>
+            </shape>
+            <shape closed="0" is_movable="1" layer="50" type="Line" uuid="{f9e83899-03c9-4590-b639-ea5e00210d46}" x1="530" x2="530" y1="200" y2="240" z="0">
+                <pen color="#000000" style="SolidLine" widthF="1"/>
+                <brush color="#000000" style="NoBrush"/>
+            </shape>
+            <shape closed="1" is_movable="1" layer="50" type="Polygon" uuid="{23479517-4d99-4407-85d3-878c84a5d73f}" z="0">
+                <pen color="#000000" style="SolidLine" widthF="1"/>
+                <brush color="#000000" style="SolidPattern"/>
+                <points>
+                    <point x="530" y="232"/>
+                    <point x="524" y="220"/>
+                    <point x="536" y="220"/>
+                </points>
+            </shape>
+            <shape closed="0" is_movable="1" layer="50" type="Line" uuid="{9f85bf63-dad1-425b-921b-57496937a4ed}" x1="530" x2="530" y1="280" y2="310" z="0">
+                <pen color="#000000" style="SolidLine" widthF="1"/>
+                <brush color="#000000" style="NoBrush"/>
+            </shape>
+            <shape closed="0" is_movable="1" layer="50" type="Line" uuid="{5802bfd5-3fce-4ef2-9f87-00973f76a475}" x1="530" x2="530" y1="350" y2="400" z="0">
+                <pen color="#000000" style="SolidLine" widthF="1"/>
+                <brush color="#000000" style="NoBrush"/>
+            </shape>
+            <shape closed="1" is_movable="1" layer="50" type="Polygon" uuid="{74cdfb2f-275f-4df9-a212-5ee1edb22c46}" z="0">
+                <pen color="#000000" style="SolidLine" widthF="1"/>
+                <brush color="#000000" style="SolidPattern"/>
+                <points>
+                    <point x="530" y="382"/>
+                    <point x="524" y="370"/>
+                    <point x="536" y="370"/>
+                </points>
+            </shape>
+            <shape closed="0" is_movable="1" layer="50" type="Line" uuid="{d9bd8f13-727c-4106-a5a1-7181afd1f3f6}" x1="400" x2="260" y1="450" y2="450" z="0">
+                <pen color="#000000" style="SolidLine" widthF="1"/>
+                <brush color="#000000" style="NoBrush"/>
+            </shape>
+            <shape closed="1" is_movable="1" layer="50" type="Polygon" uuid="{3ff17d87-41eb-4e91-8035-3776dd180760}" z="0">
+                <pen color="#000000" style="SolidLine" widthF="1"/>
+                <brush color="#000000" style="SolidPattern"/>
+                <points>
+                    <point x="270" y="450"/>
+                    <point x="282" y="444"/>
+                    <point x="282" y="456"/>
+                </points>
             </shape>
         </shapes>
     </diagram>
@@ -5888,6 +6349,163 @@ License: see http://qelectrotech.org/wiki/doc/elements_license</informations>
                             <terminal name="3 B+ field" orientation="s" type="Generic" uuid="{cd48667c-7871-4d86-81d0-399d6ab516ea}" x="40" y="30"/>
                             <terminal name="4 B- field" orientation="s" type="Generic" uuid="{e9763c55-d2ae-4d57-887f-cbe1882ca071}" x="60" y="30"/>
                             <terminal name="5 PE field" orientation="s" type="Generic" uuid="{208566e8-f345-4200-aca4-6b35047f0613}" x="80" y="30"/>
+                        </description>
+                    </definition>
+                </element>
+                <element name="gx25_spindle_4pin.elmt">
+                    <definition height="60" hotspot_x="20" hotspot_y="20" link_type="simple" type="element" version="0.100.0" width="100">
+                        <uuid uuid="{5494ff84-958d-4a39-b543-01558cd29ddb}"/>
+                        <names>
+                            <name lang="en">GX25 spindle connector 4-pin (1 U, 2 V, 3 W, 4 PE)</name>
+                            <name lang="fr">Connecteur broche GX25 4 broches (U, V, W, PE)</name>
+                        </names>
+                        <informations/>
+                        <description>
+                            <rect antialias="true" height="20" style="line-style:normal;line-weight:normal;filling:none;color:black" uuid="{c3f1f80b-7533-45a7-8702-a442eed0e013}" width="80" x="-10" y="0"/>
+                            <line antialias="true" style="line-style:normal;line-weight:normal;filling:none;color:black" uuid="{8ef26497-c42f-44f9-908c-01c0334363d6}" x1="0" x2="0" y1="-10" y2="30"/>
+                            <line antialias="true" style="line-style:normal;line-weight:normal;filling:none;color:black" uuid="{c36356c7-3bc1-4055-8c27-fb357f80364f}" x1="20" x2="20" y1="-10" y2="30"/>
+                            <line antialias="true" style="line-style:normal;line-weight:normal;filling:none;color:black" uuid="{341f73fb-f0e0-4dd0-bd6e-7bab4c881fd2}" x1="40" x2="40" y1="-10" y2="30"/>
+                            <line antialias="true" style="line-style:normal;line-weight:normal;filling:none;color:black" uuid="{7cbb014e-1ebd-45cd-95d3-47501a3a6588}" x1="60" x2="60" y1="-10" y2="30"/>
+                            <text color="#000000" font="Sans Serif,6,-1,5,50,0,0,0,0,0" rotation="0" text="1" uuid="{2e7b2a40-3314-448b-adfb-ed7f42bcfa3a}" x="2" y="14"/>
+                            <text color="#000000" font="Sans Serif,6,-1,5,50,0,0,0,0,0" rotation="0" text="2" uuid="{23e7a31a-49d2-4fff-be99-06e320cfe4e5}" x="22" y="14"/>
+                            <text color="#000000" font="Sans Serif,6,-1,5,50,0,0,0,0,0" rotation="0" text="3" uuid="{6fa83c24-f72f-47c3-b357-9b3668b523c6}" x="42" y="14"/>
+                            <text color="#000000" font="Sans Serif,6,-1,5,50,0,0,0,0,0" rotation="0" text="4" uuid="{3e85a69d-93bc-4a55-ab9c-df245b4b3c07}" x="62" y="14"/>
+                            <text color="#000000" font="Sans Serif,6,-1,5,50,0,0,0,0,0" rotation="0" text="GX25" uuid="{6786f6ae-cf64-4d7d-b58e-090dbf7b8d5c}" x="72" y="14"/>
+                            <terminal name="1 U panel" orientation="n" type="Generic" uuid="{0964852a-4403-45c9-9878-2f03e6440a39}" x="0" y="-10"/>
+                            <terminal name="2 V panel" orientation="n" type="Generic" uuid="{ff6f290e-157a-4a40-8a6c-bfc11b74a253}" x="20" y="-10"/>
+                            <terminal name="3 W panel" orientation="n" type="Generic" uuid="{b465b3f3-7a1f-4cdc-846d-6edf45037979}" x="40" y="-10"/>
+                            <terminal name="4 PE panel" orientation="n" type="Generic" uuid="{f5406dd1-971c-461f-8760-f0c60636826a}" x="60" y="-10"/>
+                            <terminal name="1 U field" orientation="s" type="Generic" uuid="{73c23c86-7277-4d7e-8442-50dd135698cc}" x="0" y="30"/>
+                            <terminal name="2 V field" orientation="s" type="Generic" uuid="{ede7cc38-79fd-4bb2-95bb-66234eca4a77}" x="20" y="30"/>
+                            <terminal name="3 W field" orientation="s" type="Generic" uuid="{f3d7427d-bc76-4318-ad38-200269507b3c}" x="40" y="30"/>
+                            <terminal name="4 PE field" orientation="s" type="Generic" uuid="{b4ccbe17-5f41-4663-8f75-5789c90a1fb0}" x="60" y="30"/>
+                        </description>
+                    </definition>
+                </element>
+            <element name="psu_42v_500w.elmt">
+                    <definition height="110" hotspot_x="10" hotspot_y="20" link_type="simple" type="element" version="0.100.0" width="100">
+                        <uuid uuid="{b5b0d392-20a5-415f-89ee-15b83e40a786}"/>
+                        <names>
+                            <name lang="en">Power supply AC/DC 42 V 500 W (adjustable)</name>
+                            <name lang="fr">Alimentation AC/DC 42 V 500 W</name>
+                            <name lang="pt">Fonte AC/DC 42 V 500 W</name>
+                        </names>
+                        <informations/>
+                        <description>
+                            <rect antialias="true" height="70" style="line-style:normal;line-weight:normal;filling:none;color:black" uuid="{401f224d-8681-4560-bd98-d68487aaf9f9}" width="80" x="0" y="0"/>
+                            <line antialias="true" style="line-style:normal;line-weight:normal;filling:none;color:black" uuid="{e298d930-89b6-4955-9ffc-ccd4945b1cda}" x1="10" x2="10" y1="0" y2="-10"/>
+                            <line antialias="true" style="line-style:normal;line-weight:normal;filling:none;color:black" uuid="{0b90d2cf-05d3-4b3e-9448-4cb2c1288d27}" x1="30" x2="30" y1="0" y2="-10"/>
+                            <line antialias="true" style="line-style:normal;line-weight:normal;filling:none;color:black" uuid="{beef5d1a-034a-4ce4-a71d-ff9e57c28905}" x1="50" x2="50" y1="0" y2="-10"/>
+                            <line antialias="true" style="line-style:normal;line-weight:normal;filling:none;color:black" uuid="{b74045ea-697e-4da2-939e-439d964178ef}" x1="10" x2="10" y1="70" y2="80"/>
+                            <line antialias="true" style="line-style:normal;line-weight:normal;filling:none;color:black" uuid="{b724d532-aaf5-43cc-ab03-2acf8c1fa55e}" x1="30" x2="30" y1="70" y2="80"/>
+                            <text color="#000000" font="Sans Serif,6,-1,5,50,0,0,0,0,0" rotation="0" text="L" uuid="{74e93b4d-f131-44c0-b0a2-7d9b378deea0}" x="7" y="12"/>
+                            <text color="#000000" font="Sans Serif,6,-1,5,50,0,0,0,0,0" rotation="0" text="N" uuid="{a72468c6-2bf6-4fe5-b848-3ed8702803c8}" x="27" y="12"/>
+                            <text color="#000000" font="Sans Serif,6,-1,5,50,0,0,0,0,0" rotation="0" text="PE" uuid="{4bde7776-2f79-4617-8f46-27c27f82fb67}" x="44" y="12"/>
+                            <text color="#000000" font="Sans Serif,6,-1,5,50,0,0,0,0,0" rotation="0" text="V+" uuid="{d601f144-3c06-4aeb-9a49-020e697c7a4a}" x="4" y="65"/>
+                            <text color="#000000" font="Sans Serif,6,-1,5,50,0,0,0,0,0" rotation="0" text="V-" uuid="{eeab4e80-0bea-4e65-80da-bd9b824eb8bb}" x="25" y="65"/>
+                            <text color="#000000" font="Sans Serif,8,-1,5,50,0,0,0,0,0" rotation="0" text="AC/DC" uuid="{07397298-a2d9-47d5-9b11-cf96bcc2573f}" x="20" y="32"/>
+                            <text color="#000000" font="Sans Serif,7,-1,5,50,0,0,0,0,0" rotation="0" text="42 V 500 W" uuid="{77d37ff4-e1cc-410c-972d-8462d89dd071}" x="12" y="46"/>
+                            <terminal name="L" orientation="n" type="Generic" uuid="{61661072-2c80-4e00-97da-bab16a1f97d1}" x="10" y="-10"/>
+                            <terminal name="N" orientation="n" type="Generic" uuid="{935f6c5f-7a65-4050-9774-c8305876e6a0}" x="30" y="-10"/>
+                            <terminal name="PE" orientation="n" type="Generic" uuid="{498e8728-90c1-4168-831f-1a40443cf866}" x="50" y="-10"/>
+                            <terminal name="V+" orientation="s" type="Generic" uuid="{c0e8fd78-49cd-4a31-9a28-b2bea738ebdc}" x="10" y="80"/>
+                            <terminal name="V-" orientation="s" type="Generic" uuid="{326e9ab4-d3fb-4a3a-9abf-cd9f7526c52b}" x="30" y="80"/>
+                        </description>
+                    </definition>
+                </element>
+                <element name="flow_sensor_pulse.elmt">
+                    <definition height="90" hotspot_x="10" hotspot_y="10" link_type="simple" type="element" version="0.100.0" width="80">
+                        <uuid uuid="{1d553c25-eadf-43aa-82a0-4f7b4065b0d8}"/>
+                        <names>
+                            <name lang="en">Water flow sensor, Hall pulse output (YF-S201 type, 5-24 VDC)</name>
+                            <name lang="fr">Débitmètre eau à impulsions (type YF-S201)</name>
+                        </names>
+                        <informations/>
+                        <description>
+                            <rect antialias="true" height="60" style="line-style:normal;line-weight:normal;filling:none;color:black" uuid="{68c80390-4759-44c2-91e7-bb5f56425180}" width="60" x="0" y="0"/>
+                            <circle antialias="true" diameter="24" style="line-style:normal;line-weight:normal;filling:none;color:black" uuid="{57c0683f-0df0-4814-8d58-6f9f19044d20}" x="18" y="8"/>
+                            <line antialias="true" style="line-style:normal;line-weight:normal;filling:none;color:black" uuid="{99e77518-a551-451d-b973-97c258237c65}" x1="30" x2="30" y1="8" y2="32"/>
+                            <line antialias="true" style="line-style:normal;line-weight:normal;filling:none;color:black" uuid="{5b8cf032-66ac-4afb-94b2-309b133db92e}" x1="18" x2="42" y1="20" y2="20"/>
+                            <text color="#000000" font="Sans Serif,6,-1,5,50,0,0,0,0,0" rotation="0" text="FLOW" uuid="{6286fb10-a103-4034-aa01-70db2102ce95}" x="17" y="44"/>
+                            <line antialias="true" style="line-style:normal;line-weight:normal;filling:none;color:black" uuid="{5685ee57-26d2-4672-b44b-79a5eebf8277}" x1="10" x2="10" y1="60" y2="70"/>
+                            <line antialias="true" style="line-style:normal;line-weight:normal;filling:none;color:black" uuid="{12d24ec3-199e-4639-8862-d4d4834552c6}" x1="30" x2="30" y1="60" y2="70"/>
+                            <line antialias="true" style="line-style:normal;line-weight:normal;filling:none;color:black" uuid="{64c811a0-b1b2-402a-be27-dd0720312213}" x1="50" x2="50" y1="60" y2="70"/>
+                            <text color="#000000" font="Sans Serif,5,-1,5,50,0,0,0,0,0" rotation="0" text="RD" uuid="{68c5cfb3-d40c-4b18-a365-0b620d3b7468}" x="4" y="57"/>
+                            <text color="#000000" font="Sans Serif,5,-1,5,50,0,0,0,0,0" rotation="0" text="YE" uuid="{4b69fc98-61c7-4f75-a902-d939b97a4faf}" x="24" y="57"/>
+                            <text color="#000000" font="Sans Serif,5,-1,5,50,0,0,0,0,0" rotation="0" text="BK" uuid="{efe71c85-5df9-4773-bde2-743f8e2a3ee1}" x="44" y="57"/>
+                            <terminal name="RD +V" orientation="s" type="Generic" uuid="{01ee52de-a83d-49f0-880a-01a77bb57ed5}" x="10" y="70"/>
+                            <terminal name="YE pulse" orientation="s" type="Generic" uuid="{ee356019-20be-4a41-8af5-1c94564a2e76}" x="30" y="70"/>
+                            <terminal name="BK 0V" orientation="s" type="Generic" uuid="{5af36ed9-fb2e-48b1-9a32-9adbb358fafe}" x="50" y="70"/>
+                        </description>
+                    </definition>
+                </element>
+                <element name="level_float_switch.elmt">
+                    <definition height="90" hotspot_x="10" hotspot_y="10" link_type="simple" type="element" version="0.100.0" width="60">
+                        <uuid uuid="{2189e094-3ba8-4796-b380-a435de630add}"/>
+                        <names>
+                            <name lang="en">Water level float switch (reed, 2-wire)</name>
+                            <name lang="fr">Interrupteur à flotteur niveau d'eau</name>
+                        </names>
+                        <informations/>
+                        <description>
+                            <rect antialias="true" height="60" style="line-style:normal;line-weight:normal;filling:none;color:black" uuid="{6c0aa3a2-36a8-4ead-b64d-9116f47a2d90}" width="40" x="0" y="0"/>
+                            <circle antialias="true" diameter="16" style="line-style:normal;line-weight:normal;filling:none;color:black" uuid="{6ed26d71-1a9f-4123-a196-cf61010c2361}" x="12" y="6"/>
+                            <line antialias="true" style="line-style:dashed;line-weight:normal;filling:none;color:black" uuid="{281e92f7-5839-43d5-ab56-d88663b64562}" x1="20" x2="20" y1="22" y2="30"/>
+                            <line antialias="true" style="line-style:normal;line-weight:normal;filling:none;color:black" uuid="{dbc6f5b9-fb3c-42d6-99e3-d01e6994a088}" x1="10" x2="10" y1="60" y2="48"/>
+                            <line antialias="true" style="line-style:normal;line-weight:normal;filling:none;color:black" uuid="{35a942b8-fbf9-4d43-bbe7-e1154caa249f}" x1="30" x2="30" y1="60" y2="48"/>
+                            <line antialias="true" style="line-style:normal;line-weight:normal;filling:none;color:black" uuid="{5aec1f4b-5c43-4e8e-aeec-7694b82d31bd}" x1="10" x2="28" y1="48" y2="36"/>
+                            <text color="#000000" font="Sans Serif,5,-1,5,50,0,0,0,0,0" rotation="0" text="LVL" uuid="{9e37e3c7-8b06-457a-851e-7d8f26befb38}" x="3" y="45"/>
+                            <line antialias="true" style="line-style:normal;line-weight:normal;filling:none;color:black" uuid="{e1fbdd37-b74e-4768-9b9a-79dc5c9ba89b}" x1="10" x2="10" y1="60" y2="70"/>
+                            <line antialias="true" style="line-style:normal;line-weight:normal;filling:none;color:black" uuid="{4d962767-c443-4445-804f-0a02daf96116}" x1="30" x2="30" y1="60" y2="70"/>
+                            <terminal name="1 signal" orientation="s" type="Generic" uuid="{7a8071fc-c6f4-45a5-ac43-1b0cef9b5d8a}" x="10" y="70"/>
+                            <terminal name="2 common" orientation="s" type="Generic" uuid="{e723ec60-b069-4ad9-a830-3be67a7f63f4}" x="30" y="70"/>
+                        </description>
+                    </definition>
+                </element>
+                <element name="ds18b20_probe.elmt">
+                    <definition height="90" hotspot_x="10" hotspot_y="10" link_type="simple" type="element" version="0.100.0" width="80">
+                        <uuid uuid="{0606ad03-4fe8-415a-a994-6cd6119637e7}"/>
+                        <names>
+                            <name lang="en">Temperature probe DS18B20 waterproof (1-Wire, 3.0-5.5 V)</name>
+                            <name lang="fr">Sonde de température DS18B20 (1-Wire)</name>
+                        </names>
+                        <informations/>
+                        <description>
+                            <rect antialias="true" height="60" style="line-style:normal;line-weight:normal;filling:none;color:black" uuid="{ed40cff1-3b33-47c1-8ecc-14a2e5e69c70}" width="60" x="0" y="0"/>
+                            <text color="#000000" font="Sans Serif,6,-1,5,50,0,0,0,0,0" rotation="0" text="DS18B20" uuid="{2a28fb7e-c696-43ab-b9f8-ada4a5c68f75}" x="8" y="22"/>
+                            <text color="#000000" font="Sans Serif,8,-1,5,50,0,0,0,0,0" rotation="0" text="°C" uuid="{b595cdb5-9ac8-46ff-a45a-59de5e17f257}" x="22" y="38"/>
+                            <line antialias="true" style="line-style:normal;line-weight:normal;filling:none;color:black" uuid="{cbc72f3c-7899-4e0c-85e9-c202c50e6926}" x1="10" x2="10" y1="60" y2="70"/>
+                            <line antialias="true" style="line-style:normal;line-weight:normal;filling:none;color:black" uuid="{60a6b300-49fe-44c1-b831-d6c9a67a7cb2}" x1="30" x2="30" y1="60" y2="70"/>
+                            <line antialias="true" style="line-style:normal;line-weight:normal;filling:none;color:black" uuid="{61286039-d238-473c-ae57-0d6139e64680}" x1="50" x2="50" y1="60" y2="70"/>
+                            <text color="#000000" font="Sans Serif,5,-1,5,50,0,0,0,0,0" rotation="0" text="BK" uuid="{1413619e-ac1a-4a9a-aaac-91f952a41f5b}" x="4" y="57"/>
+                            <text color="#000000" font="Sans Serif,5,-1,5,50,0,0,0,0,0" rotation="0" text="YE" uuid="{2738df0e-19d0-4c8e-a545-c9297287607b}" x="24" y="57"/>
+                            <text color="#000000" font="Sans Serif,5,-1,5,50,0,0,0,0,0" rotation="0" text="RD" uuid="{d5b5bea4-071d-4c96-86f0-7129ee88c189}" x="44" y="57"/>
+                            <terminal name="BK GND" orientation="s" type="Generic" uuid="{8528a5db-685c-43c2-98b3-ba4cebd702b1}" x="10" y="70"/>
+                            <terminal name="YE DQ" orientation="s" type="Generic" uuid="{b11461b4-bb83-47e6-b074-2ef2f613ffb3}" x="30" y="70"/>
+                            <terminal name="RD VDD" orientation="s" type="Generic" uuid="{ba16d9d7-fa81-4868-b700-cb2df391466f}" x="50" y="70"/>
+                        </description>
+                    </definition>
+                </element>
+                <element name="pi_gpio_header.elmt">
+                    <definition height="70" hotspot_x="20" hotspot_y="20" link_type="simple" type="element" version="0.100.0" width="200">
+                        <uuid uuid="{8ab0eb0e-49af-4e2e-a9b0-e9b8e1b2ac8e}"/>
+                        <names>
+                            <name lang="en">Raspberry Pi 40-pin GPIO header (pins used: 1 3V3, 7 GPIO4, 9 GND)</name>
+                            <name lang="fr">Connecteur GPIO Raspberry Pi</name>
+                        </names>
+                        <informations/>
+                        <description>
+                            <rect antialias="true" height="40" style="line-style:normal;line-weight:normal;filling:none;color:black" uuid="{a0a438e4-92c8-4822-b5d2-b51c7b8ad7a3}" width="180" x="-10" y="0"/>
+                            <line antialias="true" style="line-style:normal;line-weight:normal;filling:none;color:black" uuid="{01e466c5-d26f-4b65-ac6e-a13dd458a33e}" x1="0" x2="0" y1="0" y2="-10"/>
+                            <line antialias="true" style="line-style:normal;line-weight:normal;filling:none;color:black" uuid="{0f1ada7d-d046-48e7-b743-274da86fb38f}" x1="80" x2="80" y1="0" y2="-10"/>
+                            <line antialias="true" style="line-style:normal;line-weight:normal;filling:none;color:black" uuid="{f7713fcd-740b-490d-88c5-c889146f02e5}" x1="160" x2="160" y1="0" y2="-10"/>
+                            <text color="#000000" font="Sans Serif,6,-1,5,50,0,0,0,0,0" rotation="0" text="9 GND" uuid="{b98afd36-9e8e-47b2-89c7-6a12e0419c7c}" x="-6" y="12"/>
+                            <text color="#000000" font="Sans Serif,6,-1,5,50,0,0,0,0,0" rotation="0" text="7 GPIO4 1-Wire" uuid="{c444ce42-c4db-4b68-9dcc-7eee409de8fc}" x="58" y="12"/>
+                            <text color="#000000" font="Sans Serif,6,-1,5,50,0,0,0,0,0" rotation="0" text="1 3V3" uuid="{667dbeb9-8dc7-4b0a-83ac-cb07d38e157d}" x="140" y="12"/>
+                            <text color="#000000" font="Sans Serif,7,-1,5,50,0,0,0,0,0" rotation="0" text="RASPBERRY PI  GPIO HEADER" uuid="{8716af51-9713-4d4f-a701-631cc6cf10aa}" x="10" y="32"/>
+                            <terminal name="pin 9 GND" orientation="n" type="Generic" uuid="{05ce1e4c-6db2-49bb-8f05-dfb8b5d05a49}" x="0" y="-10"/>
+                            <terminal name="pin 7 GPIO4" orientation="n" type="Generic" uuid="{f9aa9935-d2f4-4dff-ba75-8fb7cc57f36c}" x="80" y="-10"/>
+                            <terminal name="pin 1 3V3" orientation="n" type="Generic" uuid="{716eca4e-e2b1-47ec-92e4-8cd5e38d9218}" x="160" y="-10"/>
                         </description>
                     </definition>
                 </element>

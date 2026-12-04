@@ -1,0 +1,23 @@
+<?xml version='1.0' encoding='utf-8'?>
+<definition version="0.100.0" type="element" link_type="simple" width="80" height="90" hotspot_x="10" hotspot_y="10">
+    <uuid uuid="{0606ad03-4fe8-415a-a994-6cd6119637e7}" />
+    <names>
+        <name lang="en">Temperature probe DS18B20 waterproof (1-Wire, 3.0-5.5 V)</name>
+        <name lang="fr">Sonde de température DS18B20 (1-Wire)</name>
+    </names>
+    <informations />
+    <description>
+        <rect uuid="{ed40cff1-3b33-47c1-8ecc-14a2e5e69c70}" x="0" y="0" width="60" height="60" antialias="true" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <text uuid="{2a28fb7e-c696-43ab-b9f8-ada4a5c68f75}" x="8" y="22" text="DS18B20" rotation="0" font="Sans Serif,6,-1,5,50,0,0,0,0,0" color="#000000" />
+        <text uuid="{b595cdb5-9ac8-46ff-a45a-59de5e17f257}" x="22" y="38" text="°C" rotation="0" font="Sans Serif,8,-1,5,50,0,0,0,0,0" color="#000000" />
+        <line uuid="{cbc72f3c-7899-4e0c-85e9-c202c50e6926}" x1="10" y1="60" x2="10" y2="70" antialias="true" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <line uuid="{60a6b300-49fe-44c1-b831-d6c9a67a7cb2}" x1="30" y1="60" x2="30" y2="70" antialias="true" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <line uuid="{61286039-d238-473c-ae57-0d6139e64680}" x1="50" y1="60" x2="50" y2="70" antialias="true" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <text uuid="{1413619e-ac1a-4a9a-aaac-91f952a41f5b}" x="4" y="57" text="BK" rotation="0" font="Sans Serif,5,-1,5,50,0,0,0,0,0" color="#000000" />
+        <text uuid="{2738df0e-19d0-4c8e-a545-c9297287607b}" x="24" y="57" text="YE" rotation="0" font="Sans Serif,5,-1,5,50,0,0,0,0,0" color="#000000" />
+        <text uuid="{d5b5bea4-071d-4c96-86f0-7129ee88c189}" x="44" y="57" text="RD" rotation="0" font="Sans Serif,5,-1,5,50,0,0,0,0,0" color="#000000" />
+        <terminal x="10" y="70" orientation="s" type="Generic" uuid="{8528a5db-685c-43c2-98b3-ba4cebd702b1}" name="BK GND" />
+        <terminal x="30" y="70" orientation="s" type="Generic" uuid="{b11461b4-bb83-47e6-b074-2ef2f613ffb3}" name="YE DQ" />
+        <terminal x="50" y="70" orientation="s" type="Generic" uuid="{ba16d9d7-fa81-4868-b700-cb2df391466f}" name="RD VDD" />
+    </description>
+</definition>

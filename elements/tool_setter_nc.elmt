@@ -1,0 +1,26 @@
+<?xml version='1.0' encoding='utf-8'?>
+<definition version="0.100.0" type="element" link_type="simple" width="80" height="90" hotspot_x="10" hotspot_y="10">
+    <uuid uuid="{1f954505-8715-49cb-aeb8-cdada3fe362d}" />
+    <names>
+        <name lang="en">Z tool setter Hoite (touch contact NC, 2 wires)</name>
+        <name lang="fr">Palpeur d'outil Z Hoite (contact NF, 2 fils)</name>
+        <name lang="pt">Tool setter Z Hoite (contato NF, 2 fios)</name>
+    </names>
+    <informations />
+    <description>
+        <rect uuid="{0b1c000a-8bb8-4c8c-9e22-7e89bd654b2b}" x="0" y="0" width="60" height="60" antialias="true" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <line uuid="{5ba34ade-4806-4865-83fc-be9c63dd7838}" x1="10" y1="60" x2="10" y2="70" antialias="true" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <line uuid="{bdc25cd1-835b-4c66-9743-1985161d6873}" x1="30" y1="60" x2="30" y2="70" antialias="true" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <rect uuid="{d21484eb-2d05-4fd8-831d-1e9e86e6b2ac}" x="15" y="6" width="30" height="6" antialias="true" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <line uuid="{4f252197-fa03-4a95-b4bb-5697ec2705eb}" x1="30" y1="12" x2="30" y2="18" antialias="true" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <line uuid="{b47046ec-2140-4046-a193-68f2e32ecf09}" x1="22" y1="22" x2="38" y2="30" antialias="true" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <line uuid="{e02fc991-07a3-4013-9397-360c00db88af}" x1="38" y1="22" x2="38" y2="30" antialias="true" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <line uuid="{af71c2d5-7958-4746-b6f7-07e14f3cb96b}" x1="22" y1="22" x2="22" y2="18" antialias="true" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <text uuid="{0d008dc4-c097-4fd1-a92c-0e78725e05ec}" x="4" y="44" text="TOOL SET" rotation="0" font="Sans Serif,6,-1,5,50,0,0,0,0,0" color="#000000" />
+        <text uuid="{77e499d8-2455-40bf-bfbb-4a395868272a}" x="22" y="52" text="NC" rotation="0" font="Sans Serif,6,-1,5,50,0,0,0,0,0" color="#000000" />
+        <text uuid="{e6aa39c2-f7ad-48d7-a600-cf4cc51ddda1}" x="8" y="58" text="1" rotation="0" font="Sans Serif,5,-1,5,50,0,0,0,0,0" color="#000000" />
+        <text uuid="{ff437702-fa1a-4b1b-9cca-7281c25f9b8f}" x="32" y="58" text="2" rotation="0" font="Sans Serif,5,-1,5,50,0,0,0,0,0" color="#000000" />
+        <terminal x="10" y="70" orientation="s" type="Generic" uuid="{192f81ea-b0c1-462e-a131-921fbd956573}" name="1" />
+        <terminal x="30" y="70" orientation="s" type="Generic" uuid="{5c302c63-f51e-40b4-8a9f-536dd289bbea}" name="2" />
+    </description>
+</definition>

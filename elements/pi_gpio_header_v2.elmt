@@ -1,0 +1,55 @@
+<?xml version='1.0' encoding='utf-8'?>
+<definition version="0.100.0" type="element" link_type="simple" width="270" height="230" hotspot_x="10" hotspot_y="20">
+    <uuid uuid="{7f269cb1-18b1-4726-92b2-cc72e149ad2f}" />
+    <names>
+        <name lang="en">Raspberry Pi GPIO header (relays, coolant sensors, AUX, 1-Wire)</name>
+        <name lang="fr">Connecteur GPIO Raspberry Pi (relais, capteurs, AUX, 1-Wire)</name>
+        <name lang="pt">Conector GPIO Raspberry Pi (relés, sensores, AUX, 1-Wire)</name>
+    </names>
+    <informations />
+    <description>
+        <rect uuid="{5ab437cc-e5c0-4e82-8411-1e673194e038}" x="0" y="0" width="240" height="200" antialias="true" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <line uuid="{d0a022ca-c492-4bff-86d2-aa2a5864d440}" x1="10" y1="0" x2="10" y2="-10" antialias="true" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <text uuid="{6831d521-f043-4387-aacb-320f40857e05}" x="13" y="90" text="1:3V3" rotation="270" font="Sans Serif,6,-1,5,50,0,0,0,0,0" color="#000000" />
+        <line uuid="{a60c8d81-94cb-4834-8b47-70f01985bd63}" x1="30" y1="0" x2="30" y2="-10" antialias="true" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <text uuid="{9826a1e3-a161-40d5-915c-313fd51332d1}" x="33" y="90" text="2:5V" rotation="270" font="Sans Serif,6,-1,5,50,0,0,0,0,0" color="#000000" />
+        <line uuid="{8d2155b8-95cc-41f6-87dd-fb476f12f559}" x1="50" y1="0" x2="50" y2="-10" antialias="true" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <text uuid="{505ffa47-e087-4527-8737-d679fb7331ca}" x="53" y="90" text="6:GND" rotation="270" font="Sans Serif,6,-1,5,50,0,0,0,0,0" color="#000000" />
+        <line uuid="{de680f88-0137-4c08-9b80-266efe49f9ab}" x1="70" y1="0" x2="70" y2="-10" antialias="true" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <text uuid="{9bb440e7-766a-4d37-a295-4408a0e39ee6}" x="73" y="90" text="7:GPIO4" rotation="270" font="Sans Serif,6,-1,5,50,0,0,0,0,0" color="#000000" />
+        <line uuid="{858e14af-b1f1-4e07-8f19-1be49c9428a4}" x1="90" y1="0" x2="90" y2="-10" antialias="true" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <text uuid="{f4ff41f3-dcc3-4527-b900-875bf276a08e}" x="93" y="90" text="29:GPIO5" rotation="270" font="Sans Serif,6,-1,5,50,0,0,0,0,0" color="#000000" />
+        <line uuid="{37826dbd-36d7-427f-bb76-9e8e6fc66c07}" x1="110" y1="0" x2="110" y2="-10" antialias="true" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <text uuid="{176cb746-ee43-4624-b090-5b0b51f1d903}" x="113" y="90" text="31:GPIO6" rotation="270" font="Sans Serif,6,-1,5,50,0,0,0,0,0" color="#000000" />
+        <line uuid="{b8c81d94-6e93-4224-9308-6f586e5375ab}" x1="130" y1="0" x2="130" y2="-10" antialias="true" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <text uuid="{f756dfad-6173-4204-9e04-1a154db1e333}" x="133" y="90" text="33:GPIO13" rotation="270" font="Sans Serif,6,-1,5,50,0,0,0,0,0" color="#000000" />
+        <line uuid="{fa020542-d4c3-42fe-992d-1e274f88feef}" x1="150" y1="0" x2="150" y2="-10" antialias="true" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <text uuid="{d88a431a-d857-41d5-ab10-7388f4e5231b}" x="153" y="90" text="39:GND" rotation="270" font="Sans Serif,6,-1,5,50,0,0,0,0,0" color="#000000" />
+        <line uuid="{e4d35ac9-b83c-49d1-ab4c-398025515a8f}" x1="240" y1="20" x2="250" y2="20" antialias="true" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <text uuid="{150a7379-49a1-4c30-8c4f-b0ea441afa6e}" x="180" y="23" text="11:GPIO17" rotation="0" font="Sans Serif,6,-1,5,50,0,0,0,0,0" color="#000000" />
+        <line uuid="{7981579f-e832-483c-a95f-6786b6f9c689}" x1="240" y1="60" x2="250" y2="60" antialias="true" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <text uuid="{12db4a81-77b6-4e9b-abad-4e6d358c96b5}" x="180" y="63" text="13:GPIO27" rotation="0" font="Sans Serif,6,-1,5,50,0,0,0,0,0" color="#000000" />
+        <line uuid="{48ff9371-23bb-4e05-b6af-a46af5a52396}" x1="240" y1="100" x2="250" y2="100" antialias="true" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <text uuid="{3335fff9-7210-4e7b-b868-e872507a5408}" x="180" y="103" text="15:GPIO22" rotation="0" font="Sans Serif,6,-1,5,50,0,0,0,0,0" color="#000000" />
+        <line uuid="{143d1fda-2896-4d9f-91dc-24ce5e43c0b1}" x1="240" y1="140" x2="250" y2="140" antialias="true" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <text uuid="{6cd1fe4f-07a6-4089-ac67-73467632d7fb}" x="180" y="143" text="16:GPIO23" rotation="0" font="Sans Serif,6,-1,5,50,0,0,0,0,0" color="#000000" />
+        <line uuid="{254583a4-296b-4744-9b56-047755a243ea}" x1="240" y1="180" x2="250" y2="180" antialias="true" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <text uuid="{af67f3cb-f374-477f-ace3-e100cbd860d4}" x="180" y="183" text="14:GND" rotation="0" font="Sans Serif,6,-1,5,50,0,0,0,0,0" color="#000000" />
+        <text uuid="{7da80ef5-1cfd-460b-b784-d6ac6a8f24cc}" x="8" y="150" text="RASPBERRY PI" rotation="0" font="Sans Serif,7,-1,5,50,0,0,0,0,0" color="#000000" />
+        <text uuid="{f06f38c6-b9ab-467f-a605-7032586dcfed}" x="8" y="162" text="GPIO HEADER" rotation="0" font="Sans Serif,7,-1,5,50,0,0,0,0,0" color="#000000" />
+        <text uuid="{bde78b8a-b360-4ad1-9c27-862b3fec4389}" x="8" y="174" text="(3.3 V logic)" rotation="0" font="Sans Serif,6,-1,5,50,0,0,0,0,0" color="#000000" />
+        <terminal x="10" y="-10" orientation="n" type="Generic" uuid="{e68a3e21-3eea-4c18-9d61-9c13f3038403}" name="pin 1 3V3" />
+        <terminal x="30" y="-10" orientation="n" type="Generic" uuid="{20c99f69-492b-4212-b264-35e18d1b5a57}" name="pin 2 5V" />
+        <terminal x="50" y="-10" orientation="n" type="Generic" uuid="{85c6d744-443b-4761-b392-17e7e9166cd3}" name="pin 6 GND" />
+        <terminal x="70" y="-10" orientation="n" type="Generic" uuid="{cc08b9dd-0eae-4da7-8edc-2534ceacc9eb}" name="pin 7 GPIO4" />
+        <terminal x="90" y="-10" orientation="n" type="Generic" uuid="{55d0d222-0081-47d9-a408-e7f175012358}" name="pin 29 GPIO5" />
+        <terminal x="110" y="-10" orientation="n" type="Generic" uuid="{531062ab-9fdb-462e-a569-e6d8fcd2e9b4}" name="pin 31 GPIO6" />
+        <terminal x="130" y="-10" orientation="n" type="Generic" uuid="{1ebd2e4f-bfc3-4e07-8f27-f4fd41d85f9f}" name="pin 33 GPIO13" />
+        <terminal x="150" y="-10" orientation="n" type="Generic" uuid="{36fbfce6-b0b7-45d1-b0c8-1fdbcebd5cd9}" name="pin 39 GND" />
+        <terminal x="250" y="20" orientation="e" type="Generic" uuid="{602b46f9-c493-48a8-9d18-5f3b4dcab9da}" name="pin 11 GPIO17" />
+        <terminal x="250" y="60" orientation="e" type="Generic" uuid="{86ebe02c-88fd-4613-b67a-69732af5d211}" name="pin 13 GPIO27" />
+        <terminal x="250" y="100" orientation="e" type="Generic" uuid="{cbbf0b30-ee3f-44e9-8678-00415136a13b}" name="pin 15 GPIO22" />
+        <terminal x="250" y="140" orientation="e" type="Generic" uuid="{4704d3ef-e06c-4cdf-8cb2-b121e536685c}" name="pin 16 GPIO23" />
+        <terminal x="250" y="180" orientation="e" type="Generic" uuid="{0fb86fb4-5e4c-44dd-9716-e353356f3d34}" name="pin 14 GND" />
+    </description>
+</definition>

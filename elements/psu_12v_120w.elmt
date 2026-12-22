@@ -1,0 +1,30 @@
+<?xml version='1.0' encoding='utf-8'?>
+<definition version="0.100.0" type="element" link_type="simple" width="100" height="110" hotspot_x="10" hotspot_y="20">
+    <uuid uuid="{b4b2ad28-cf5e-43f0-8784-59612b991734}" />
+    <names>
+        <name lang="en">Power supply AC/DC 12 V 10 A 120 W</name>
+        <name lang="fr">Alimentation AC/DC 12 V 10 A 120 W</name>
+        <name lang="pt">Fonte AC/DC 12 V 10 A 120 W</name>
+    </names>
+    <informations />
+    <description>
+        <rect uuid="{a15e2d8a-4fd1-4cfe-b7af-0f1dea64e1f2}" x="0" y="0" width="80" height="70" antialias="true" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <line uuid="{2ae484a3-74fc-446c-9a02-f57f2ceba11f}" x1="10" y1="0" x2="10" y2="-10" antialias="true" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <line uuid="{dd770078-df6c-4655-b37d-9101fb77d2c0}" x1="30" y1="0" x2="30" y2="-10" antialias="true" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <line uuid="{6473343e-a6f2-4207-9c8f-9d49ac58a547}" x1="50" y1="0" x2="50" y2="-10" antialias="true" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <line uuid="{9508388b-9109-4da9-afb8-f35852f5666d}" x1="10" y1="70" x2="10" y2="80" antialias="true" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <line uuid="{ed4d057c-3ddb-4ee9-a8cf-1ef87abfda59}" x1="30" y1="70" x2="30" y2="80" antialias="true" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <text uuid="{0e565059-5aa9-4428-b96e-d1f49201de8e}" x="7" y="12" text="L" rotation="0" font="Sans Serif,6,-1,5,50,0,0,0,0,0" color="#000000" />
+        <text uuid="{e1cc5d4d-4c7b-445c-9566-7a1ca31c137c}" x="27" y="12" text="N" rotation="0" font="Sans Serif,6,-1,5,50,0,0,0,0,0" color="#000000" />
+        <text uuid="{61ee6b43-a91e-47bc-8948-71543cdd60b9}" x="44" y="12" text="PE" rotation="0" font="Sans Serif,6,-1,5,50,0,0,0,0,0" color="#000000" />
+        <text uuid="{790d0f75-62cb-4ed6-84b0-e6d486e80b01}" x="4" y="65" text="V+" rotation="0" font="Sans Serif,6,-1,5,50,0,0,0,0,0" color="#000000" />
+        <text uuid="{2824cb3a-9227-4931-976f-5525706c9000}" x="25" y="65" text="V-" rotation="0" font="Sans Serif,6,-1,5,50,0,0,0,0,0" color="#000000" />
+        <text uuid="{a7bc8856-d95e-4a8c-9370-8dd2e593cd77}" x="20" y="32" text="AC/DC" rotation="0" font="Sans Serif,8,-1,5,50,0,0,0,0,0" color="#000000" />
+        <text uuid="{a2c3de48-bc1d-425f-b0ef-ca720e0afce9}" x="4" y="46" text="12 V 10 A 120 W" rotation="0" font="Sans Serif,6,-1,5,50,0,0,0,0,0" color="#000000" />
+        <terminal x="10" y="-10" orientation="n" type="Generic" uuid="{39c7b0c9-057c-415d-bd6a-581f0a0b831e}" name="L" />
+        <terminal x="30" y="-10" orientation="n" type="Generic" uuid="{42b9cce4-7eae-4ae2-aa43-e7e0f0a277b5}" name="N" />
+        <terminal x="50" y="-10" orientation="n" type="Generic" uuid="{f1eafb76-2990-49c6-8c06-b9491d06604e}" name="PE" />
+        <terminal x="10" y="80" orientation="s" type="Generic" uuid="{a9491c72-7b8d-4579-8905-44c2cf725bbe}" name="V+" />
+        <terminal x="30" y="80" orientation="s" type="Generic" uuid="{aa53a2c6-c8b6-4c4c-b167-7cf1d310f716}" name="V-" />
+    </description>
+</definition>

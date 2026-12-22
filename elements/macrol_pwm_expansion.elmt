@@ -1,0 +1,24 @@
+<?xml version='1.0' encoding='utf-8'?>
+<definition version="0.100.0" type="element" link_type="simple" width="130" height="90" hotspot_x="20" hotspot_y="10">
+    <uuid uuid="{48e16ce7-9467-4f6a-b9f5-b48cdd86ebb2}" />
+    <names>
+        <name lang="en">Macrol SDETH PWM expansion (PWM to 0-10 V spindle speed)</name>
+        <name lang="fr">Extension PWM Macrol SDETH (PWM vers 0-10 V vitesse broche)</name>
+        <name lang="pt">Expansão PWM Macrol SDETH (PWM para 0-10 V rotação spindle)</name>
+    </names>
+    <informations />
+    <description>
+        <rect uuid="{432c51ae-b9f6-4528-9be6-ae51b9de0d2f}" x="0" y="0" width="100" height="60" antialias="true" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <line uuid="{3572c20b-d065-4f18-b6e2-7b8cf2678423}" x1="0" y1="20" x2="-10" y2="20" antialias="true" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <line uuid="{c3d65754-a74b-4a59-b67b-f18c97567ebe}" x1="30" y1="60" x2="30" y2="70" antialias="true" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <line uuid="{00e50047-b997-4150-a239-6ed7a248834d}" x1="50" y1="60" x2="50" y2="70" antialias="true" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <text uuid="{235989a7-6387-410b-bc6d-0f71256e49e2}" x="4" y="23" text="IDC16" rotation="0" font="Sans Serif,6,-1,5,50,0,0,0,0,0" color="#000000" />
+        <text uuid="{9fd8064b-5250-487e-9333-85b7e980799c}" x="22" y="56" text="0-10V" rotation="0" font="Sans Serif,5,-1,5,50,0,0,0,0,0" color="#000000" />
+        <text uuid="{9f827064-2c3e-4d49-936a-d7c943444324}" x="45" y="56" text="GND" rotation="0" font="Sans Serif,5,-1,5,50,0,0,0,0,0" color="#000000" />
+        <text uuid="{f5b5670c-53ac-4e30-b687-58a5f6639f60}" x="40" y="14" text="PWM EXP" rotation="0" font="Sans Serif,7,-1,5,50,0,0,0,0,0" color="#000000" />
+        <text uuid="{4a84d7fb-b422-4dc5-89da-955b172d7c65}" x="40" y="28" text="PWM &gt; 0-10 V" rotation="0" font="Sans Serif,6,-1,5,50,0,0,0,0,0" color="#000000" />
+        <terminal x="-10" y="20" orientation="w" type="Generic" uuid="{d00a7ee3-b1c3-460b-bd9d-d9747595d039}" name="IDC16" />
+        <terminal x="30" y="70" orientation="s" type="Generic" uuid="{fddeeea0-14d7-4183-a54c-4ec25fe4aa70}" name="0-10V" />
+        <terminal x="50" y="70" orientation="s" type="Generic" uuid="{7091a6ba-5034-4616-8ec9-e524f54d3bc7}" name="GND" />
+    </description>
+</definition>

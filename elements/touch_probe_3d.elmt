@@ -1,0 +1,26 @@
+<?xml version='1.0' encoding='utf-8'?>
+<definition version="0.100.0" type="element" link_type="simple" width="80" height="90" hotspot_x="10" hotspot_y="10">
+    <uuid uuid="{05b8a5be-561e-4ad0-8b83-53d41daa8843}" />
+    <names>
+        <name lang="en">3D touch probe RATTMMOTOR TP05C (5-24 V, NPN NO)</name>
+        <name lang="fr">Palpeur 3D RATTMMOTOR TP05C (5-24 V, NPN NO)</name>
+        <name lang="pt">Apalpador 3D RATTMMOTOR TP05C (5-24 V, NPN NA)</name>
+    </names>
+    <informations />
+    <description>
+        <rect uuid="{ea0d0308-836a-43a5-8e9b-7f86ca4b4cb2}" x="0" y="0" width="60" height="60" antialias="true" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <line uuid="{020b8cb5-df4b-4ac7-b010-6ed7d9ae9ae0}" x1="10" y1="60" x2="10" y2="70" antialias="true" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <line uuid="{cee5aa99-3d1c-4f04-b4d7-a9a3f4885b6b}" x1="30" y1="60" x2="30" y2="70" antialias="true" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <line uuid="{d2fe24d3-b96b-4dc7-9826-b823665ead2a}" x1="50" y1="60" x2="50" y2="70" antialias="true" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <line uuid="{3c246539-c6d7-4c6b-8acf-170b37ecb40c}" x1="30" y1="6" x2="30" y2="26" antialias="true" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <circle uuid="{8659b700-465c-4cff-8319-725b6ef447f6}" x="26" y="26" diameter="8" antialias="true" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <text uuid="{4c8319e9-3891-451a-ac11-162a61c65c9f}" x="38" y="18" text="3D" rotation="0" font="Sans Serif,7,-1,5,50,0,0,0,0,0" color="#000000" />
+        <text uuid="{a4a65c6f-dd7b-432c-bd2b-0fe9499ee149}" x="6" y="44" text="NPN NO" rotation="0" font="Sans Serif,6,-1,5,50,0,0,0,0,0" color="#000000" />
+        <text uuid="{64e46a6c-5b1f-45fe-8db5-ac412d2bf969}" x="3" y="56" text="VCC" rotation="0" font="Sans Serif,5,-1,5,50,0,0,0,0,0" color="#000000" />
+        <text uuid="{ff21f594-c940-4fec-86f4-1efac75a7c4b}" x="26" y="56" text="IO" rotation="0" font="Sans Serif,5,-1,5,50,0,0,0,0,0" color="#000000" />
+        <text uuid="{e16c5101-311b-4b64-ab1e-fd45cda6bbe7}" x="42" y="56" text="GND" rotation="0" font="Sans Serif,5,-1,5,50,0,0,0,0,0" color="#000000" />
+        <terminal x="10" y="70" orientation="s" type="Generic" uuid="{00045e3d-edec-4e1b-a8de-08372368bc24}" name="VCC" />
+        <terminal x="30" y="70" orientation="s" type="Generic" uuid="{b8f9acf1-23ce-48e7-a343-217a02f0d881}" name="IO" />
+        <terminal x="50" y="70" orientation="s" type="Generic" uuid="{48fb573b-a132-4d37-b646-dd55c2e549d3}" name="GND" />
+    </description>
+</definition>

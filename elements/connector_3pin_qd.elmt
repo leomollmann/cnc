@@ -1,0 +1,28 @@
+<?xml version='1.0' encoding='utf-8'?>
+<definition version="0.100.0" type="element" link_type="simple" width="80" height="60" hotspot_x="20" hotspot_y="20">
+    <uuid uuid="{7d9f58e1-0add-48e8-9fb6-3fda42907d69}" />
+    <names>
+        <name lang="en">3-pin quick-disconnect connector (3D probe)</name>
+        <name lang="fr">Connecteur rapide 3 broches (palpeur 3D)</name>
+        <name lang="pt">Conector engate rápido 3 pinos (apalpador 3D)</name>
+    </names>
+    <informations />
+    <description>
+        <rect uuid="{8b7820c8-2f88-45f3-9c21-6c89b0a7e88b}" x="-10" y="0" width="60" height="20" antialias="true" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <line uuid="{45f5d9f2-d4c5-4f74-a503-77503156b3e6}" x1="0" y1="0" x2="0" y2="-10" antialias="true" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <line uuid="{b953b524-d14c-479a-a622-5e999e092899}" x1="20" y1="0" x2="20" y2="-10" antialias="true" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <line uuid="{5d5b104d-ee7b-4abb-b2cf-3e60eb5992c3}" x1="40" y1="0" x2="40" y2="-10" antialias="true" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <line uuid="{c48645ff-af9d-4c34-a635-a483ecd95c43}" x1="0" y1="20" x2="0" y2="30" antialias="true" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <line uuid="{c62a6f88-428a-4ca3-aeb6-4cbcc74dc651}" x1="20" y1="20" x2="20" y2="30" antialias="true" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <line uuid="{dd3f4ebc-4122-4c77-8ee3-17e1bb90c9f5}" x1="40" y1="20" x2="40" y2="30" antialias="true" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <text uuid="{99208bcd-36e4-4f4d-9910-6aca41e22c66}" x="2" y="13" text="1" rotation="0" font="Sans Serif,6,-1,5,50,0,0,0,0,0" color="#000000" />
+        <text uuid="{6883cdc5-0b55-418d-9948-aeda36d1bb7f}" x="22" y="13" text="2" rotation="0" font="Sans Serif,6,-1,5,50,0,0,0,0,0" color="#000000" />
+        <text uuid="{94849284-73ec-432b-b00e-e34e5285942f}" x="42" y="13" text="3" rotation="0" font="Sans Serif,6,-1,5,50,0,0,0,0,0" color="#000000" />
+        <terminal x="0" y="-10" orientation="n" type="Generic" uuid="{50203e0f-71dc-4805-9d40-a96cc6c237bb}" name="1 probe" />
+        <terminal x="20" y="-10" orientation="n" type="Generic" uuid="{2b2f7eb2-f3dd-40b9-b29d-4b75f080ffc2}" name="2 probe" />
+        <terminal x="40" y="-10" orientation="n" type="Generic" uuid="{21227177-50e8-443b-8a0b-1eda98d60617}" name="3 probe" />
+        <terminal x="0" y="30" orientation="s" type="Generic" uuid="{ee1765b9-cf41-4d8a-b9d2-aeeeeca3058c}" name="1 cable" />
+        <terminal x="20" y="30" orientation="s" type="Generic" uuid="{5e4823bc-121f-49df-a4f5-8a0df7f0a27e}" name="2 cable" />
+        <terminal x="40" y="30" orientation="s" type="Generic" uuid="{7b3809a1-7dec-4690-82e8-cc915165fa1a}" name="3 cable" />
+    </description>
+</definition>

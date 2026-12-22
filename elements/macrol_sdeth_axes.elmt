@@ -1,0 +1,66 @@
+<?xml version='1.0' encoding='utf-8'?>
+<definition version="0.100.0" type="element" link_type="simple" width="160" height="490" hotspot_x="20" hotspot_y="10">
+    <uuid uuid="{b59ee098-379b-4814-a541-4f058a1f3f53}" />
+    <names>
+        <name lang="en">Macrol SDETH step/dir outputs (X, A, Y, Z, differential)</name>
+        <name lang="fr">Macrol SDETH sorties pas/dir (X, A, Y, Z, différentiel)</name>
+        <name lang="pt">Macrol SDETH saídas passo/direção (X, A, Y, Z, diferencial)</name>
+    </names>
+    <informations />
+    <description>
+        <rect uuid="{6ff0b579-04f8-461d-baff-6f1d469b28d3}" x="0" y="0" width="130" height="470" antialias="true" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <text uuid="{e00798f1-4006-4d92-a7a2-4e017e936ed2}" x="70" y="43" text="X  (X1)" rotation="0" font="Sans Serif,7,-1,5,50,0,0,0,0,0" color="#000000" />
+        <line uuid="{8e88633f-1698-4107-a671-7cf7f841e83f}" x1="0" y1="10" x2="-10" y2="10" antialias="true" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <text uuid="{9e524d90-92f9-4599-b830-820edd19dce2}" x="4" y="13" text="X STEP-" rotation="0" font="Sans Serif,6,-1,5,50,0,0,0,0,0" color="#000000" />
+        <line uuid="{8429721a-a16c-4626-b1b2-1be00b2e4ed3}" x1="0" y1="30" x2="-10" y2="30" antialias="true" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <text uuid="{f0750c30-f229-4704-a937-b1d4e6bd0ec7}" x="4" y="33" text="X STEP+" rotation="0" font="Sans Serif,6,-1,5,50,0,0,0,0,0" color="#000000" />
+        <line uuid="{f4040f22-e3e0-4b14-8f0a-29e893656bb7}" x1="0" y1="50" x2="-10" y2="50" antialias="true" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <text uuid="{ad1a1e1e-1b5c-4a92-9af8-3bf9e1c6a750}" x="4" y="53" text="X DIR-" rotation="0" font="Sans Serif,6,-1,5,50,0,0,0,0,0" color="#000000" />
+        <line uuid="{0a7c9103-952d-45ce-83f9-24fc84dff0d3}" x1="0" y1="70" x2="-10" y2="70" antialias="true" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <text uuid="{727da4d8-033e-4ba8-b145-ac964a4841dc}" x="4" y="73" text="X DIR+" rotation="0" font="Sans Serif,6,-1,5,50,0,0,0,0,0" color="#000000" />
+        <text uuid="{07e67475-e914-4615-a23b-5065cd434b48}" x="70" y="163" text="A  (X2 slave)" rotation="0" font="Sans Serif,7,-1,5,50,0,0,0,0,0" color="#000000" />
+        <line uuid="{4a180328-fd47-4395-81dc-c6b5baf60991}" x1="0" y1="130" x2="-10" y2="130" antialias="true" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <text uuid="{c24fa3a0-8bc5-4905-b3df-0680c80c64c3}" x="4" y="133" text="A STEP-" rotation="0" font="Sans Serif,6,-1,5,50,0,0,0,0,0" color="#000000" />
+        <line uuid="{63588969-e4df-4046-94f5-9472b953a7db}" x1="0" y1="150" x2="-10" y2="150" antialias="true" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <text uuid="{303c8117-b57a-401f-a156-6429cf57c933}" x="4" y="153" text="A STEP+" rotation="0" font="Sans Serif,6,-1,5,50,0,0,0,0,0" color="#000000" />
+        <line uuid="{5f840d2b-84b5-4f2c-a757-7ecba51a021a}" x1="0" y1="170" x2="-10" y2="170" antialias="true" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <text uuid="{9b64e537-c865-477f-ba94-6d3a7157e4f9}" x="4" y="173" text="A DIR-" rotation="0" font="Sans Serif,6,-1,5,50,0,0,0,0,0" color="#000000" />
+        <line uuid="{f0e4a1e7-29d0-417c-a047-4ab4815e080e}" x1="0" y1="190" x2="-10" y2="190" antialias="true" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <text uuid="{dd693f84-71ac-4e94-90cf-5815a8ae9d8b}" x="4" y="193" text="A DIR+" rotation="0" font="Sans Serif,6,-1,5,50,0,0,0,0,0" color="#000000" />
+        <text uuid="{3579a4a0-b8ec-41ef-85bb-6a56444389d6}" x="70" y="283" text="Y  (Y)" rotation="0" font="Sans Serif,7,-1,5,50,0,0,0,0,0" color="#000000" />
+        <line uuid="{1e8565fe-21c3-4bb6-a667-1280706ac088}" x1="0" y1="250" x2="-10" y2="250" antialias="true" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <text uuid="{fabce6a9-4233-4a1b-8b2b-a3e4d314f18d}" x="4" y="253" text="Y STEP-" rotation="0" font="Sans Serif,6,-1,5,50,0,0,0,0,0" color="#000000" />
+        <line uuid="{357d90ca-edd8-4f5f-9e98-86a870fa75db}" x1="0" y1="270" x2="-10" y2="270" antialias="true" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <text uuid="{4cd5f76e-876a-4e71-a359-36a2a2673796}" x="4" y="273" text="Y STEP+" rotation="0" font="Sans Serif,6,-1,5,50,0,0,0,0,0" color="#000000" />
+        <line uuid="{6d5eca78-dd1f-44f3-ac6e-4c3776265ded}" x1="0" y1="290" x2="-10" y2="290" antialias="true" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <text uuid="{cb3d86d5-3869-4f6b-9d26-5de0c3d25e53}" x="4" y="293" text="Y DIR-" rotation="0" font="Sans Serif,6,-1,5,50,0,0,0,0,0" color="#000000" />
+        <line uuid="{8dde3098-a7f5-4512-b598-f0f4c6ebdf49}" x1="0" y1="310" x2="-10" y2="310" antialias="true" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <text uuid="{aa5de0c4-aa5b-4635-831b-489cf7ddb852}" x="4" y="313" text="Y DIR+" rotation="0" font="Sans Serif,6,-1,5,50,0,0,0,0,0" color="#000000" />
+        <text uuid="{c56b20d2-8766-47b5-ad8f-bc5d18eb3ac3}" x="70" y="403" text="Z  (Z)" rotation="0" font="Sans Serif,7,-1,5,50,0,0,0,0,0" color="#000000" />
+        <line uuid="{f1446c2b-669f-423a-aada-a6e12da1ceae}" x1="0" y1="370" x2="-10" y2="370" antialias="true" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <text uuid="{beca5471-873a-4191-b418-7867d83881d5}" x="4" y="373" text="Z STEP-" rotation="0" font="Sans Serif,6,-1,5,50,0,0,0,0,0" color="#000000" />
+        <line uuid="{6b1ff194-74af-4626-809b-94349c8fd178}" x1="0" y1="390" x2="-10" y2="390" antialias="true" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <text uuid="{846b9cbe-c72b-4a79-8be0-f25166a75252}" x="4" y="393" text="Z STEP+" rotation="0" font="Sans Serif,6,-1,5,50,0,0,0,0,0" color="#000000" />
+        <line uuid="{e9c20799-9256-444d-879f-3f95ff4a5529}" x1="0" y1="410" x2="-10" y2="410" antialias="true" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <text uuid="{c063c729-2f81-47f1-97e2-121e39e29977}" x="4" y="413" text="Z DIR-" rotation="0" font="Sans Serif,6,-1,5,50,0,0,0,0,0" color="#000000" />
+        <line uuid="{b949bb87-c672-41bc-9f1a-32a5f2661bfe}" x1="0" y1="430" x2="-10" y2="430" antialias="true" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <text uuid="{3b71488c-9b5e-451f-9991-2841178630c4}" x="4" y="433" text="Z DIR+" rotation="0" font="Sans Serif,6,-1,5,50,0,0,0,0,0" color="#000000" />
+        <text uuid="{faeef0cb-f55a-4942-994f-50c560f34a6c}" x="30" y="460" text="SDETH STEP/DIR" rotation="0" font="Sans Serif,7,-1,5,50,0,0,0,0,0" color="#000000" />
+        <terminal x="-10" y="10" orientation="w" type="Generic" uuid="{4dc4b0de-3114-48ac-880a-e4d180703e61}" name="X STEP-" />
+        <terminal x="-10" y="30" orientation="w" type="Generic" uuid="{67d75353-2dbc-4e7b-9220-c779dae5916b}" name="X STEP+" />
+        <terminal x="-10" y="50" orientation="w" type="Generic" uuid="{1e435768-f9cc-44c6-9c18-27fd3fb5f4f7}" name="X DIR-" />
+        <terminal x="-10" y="70" orientation="w" type="Generic" uuid="{dfd0e5e0-7ef5-4c78-bb3b-a3e74d227e36}" name="X DIR+" />
+        <terminal x="-10" y="130" orientation="w" type="Generic" uuid="{bc002067-02f5-4433-98f8-c11452a7c977}" name="A STEP-" />
+        <terminal x="-10" y="150" orientation="w" type="Generic" uuid="{f0577081-5b90-4d6a-aa58-9690ee4f0100}" name="A STEP+" />
+        <terminal x="-10" y="170" orientation="w" type="Generic" uuid="{b9433048-5307-4322-888c-b8e7201fa0bf}" name="A DIR-" />
+        <terminal x="-10" y="190" orientation="w" type="Generic" uuid="{f5ca74e3-617f-41a6-aa38-c808cb85dfde}" name="A DIR+" />
+        <terminal x="-10" y="250" orientation="w" type="Generic" uuid="{c4453a15-319d-4fb0-bbfd-e5bc0b122bad}" name="Y STEP-" />
+        <terminal x="-10" y="270" orientation="w" type="Generic" uuid="{70d19bef-66c5-44b2-a8dc-470c5025895e}" name="Y STEP+" />
+        <terminal x="-10" y="290" orientation="w" type="Generic" uuid="{03f1b451-9859-4eeb-833e-eaafbac91880}" name="Y DIR-" />
+        <terminal x="-10" y="310" orientation="w" type="Generic" uuid="{e1fe14d4-2117-465d-8893-da2262096ea9}" name="Y DIR+" />
+        <terminal x="-10" y="370" orientation="w" type="Generic" uuid="{b9be6688-51b6-4aba-910a-5291e1480564}" name="Z STEP-" />
+        <terminal x="-10" y="390" orientation="w" type="Generic" uuid="{733748c7-fd5c-4339-8ad1-e89f68510c21}" name="Z STEP+" />
+        <terminal x="-10" y="410" orientation="w" type="Generic" uuid="{7dee89b7-6d64-4ace-808a-d7a73464052f}" name="Z DIR-" />
+        <terminal x="-10" y="430" orientation="w" type="Generic" uuid="{210c8c91-fced-4709-9f20-7d72094f7349}" name="Z DIR+" />
+    </description>
+</definition>

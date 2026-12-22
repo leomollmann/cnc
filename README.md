@@ -17,12 +17,14 @@ My journey to learn and build a CNC from scratch, with no prior knowledge
 - [x] 1x [Mini water pump 12 V DC](https://mercadolivre.com.br) -> R$ 37,00
 - [ ] 1x Water flow sensor -> ~R$ 50,00
 - [ ] 1x Water temperature sensor (DS18B20 waterproof) -> ~R$ 15,00
-- [ ] 1x Water level float sensor -> ~R$ 15,00
+- [x] 1x Water level float sensor -> ~R$ 18,00
 - [x] 1x 120mm radiator -> scrap
 - [x] 3x 120mm fans -> scrap
 - [ ] 2x 120mm 12 V fans -> ~R$ 40,00
 - [ ] 5x 120mm fan grid -> ?
 - [x] 1x Metal enclosure 300 x 200 x 200 mm (cooling unit) -> R$ 89,00
+- [ ] 1x Water Reservoir -> 
+- [ ] 1x Water filter -> 
 
 ## Motion
 - [x] 4x [Stepper Nema 23 30Kgf](https://lojapolicompcomponentes.com.br) -> R$ 870,00
@@ -52,11 +54,18 @@ My journey to learn and build a CNC from scratch, with no prior knowledge
 - [x] 4x [Aluminium Corner Bracket for 60 Profile 90°](https://oceantech-automation.com.br) -> R$ 40,00
 
 ## Electronics
-- [ ] 1x [Mesa 7I96S Ethernet motion card](https://store.mesanet.com/index.php?product_id=374&route=product/product) -> ~R$ 450,00
+- [x] 1x [Macrol SDETH Ethernet CNC interface](https://macrol.com.br) -> R$ 799,00
+- [x] 1x [Macrol SDETH expansion PWM](https://macrol.com.br) -> R$ 195,00
 - [x] 1x [Raspberry Pi 4 Model B](https://amazon.com) -> R$ 400,00
+- [x] 1x [Raspberry Pi 4 power supply 5 V 3.1 A + acrylic case + heatsinks + fan](https://mercadolivre.com.br) -> R$ 73,14
 - [x] 1x [Ethernet cable](https://amazon.com) -> R$ 10,00
 - [x] 4x [Inductive proximity sensor LJ12A3-4-Z/BX (M12, 4 mm, NPN NO, 6-36 VDC)](https://mercadolivre.com.br) -> R$ 106,00
+- [x] 1x [RATTMMOTOR V5-Serie (TP05C) 3D Touch Probe (6 mm shank, 5-24 V DC, NPN NO)](https://amazon.de) -> R$ 440,00
+- [x] 1x [Hoite Z-axis Touch Tool Setter (10-30 V DC, NC, 20 mm carbide, magnetic base)](https://amazon.de) -> R$ 201,92
+- [x] 1x [Wago 221 connector kit 75 pcs](https://mercadolivre.com.br) -> R$ 209,75
 - [x] 2x [Power Supply 42V 500W](https://oceantech-automation.com.br) -> R$ 368,00
+- [x] 1x [Power Supply 24V 5A 120W switching (Amper)](https://mercadolivre.com.br) -> R$ 38,49
+- [x] 1x [Power Supply 12V 10A switching](https://mercadolivre.com.br) -> R$ 37,90
 - [x] 2x [Wire Track](https://oceantech-automation.com.br) -> R$ 64,00
 - [x] 11m [4 Way Shielded Wire 1mm](https://oceantech-automation.com.br) -> R$ 170,00
 - [x] 1m [9 Way Shielded Cable 8x22 AWG copper braid](https://loja.ccabos.com.br) -> R$ 9,34
@@ -65,7 +74,7 @@ My journey to learn and build a CNC from scratch, with no prior knowledge
 - [x] 6m 1.5mm² wire -> R$ 20,00
 - [x] 1x [4-channel relay board 12 V](https://mercadolivre.com) -> R$ 30,00
 - [x] 1x [Plastic enclosure 280 x 180 x 140 mm](https://mercadolivre.com) -> R$ 44,00
-- [x] 1x [Pastic enclosure 110 x 90 x ](https://mercadolivre.com) -> $ 25,00
+- [x] 1x [Plastic enclosure 110 x 90 mm](https://mercadolivre.com) -> R$ 25,00
 - [x] 10m [CAT5 cable](https://mercadolivre.com) -> R$ 10,00
 
 ## Electrical panel
@@ -81,13 +90,12 @@ My journey to learn and build a CNC from scratch, with no prior knowledge
 - [x] 4x [GX20 4 pin male panel connector](https://ryndackcomponentes.com.br) -> ~R$ 34,84
 - [x] 1x [GX25 4 pin male panel connector](https://ryndackcomponentes.com.br) -> ~R$ 15,00
 - [x] 1x [GX25 4 pin female cable connector](https://ryndackcomponentes.com.br) -> ~R$ 15,00
-- [x] 2x [DB9 male 180° wire connector breakout](https://mercadolivre.com.br) -> ~R$ 50,00
-- [x] 2x [DB9 female 180° wire connector breakout](https://mercadolivre.com.br) -> ~R$ 50,00
+- [x] 1x [DB9 female screw-terminal breakout adapter](https://mercadolivre.com.br) -> R$ 19,00
+- [x] 1x [DB9 male screw-terminal cable connector with hood](https://mercadolivre.com.br) -> R$ 29,90
 - [x] 1x [20A 3-pole isolator switch](https://mercadolivre.com.br) -> R$ 149,00
 - [x] 1x [Digital ammeter/voltmeter](https://mercadolivre.com.br) -> R$ 70,00
 - [x] 1x [Breaker rail 30cm](https://mercadolivre.com.br) -> R$ 12,00
 - [x] 1x [E-stop mushroom head, latching, 2 NC](https://oceantech-automation.com.br) -> R$ 25,00
-- [ ] 1x [450W ATX Power supply](https://mercadolivre.com.br) -> ~R$ 190,00
 
 ## Fasteners
 - [x] 40x [M5 button head 20mm steel](https://lutecparafusoferramenta.com.br) -> R$ 12,44

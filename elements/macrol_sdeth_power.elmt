@@ -1,0 +1,28 @@
+<?xml version='1.0' encoding='utf-8'?>
+<definition version="0.100.0" type="element" link_type="simple" width="180" height="100" hotspot_x="20" hotspot_y="20">
+    <uuid uuid="{13462f61-c1b9-4ed5-81bb-cbccbce7c662}" />
+    <names>
+        <name lang="en">Macrol SDETH Ethernet CNC interface - power / Ethernet / IDC</name>
+        <name lang="fr">Interface CNC Ethernet Macrol SDETH - alimentation / Ethernet / IDC</name>
+        <name lang="pt">Interface CNC Ethernet Macrol SDETH - alimentação / Ethernet / IDC</name>
+    </names>
+    <informations />
+    <description>
+        <rect uuid="{ad71c067-8020-4064-b88e-fa3742c81a8b}" x="0" y="0" width="140" height="70" antialias="true" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <line uuid="{652e0e4f-b66b-404f-87d8-992268108f33}" x1="10" y1="0" x2="10" y2="-10" antialias="true" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <line uuid="{1a809952-b05b-4267-b3d6-1c3bb6cba094}" x1="30" y1="0" x2="30" y2="-10" antialias="true" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <line uuid="{02534d50-5201-4027-9560-ebb05d1d4e72}" x1="0" y1="50" x2="-10" y2="50" antialias="true" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <line uuid="{7b0f1f45-6ec8-4bc8-a848-6723c7243fca}" x1="140" y1="50" x2="150" y2="50" antialias="true" style="line-style:normal;line-weight:normal;filling:none;color:black" />
+        <text uuid="{190f3280-5439-4186-8a94-ab85b63d7498}" x="3" y="12" text="+VCC" rotation="0" font="Sans Serif,6,-1,5,50,0,0,0,0,0" color="#000000" />
+        <text uuid="{241ef54a-badf-426b-b694-86923ab4c88b}" x="24" y="12" text="GND" rotation="0" font="Sans Serif,6,-1,5,50,0,0,0,0,0" color="#000000" />
+        <text uuid="{3d3f839d-8828-4c3d-a090-433d9edb4b44}" x="4" y="53" text="ETH" rotation="0" font="Sans Serif,6,-1,5,50,0,0,0,0,0" color="#000000" />
+        <text uuid="{a69154f3-fea9-4d92-8b99-54114bf242bb}" x="108" y="53" text="IDC16" rotation="0" font="Sans Serif,6,-1,5,50,0,0,0,0,0" color="#000000" />
+        <text uuid="{67fccbc2-3e25-4354-a30e-f9c02f40f7e4}" x="32" y="30" text="Macrol SDETH" rotation="0" font="Sans Serif,9,-1,5,50,0,0,0,0,0" color="#000000" />
+        <text uuid="{d8ae74da-a328-4b7f-83a2-03a1b55d46f8}" x="36" y="44" text="12-24 VDC 200 mA" rotation="0" font="Sans Serif,6,-1,5,50,0,0,0,0,0" color="#000000" />
+        <text uuid="{1b5f4ff0-7c4b-4b18-8d39-a47958613e56}" x="38" y="63" text="IP 192.168.0.10" rotation="0" font="Sans Serif,6,-1,5,50,0,0,0,0,0" color="#000000" />
+        <terminal x="10" y="-10" orientation="n" type="Generic" uuid="{bf9d8cdb-6d97-404b-9f83-547a1eb0af6a}" name="+VCC" />
+        <terminal x="30" y="-10" orientation="n" type="Generic" uuid="{3cd36f4b-29c2-465f-a7bf-c4941b5ad9b2}" name="GND" />
+        <terminal x="-10" y="50" orientation="w" type="Generic" uuid="{16504feb-7a91-40b8-8c2a-3f112f6755df}" name="ETH" />
+        <terminal x="150" y="50" orientation="e" type="Generic" uuid="{8ad14139-03f3-4ec4-8d9f-8adc6973b118}" name="IDC16" />
+    </description>
+</definition>
